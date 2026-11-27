@@ -1,0 +1,748 @@
+{
+  "configuration" : {
+    "scope" : "SoftwareSystem"
+  },
+  "description" : "Description",
+  "documentation" : { },
+  "id" : 0,
+  "model" : {
+    "deploymentNodes" : [ {
+      "children" : [ {
+        "children" : [ {
+          "containerInstances" : [ {
+            "containerId" : "21",
+            "environment" : "Live",
+            "id" : "28",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "ad83a450-fd22-426f-b42d-1a9c83ac1d49"
+            },
+            "relationships" : [ {
+              "description" : "Recupera informações de pagamento de",
+              "destinationId" : "31",
+              "id" : "32",
+              "linkedRelationshipId" : "24",
+              "sourceId" : "28",
+              "technology" : "HTTPS/JSON"
+            } ],
+            "tags" : "Container Instance"
+          } ],
+          "description" : "Instância que executa o Painel de Controle.",
+          "environment" : "Live",
+          "id" : "27",
+          "instances" : "1",
+          "name" : "Amazon EC2 - Frontend",
+          "properties" : {
+            "structurizr.dsl.identifier" : "cf4935dc-33a3-4550-8b55-2532b2bb180b"
+          },
+          "tags" : "Element,Deployment Node,Amazon Web Services - EC2",
+          "technology" : "Amazon EC2"
+        } ],
+        "description" : "Escala as instâncias do Painel de Controle.",
+        "environment" : "Live",
+        "id" : "26",
+        "instances" : "1",
+        "name" : "Autoscaling group frontend",
+        "properties" : {
+          "structurizr.dsl.identifier" : "5874b74d-559e-4ecd-8432-390c030bafbe"
+        },
+        "tags" : "Element,Deployment Node,Amazon Web Services - Auto Scaling",
+        "technology" : "EC2 Auto Scaling"
+      }, {
+        "children" : [ {
+          "containerInstances" : [ {
+            "containerId" : "5",
+            "environment" : "Live",
+            "id" : "31",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "9ba464b4-3aa6-4d39-967b-f6e42c414c3d"
+            },
+            "relationships" : [ {
+              "description" : "Envia dados de pagamento pelo tópico transactions para",
+              "destinationId" : "34",
+              "id" : "36",
+              "linkedRelationshipId" : "9",
+              "sourceId" : "31",
+              "technology" : "Kafka"
+            }, {
+              "description" : "Lê e grava requisições de transação em",
+              "destinationId" : "45",
+              "id" : "46",
+              "linkedRelationshipId" : "12",
+              "sourceId" : "31",
+              "technology" : "MySQL Protocol"
+            } ],
+            "tags" : "Container Instance"
+          } ],
+          "description" : "Instância que executa o Backend.",
+          "environment" : "Live",
+          "id" : "30",
+          "instances" : "1",
+          "name" : "Amazon EC2 - Backend",
+          "properties" : {
+            "structurizr.dsl.identifier" : "99cf7745-7aac-4eff-add9-a4ae94bcd9e9"
+          },
+          "tags" : "Element,Deployment Node,Amazon Web Services - EC2",
+          "technology" : "Amazon EC2"
+        } ],
+        "description" : "Escala as instâncias do Backend.",
+        "environment" : "Live",
+        "id" : "29",
+        "instances" : "1",
+        "name" : "Autoscaling group backend",
+        "properties" : {
+          "structurizr.dsl.identifier" : "b88e7912-0eb5-43b2-b3a0-09451d6d9c7e"
+        },
+        "tags" : "Element,Deployment Node,Amazon Web Services - Auto Scaling",
+        "technology" : "EC2 Auto Scaling"
+      }, {
+        "containerInstances" : [ {
+          "containerId" : "8",
+          "environment" : "Live",
+          "id" : "34",
+          "instanceId" : 1,
+          "properties" : {
+            "structurizr.dsl.identifier" : "c7380343-4bcc-4ead-af59-6241483b7512"
+          },
+          "relationships" : [ {
+            "description" : "Envia resultado da transação pelo tópico transactions_result para",
+            "destinationId" : "31",
+            "id" : "35",
+            "linkedRelationshipId" : "10",
+            "sourceId" : "34",
+            "technology" : "Kafka"
+          }, {
+            "description" : "Lê e grava transações em",
+            "destinationId" : "49",
+            "id" : "50",
+            "linkedRelationshipId" : "14",
+            "sourceId" : "34",
+            "technology" : "MySQL Protocol"
+          } ],
+          "tags" : "Container Instance"
+        } ],
+        "description" : "Instância que executa o Processador de pagamentos.",
+        "environment" : "Live",
+        "id" : "33",
+        "instances" : "1",
+        "name" : "Amazon EC2 - Processor",
+        "properties" : {
+          "structurizr.dsl.identifier" : "dac5e543-d24f-4ac1-b3b3-6de25d09c3cc"
+        },
+        "tags" : "Element,Deployment Node,Amazon Web Services - EC2",
+        "technology" : "Amazon EC2"
+      }, {
+        "containerInstances" : [ {
+          "containerId" : "17",
+          "environment" : "Live",
+          "id" : "38",
+          "instanceId" : 1,
+          "properties" : {
+            "structurizr.dsl.identifier" : "2e479deb-2a2c-4d8e-a856-119ef2d7afd8"
+          },
+          "relationships" : [ {
+            "description" : "Consulta métricas de pagamento em",
+            "destinationId" : "40",
+            "id" : "42",
+            "linkedRelationshipId" : "18",
+            "sourceId" : "38",
+            "technology" : "PromQL"
+          } ],
+          "tags" : "Container Instance"
+        } ],
+        "description" : "Serviço gerenciado que hospeda o dashboard de métricas.",
+        "environment" : "Live",
+        "id" : "37",
+        "instances" : "1",
+        "name" : "Managed Grafana",
+        "properties" : {
+          "structurizr.dsl.identifier" : "cf017cb2-4ff8-425b-9e67-b9d28221933d"
+        },
+        "tags" : "Element,Deployment Node,Amazon Web Services - Managed Grafana",
+        "technology" : "Amazon Managed Grafana"
+      }, {
+        "containerInstances" : [ {
+          "containerId" : "15",
+          "environment" : "Live",
+          "id" : "40",
+          "instanceId" : 1,
+          "properties" : {
+            "structurizr.dsl.identifier" : "4749fa03-39d4-4fec-9110-6fcfb5638425"
+          },
+          "relationships" : [ {
+            "description" : "Coleta métricas de pagamento de",
+            "destinationId" : "34",
+            "id" : "41",
+            "linkedRelationshipId" : "16",
+            "sourceId" : "40",
+            "technology" : "HTTP (/metrics)"
+          } ],
+          "tags" : "Container Instance"
+        } ],
+        "description" : "Serviço gerenciado que armazena as métricas de pagamento.",
+        "environment" : "Live",
+        "id" : "39",
+        "instances" : "1",
+        "name" : "Managed Prometheus",
+        "properties" : {
+          "structurizr.dsl.identifier" : "f06c7cea-c7af-47a6-b6f1-670a66905a01"
+        },
+        "tags" : "Element,Deployment Node,Amazon Web Services - Managed Service for Prometheus",
+        "technology" : "Amazon Managed Service for Prometheus"
+      }, {
+        "children" : [ {
+          "containerInstances" : [ {
+            "containerId" : "11",
+            "environment" : "Live",
+            "id" : "45",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "f3ddc61d-e8b0-4c5d-bd10-ba56f7431d07"
+            },
+            "tags" : "Container Instance"
+          } ],
+          "description" : "Instância MySQL com o schema de requisições de transações.",
+          "environment" : "Live",
+          "id" : "44",
+          "instances" : "1",
+          "name" : "MySQL - Backend",
+          "properties" : {
+            "structurizr.dsl.identifier" : "cebd0c41-76cd-4de5-8914-2abe51a5d83d"
+          },
+          "tags" : "Element,Deployment Node",
+          "technology" : "MySQL"
+        } ],
+        "description" : "Banco de dados gerenciado do Backend.",
+        "environment" : "Live",
+        "id" : "43",
+        "instances" : "1",
+        "name" : "Amazon RDS backend",
+        "properties" : {
+          "structurizr.dsl.identifier" : "bdd0c83a-90de-4a35-a4b8-267a3f1e8c15"
+        },
+        "tags" : "Element,Deployment Node,Amazon Web Services - RDS",
+        "technology" : "Amazon RDS"
+      }, {
+        "children" : [ {
+          "containerInstances" : [ {
+            "containerId" : "13",
+            "environment" : "Live",
+            "id" : "49",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "27ae67d3-af22-4da0-96b7-c93570ff7f0a"
+            },
+            "tags" : "Container Instance"
+          } ],
+          "description" : "Instância MySQL com o schema de transações.",
+          "environment" : "Live",
+          "id" : "48",
+          "instances" : "1",
+          "name" : "MySQL - Processor",
+          "properties" : {
+            "structurizr.dsl.identifier" : "bed41488-edbe-4f2d-9b90-0ad42ef7af82"
+          },
+          "tags" : "Element,Deployment Node",
+          "technology" : "MySQL"
+        } ],
+        "description" : "Banco de dados gerenciado do Processador de pagamentos.",
+        "environment" : "Live",
+        "id" : "47",
+        "instances" : "1",
+        "name" : "Amazon RDS processor",
+        "properties" : {
+          "structurizr.dsl.identifier" : "238a20db-8002-49cc-af0c-02321151250b"
+        },
+        "tags" : "Element,Deployment Node,Amazon Web Services - RDS",
+        "technology" : "Amazon RDS"
+      } ],
+      "description" : "Região da AWS que hospeda o ambiente de produção.",
+      "environment" : "Live",
+      "id" : "25",
+      "instances" : "1",
+      "name" : "US-East-1",
+      "properties" : {
+        "structurizr.dsl.identifier" : "region"
+      },
+      "tags" : "Element,Deployment Node,Amazon Web Services - Region",
+      "technology" : "AWS Region"
+    } ],
+    "people" : [ {
+      "description" : "Acompanha as transações de pagamento.",
+      "id" : "2",
+      "name" : "Lojista",
+      "properties" : {
+        "structurizr.dsl.identifier" : "user"
+      },
+      "relationships" : [ {
+        "description" : "Solicita dados das transações em",
+        "destinationId" : "21",
+        "id" : "22",
+        "sourceId" : "2",
+        "tags" : "Relationship",
+        "technology" : "HTTPS"
+      }, {
+        "description" : "Solicita dados das transações em",
+        "destinationId" : "4",
+        "id" : "23",
+        "linkedRelationshipId" : "22",
+        "sourceId" : "2",
+        "technology" : "HTTPS"
+      } ],
+      "tags" : "Element,Person,External"
+    }, {
+      "description" : "Acompanha as métricas de transações de pagamento.",
+      "id" : "3",
+      "name" : "Operadora da Gateway",
+      "properties" : {
+        "structurizr.dsl.identifier" : "superadmin"
+      },
+      "relationships" : [ {
+        "description" : "Visualiza dashboards de métricas em",
+        "destinationId" : "17",
+        "id" : "19",
+        "sourceId" : "3",
+        "tags" : "Relationship",
+        "technology" : "HTTPS"
+      }, {
+        "description" : "Visualiza dashboards de métricas em",
+        "destinationId" : "4",
+        "id" : "20",
+        "linkedRelationshipId" : "19",
+        "sourceId" : "3",
+        "technology" : "HTTPS"
+      } ],
+      "tags" : "Element,Person,Admin"
+    } ],
+    "properties" : {
+      "structurizr.inspection.model.softwaresystem.documentation" : "ignore",
+      "structurizr.inspection.model.softwaresystem.decisions" : "ignore"
+    },
+    "softwareSystems" : [ {
+      "description" : "Sistema que solicita o pagamento.",
+      "documentation" : { },
+      "id" : "1",
+      "name" : "Cliente",
+      "properties" : {
+        "structurizr.dsl.identifier" : "client"
+      },
+      "relationships" : [ {
+        "description" : "Solicita pagamento em",
+        "destinationId" : "5",
+        "id" : "6",
+        "sourceId" : "1",
+        "tags" : "Relationship",
+        "technology" : "HTTPS/JSON"
+      }, {
+        "description" : "Solicita pagamento em",
+        "destinationId" : "4",
+        "id" : "7",
+        "linkedRelationshipId" : "6",
+        "sourceId" : "1",
+        "technology" : "HTTPS/JSON"
+      } ],
+      "tags" : "Element,Software System,External"
+    }, {
+      "containers" : [ {
+        "description" : "API que recebe a solicitação de pagamento.",
+        "documentation" : { },
+        "id" : "5",
+        "name" : "Backend",
+        "properties" : {
+          "structurizr.dsl.identifier" : "backend"
+        },
+        "relationships" : [ {
+          "description" : "Envia dados de pagamento pelo tópico transactions para",
+          "destinationId" : "8",
+          "id" : "9",
+          "sourceId" : "5",
+          "tags" : "Relationship",
+          "technology" : "Kafka"
+        }, {
+          "description" : "Lê e grava requisições de transação em",
+          "destinationId" : "11",
+          "id" : "12",
+          "sourceId" : "5",
+          "tags" : "Relationship",
+          "technology" : "MySQL Protocol"
+        } ],
+        "tags" : "Element,Container",
+        "technology" : "Nest.js"
+      }, {
+        "description" : "Processa pagamento: autorizando ou rejeitando.",
+        "documentation" : { },
+        "id" : "8",
+        "name" : "Processador de pagamentos",
+        "properties" : {
+          "structurizr.dsl.identifier" : "processor"
+        },
+        "relationships" : [ {
+          "description" : "Envia resultado da transação pelo tópico transactions_result para",
+          "destinationId" : "5",
+          "id" : "10",
+          "sourceId" : "8",
+          "tags" : "Relationship",
+          "technology" : "Kafka"
+        }, {
+          "description" : "Lê e grava transações em",
+          "destinationId" : "13",
+          "id" : "14",
+          "sourceId" : "8",
+          "tags" : "Relationship",
+          "technology" : "MySQL Protocol"
+        } ],
+        "tags" : "Element,Container",
+        "technology" : "Go"
+      }, {
+        "description" : "Armazena as requisições de transações de pagamento.",
+        "documentation" : { },
+        "id" : "11",
+        "name" : "Requisições de Transações",
+        "properties" : {
+          "structurizr.dsl.identifier" : "mysql_backend"
+        },
+        "tags" : "Element,Container,Banco de Dados",
+        "technology" : "MySQL schema"
+      }, {
+        "description" : "Armazena as transações de pagamento.",
+        "documentation" : { },
+        "id" : "13",
+        "name" : "Transações",
+        "properties" : {
+          "structurizr.dsl.identifier" : "mysql_processor"
+        },
+        "tags" : "Element,Container,Banco de Dados",
+        "technology" : "MySQL schema"
+      }, {
+        "description" : "Armazena métricas de pagamento.",
+        "documentation" : { },
+        "id" : "15",
+        "name" : "Métricas de pagamento",
+        "properties" : {
+          "structurizr.dsl.identifier" : "prometheus"
+        },
+        "relationships" : [ {
+          "description" : "Coleta métricas de pagamento de",
+          "destinationId" : "8",
+          "id" : "16",
+          "sourceId" : "15",
+          "tags" : "Relationship",
+          "technology" : "HTTP (/metrics)"
+        } ],
+        "tags" : "Element,Container,Banco de Dados",
+        "technology" : "Prometheus"
+      }, {
+        "description" : "Exibe métricas de pagamentos.",
+        "documentation" : { },
+        "id" : "17",
+        "name" : "Dashboard de métricas",
+        "properties" : {
+          "structurizr.dsl.identifier" : "grafana"
+        },
+        "relationships" : [ {
+          "description" : "Consulta métricas de pagamento em",
+          "destinationId" : "15",
+          "id" : "18",
+          "sourceId" : "17",
+          "tags" : "Relationship",
+          "technology" : "PromQL"
+        } ],
+        "tags" : "Element,Container",
+        "technology" : "Grafana"
+      }, {
+        "description" : "Monitora as transações de pagamento e seus status.",
+        "documentation" : { },
+        "id" : "21",
+        "name" : "Painel de Controle",
+        "properties" : {
+          "structurizr.dsl.identifier" : "frontend"
+        },
+        "relationships" : [ {
+          "description" : "Recupera informações de pagamento de",
+          "destinationId" : "5",
+          "id" : "24",
+          "sourceId" : "21",
+          "tags" : "Relationship",
+          "technology" : "HTTPS/JSON"
+        } ],
+        "tags" : "Element,Container,Navegador Web",
+        "technology" : "Next.js"
+      } ],
+      "description" : "Gateway que recebe, processa e monitora transações de pagamento.",
+      "documentation" : { },
+      "id" : "4",
+      "name" : "Full Cycle Gateway",
+      "properties" : {
+        "structurizr.dsl.identifier" : "full_cycle_gateway"
+      },
+      "tags" : "Element,Software System"
+    } ]
+  },
+  "name" : "Imersão Full Cycle",
+  "properties" : {
+    "structurizr.inspection.error" : "0",
+    "structurizr.dsl" : "d29ya3NwYWNlICJJbWVyc8OjbyBGdWxsIEN5Y2xlIiB7CiAgICBtb2RlbCB7CiAgICAgICAgcHJvcGVydGllcyB7CiAgICAgICAgICAgIC8vIFNlbSBkb2N1bWVudGHDp8OjbyBuZW0gQURScyBuZXN0ZSBleGVtcGxvCiAgICAgICAgICAgICJzdHJ1Y3R1cml6ci5pbnNwZWN0aW9uLm1vZGVsLnNvZnR3YXJlc3lzdGVtLmRvY3VtZW50YXRpb24iICJpZ25vcmUiCiAgICAgICAgICAgICJzdHJ1Y3R1cml6ci5pbnNwZWN0aW9uLm1vZGVsLnNvZnR3YXJlc3lzdGVtLmRlY2lzaW9ucyIgImlnbm9yZSIKICAgICAgICB9CgogICAgICAgIGNsaWVudCA9IHNvZnR3YXJlc3lzdGVtICJDbGllbnRlIiAiU2lzdGVtYSBxdWUgc29saWNpdGEgbyBwYWdhbWVudG8uIiAiRXh0ZXJuYWwiCiAgICAgICAgdXNlciA9IHBlcnNvbiAiTG9qaXN0YSIgIkFjb21wYW5oYSBhcyB0cmFuc2HDp8O1ZXMgZGUgcGFnYW1lbnRvLiIgIkV4dGVybmFsIgogICAgICAgIHN1cGVyYWRtaW4gPSBwZXJzb24gIk9wZXJhZG9yYSBkYSBHYXRld2F5IiAiQWNvbXBhbmhhIGFzIG3DqXRyaWNhcyBkZSB0cmFuc2HDp8O1ZXMgZGUgcGFnYW1lbnRvLiIgIkFkbWluIgoKICAgICAgICBmdWxsX2N5Y2xlX2dhdGV3YXkgPSBzb2Z0d2FyZVN5c3RlbSAiRnVsbCBDeWNsZSBHYXRld2F5IiAiR2F0ZXdheSBxdWUgcmVjZWJlLCBwcm9jZXNzYSBlIG1vbml0b3JhIHRyYW5zYcOnw7VlcyBkZSBwYWdhbWVudG8uIiB7CgogICAgICAgICAgICBiYWNrZW5kID0gY29udGFpbmVyICJCYWNrZW5kIiAiQVBJIHF1ZSByZWNlYmUgYSBzb2xpY2l0YcOnw6NvIGRlIHBhZ2FtZW50by4iICJOZXN0LmpzIiB7CiAgICAgICAgICAgICAgICBjbGllbnQgLT4gdGhpcyAiU29saWNpdGEgcGFnYW1lbnRvIGVtIiAiSFRUUFMvSlNPTiIKICAgICAgICAgICAgfQoKICAgICAgICAgICAgcHJvY2Vzc29yID0gY29udGFpbmVyICJQcm9jZXNzYWRvciBkZSBwYWdhbWVudG9zIiAiUHJvY2Vzc2EgcGFnYW1lbnRvOiBhdXRvcml6YW5kbyBvdSByZWplaXRhbmRvLiIgIkdvIiB7CiAgICAgICAgICAgICAgICBiYWNrZW5kIC0+IHRoaXMgIkVudmlhIGRhZG9zIGRlIHBhZ2FtZW50byBwZWxvIHTDs3BpY28gdHJhbnNhY3Rpb25zIHBhcmEiICJLYWZrYSIKICAgICAgICAgICAgICAgIHRoaXMgLT4gYmFja2VuZCAiRW52aWEgcmVzdWx0YWRvIGRhIHRyYW5zYcOnw6NvIHBlbG8gdMOzcGljbyB0cmFuc2FjdGlvbnNfcmVzdWx0IHBhcmEiICJLYWZrYSIKICAgICAgICAgICAgfQoKICAgICAgICAgICAgbXlzcWxfYmFja2VuZCA9IGNvbnRhaW5lciAiUmVxdWlzacOnw7VlcyBkZSBUcmFuc2HDp8O1ZXMiICJBcm1hemVuYSBhcyByZXF1aXNpw6fDtWVzIGRlIHRyYW5zYcOnw7VlcyBkZSBwYWdhbWVudG8uIiAiTXlTUUwgc2NoZW1hIiAiQmFuY28gZGUgRGFkb3MiIHsKICAgICAgICAgICAgICAgIGJhY2tlbmQgLT4gdGhpcyAiTMOqIGUgZ3JhdmEgcmVxdWlzacOnw7VlcyBkZSB0cmFuc2HDp8OjbyBlbSIgIk15U1FMIFByb3RvY29sIgogICAgICAgICAgICB9CiAgICAgICAgICAgIG15c3FsX3Byb2Nlc3NvciA9IGNvbnRhaW5lciAiVHJhbnNhw6fDtWVzIiAiQXJtYXplbmEgYXMgdHJhbnNhw6fDtWVzIGRlIHBhZ2FtZW50by4iICJNeVNRTCBzY2hlbWEiICJCYW5jbyBkZSBEYWRvcyIgewogICAgICAgICAgICAgICAgcHJvY2Vzc29yIC0+IHRoaXMgIkzDqiBlIGdyYXZhIHRyYW5zYcOnw7VlcyBlbSIgIk15U1FMIFByb3RvY29sIgogICAgICAgICAgICB9CgogICAgICAgICAgICBwcm9tZXRoZXVzID0gY29udGFpbmVyICJNw6l0cmljYXMgZGUgcGFnYW1lbnRvIiAiQXJtYXplbmEgbcOpdHJpY2FzIGRlIHBhZ2FtZW50by4iICJQcm9tZXRoZXVzIiAiQmFuY28gZGUgRGFkb3MiIHsKICAgICAgICAgICAgICAgIHRoaXMgLT4gcHJvY2Vzc29yICJDb2xldGEgbcOpdHJpY2FzIGRlIHBhZ2FtZW50byBkZSIgIkhUVFAgKC9tZXRyaWNzKSIKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZ3JhZmFuYSA9IGNvbnRhaW5lciAiRGFzaGJvYXJkIGRlIG3DqXRyaWNhcyIgIkV4aWJlIG3DqXRyaWNhcyBkZSBwYWdhbWVudG9zLiIgIkdyYWZhbmEiIHsKICAgICAgICAgICAgICAgIHRoaXMgLT4gcHJvbWV0aGV1cyAiQ29uc3VsdGEgbcOpdHJpY2FzIGRlIHBhZ2FtZW50byBlbSIgIlByb21RTCIKICAgICAgICAgICAgICAgIHN1cGVyYWRtaW4gLT4gdGhpcyAiVmlzdWFsaXphIGRhc2hib2FyZHMgZGUgbcOpdHJpY2FzIGVtIiAiSFRUUFMiCiAgICAgICAgICAgIH0KCgogICAgICAgICAgICBmcm9udGVuZCA9IGNvbnRhaW5lciAiUGFpbmVsIGRlIENvbnRyb2xlIiAiTW9uaXRvcmEgYXMgdHJhbnNhw6fDtWVzIGRlIHBhZ2FtZW50byBlIHNldXMgc3RhdHVzLiIgIk5leHQuanMiICJOYXZlZ2Fkb3IgV2ViIiB7CiAgICAgICAgICAgICAgICB1c2VyIC0+IHRoaXMgIlNvbGljaXRhIGRhZG9zIGRhcyB0cmFuc2HDp8O1ZXMgZW0iICJIVFRQUyIKICAgICAgICAgICAgICAgIHRoaXMgLT4gYmFja2VuZCAiUmVjdXBlcmEgaW5mb3JtYcOnw7VlcyBkZSBwYWdhbWVudG8gZGUiICJIVFRQUy9KU09OIgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGRlcGxveW1lbnRFbnZpcm9ubWVudCAiTGl2ZSIgewogICAgICAgICAgICByZWdpb24gPSBkZXBsb3ltZW50Tm9kZSAiVVMtRWFzdC0xIiAiUmVnacOjbyBkYSBBV1MgcXVlIGhvc3BlZGEgbyBhbWJpZW50ZSBkZSBwcm9kdcOnw6NvLiIgIkFXUyBSZWdpb24iIHsKICAgICAgICAgICAgICAgIHRhZ3MgIkFtYXpvbiBXZWIgU2VydmljZXMgLSBSZWdpb24iCgogICAgICAgICAgICAgICAgZGVwbG95bWVudE5vZGUgIkF1dG9zY2FsaW5nIGdyb3VwIGZyb250ZW5kIiAiRXNjYWxhIGFzIGluc3TDom5jaWFzIGRvIFBhaW5lbCBkZSBDb250cm9sZS4iICJFQzIgQXV0byBTY2FsaW5nIiB7CiAgICAgICAgICAgICAgICAgICAgdGFncyAiQW1hem9uIFdlYiBTZXJ2aWNlcyAtIEF1dG8gU2NhbGluZyIKCiAgICAgICAgICAgICAgICAgICAgZGVwbG95bWVudE5vZGUgIkFtYXpvbiBFQzIgLSBGcm9udGVuZCIgIkluc3TDom5jaWEgcXVlIGV4ZWN1dGEgbyBQYWluZWwgZGUgQ29udHJvbGUuIiAiQW1hem9uIEVDMiIgewogICAgICAgICAgICAgICAgICAgICAgICB0YWdzICJBbWF6b24gV2ViIFNlcnZpY2VzIC0gRUMyIgogICAgICAgICAgICAgICAgICAgICAgICBjb250YWluZXJJbnN0YW5jZSBmcm9udGVuZAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAiQXV0b3NjYWxpbmcgZ3JvdXAgYmFja2VuZCIgIkVzY2FsYSBhcyBpbnN0w6JuY2lhcyBkbyBCYWNrZW5kLiIgIkVDMiBBdXRvIFNjYWxpbmciIHsKICAgICAgICAgICAgICAgICAgICB0YWdzICJBbWF6b24gV2ViIFNlcnZpY2VzIC0gQXV0byBTY2FsaW5nIgoKICAgICAgICAgICAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAiQW1hem9uIEVDMiAtIEJhY2tlbmQiICJJbnN0w6JuY2lhIHF1ZSBleGVjdXRhIG8gQmFja2VuZC4iICJBbWF6b24gRUMyIiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRhZ3MgIkFtYXpvbiBXZWIgU2VydmljZXMgLSBFQzIiCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckluc3RhbmNlIGJhY2tlbmQKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgZGVwbG95bWVudE5vZGUgIkFtYXpvbiBFQzIgLSBQcm9jZXNzb3IiICJJbnN0w6JuY2lhIHF1ZSBleGVjdXRhIG8gUHJvY2Vzc2Fkb3IgZGUgcGFnYW1lbnRvcy4iICJBbWF6b24gRUMyIiB7CiAgICAgICAgICAgICAgICAgICAgdGFncyAiQW1hem9uIFdlYiBTZXJ2aWNlcyAtIEVDMiIKICAgICAgICAgICAgICAgICAgICBjb250YWluZXJJbnN0YW5jZSBwcm9jZXNzb3IKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAiTWFuYWdlZCBHcmFmYW5hIiAiU2VydmnDp28gZ2VyZW5jaWFkbyBxdWUgaG9zcGVkYSBvIGRhc2hib2FyZCBkZSBtw6l0cmljYXMuIiAiQW1hem9uIE1hbmFnZWQgR3JhZmFuYSIgewogICAgICAgICAgICAgICAgICAgIHRhZ3MgIkFtYXpvbiBXZWIgU2VydmljZXMgLSBNYW5hZ2VkIEdyYWZhbmEiCiAgICAgICAgICAgICAgICAgICAgY29udGFpbmVySW5zdGFuY2UgZ3JhZmFuYQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGRlcGxveW1lbnROb2RlICJNYW5hZ2VkIFByb21ldGhldXMiICJTZXJ2acOnbyBnZXJlbmNpYWRvIHF1ZSBhcm1hemVuYSBhcyBtw6l0cmljYXMgZGUgcGFnYW1lbnRvLiIgIkFtYXpvbiBNYW5hZ2VkIFNlcnZpY2UgZm9yIFByb21ldGhldXMiIHsKICAgICAgICAgICAgICAgICAgICB0YWdzICJBbWF6b24gV2ViIFNlcnZpY2VzIC0gTWFuYWdlZCBTZXJ2aWNlIGZvciBQcm9tZXRoZXVzIgogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckluc3RhbmNlIHByb21ldGhldXMKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAiQW1hem9uIFJEUyBiYWNrZW5kIiAiQmFuY28gZGUgZGFkb3MgZ2VyZW5jaWFkbyBkbyBCYWNrZW5kLiIgIkFtYXpvbiBSRFMiIHsKICAgICAgICAgICAgICAgICAgICB0YWdzICJBbWF6b24gV2ViIFNlcnZpY2VzIC0gUkRTIgoKICAgICAgICAgICAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAiTXlTUUwgLSBCYWNrZW5kIiAiSW5zdMOibmNpYSBNeVNRTCBjb20gbyBzY2hlbWEgZGUgcmVxdWlzacOnw7VlcyBkZSB0cmFuc2HDp8O1ZXMuIiAiTXlTUUwiIHsKICAgICAgICAgICAgICAgICAgICAgICAgY29udGFpbmVySW5zdGFuY2UgbXlzcWxfYmFja2VuZAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAiQW1hem9uIFJEUyBwcm9jZXNzb3IiICJCYW5jbyBkZSBkYWRvcyBnZXJlbmNpYWRvIGRvIFByb2Nlc3NhZG9yIGRlIHBhZ2FtZW50b3MuIiAiQW1hem9uIFJEUyIgewogICAgICAgICAgICAgICAgICAgIHRhZ3MgIkFtYXpvbiBXZWIgU2VydmljZXMgLSBSRFMiCgogICAgICAgICAgICAgICAgICAgIGRlcGxveW1lbnROb2RlICJNeVNRTCAtIFByb2Nlc3NvciIgIkluc3TDom5jaWEgTXlTUUwgY29tIG8gc2NoZW1hIGRlIHRyYW5zYcOnw7Vlcy4iICJNeVNRTCIgewogICAgICAgICAgICAgICAgICAgICAgICBjb250YWluZXJJbnN0YW5jZSBteXNxbF9wcm9jZXNzb3IKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgdmlld3MgewogICAgICAgIHN5c3RlbUNvbnRleHQgZnVsbF9jeWNsZV9nYXRld2F5ICJDb250ZXh0RGlhZ3JhbSIgewogICAgICAgICAgICBpbmNsdWRlICoKICAgICAgICAgICAgYXV0b0xheW91dAogICAgICAgIH0KCiAgICAgICAgY29udGFpbmVyIGZ1bGxfY3ljbGVfZ2F0ZXdheSAiQ29udGFpbmVyRGlhZ3JhbSIgewogICAgICAgICAgICBpbmNsdWRlICoKICAgICAgICAgICAgYXV0b0xheW91dCBscgogICAgICAgIH0KCiAgICAgICAgZGVwbG95bWVudCBmdWxsX2N5Y2xlX2dhdGV3YXkgIkxpdmUiICJMaXZlRGVwbG95bWVudCIgewogICAgICAgICAgICBpbmNsdWRlICoKICAgICAgICAgICAgYXV0b0xheW91dCBscgogICAgICAgIH0KCiAgICAgICAgIyBUZXh0byA+PSA0LjU6MSBzb2JyZSBvIGZ1bmRvIGJyYW5jbyBkYXMgY2FpeGFzCiAgICAgICAgc3R5bGVzIHsKICAgICAgICAgICAgZWxlbWVudCAiUGVyc29uIiB7CiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kICNmZmZmZmYKICAgICAgICAgICAgfQogICAgICAgICAgICBlbGVtZW50ICJTb2Z0d2FyZSBTeXN0ZW0iIHsKICAgICAgICAgICAgICAgIGJhY2tncm91bmQgI2ZmZmZmZgogICAgICAgICAgICAgICAgc3Ryb2tlICMxMTY4YmQKICAgICAgICAgICAgICAgIGNvbG9yICMxMTY4YmQKICAgICAgICAgICAgfQogICAgICAgICAgICBlbGVtZW50ICJDb250YWluZXIiIHsKICAgICAgICAgICAgICAgIGJhY2tncm91bmQgI2ZmZmZmZgogICAgICAgICAgICAgICAgc3Ryb2tlICMyYjZjYjAKICAgICAgICAgICAgICAgIGNvbG9yICMyYjZjYjAKICAgICAgICAgICAgfQogICAgICAgICAgICBlbGVtZW50ICJFeHRlcm5hbCIgewogICAgICAgICAgICAgICAgc3Ryb2tlICM2NjY2NjYKICAgICAgICAgICAgICAgIGNvbG9yICM2NjY2NjYKICAgICAgICAgICAgICAgIGJhY2tncm91bmQgI2ZmZmZmZgogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsZW1lbnQgIkFkbWluIiB7CiAgICAgICAgICAgICAgICBzdHJva2UgI2I0NTMwOQogICAgICAgICAgICAgICAgY29sb3IgI2I0NTMwOQogICAgICAgICAgICAgICAgYmFja2dyb3VuZCAjZmZmZmZmCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxlbWVudCAiQmFuY28gZGUgRGFkb3MiIHsKICAgICAgICAgICAgICAgIHNoYXBlIEN5bGluZGVyCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxlbWVudCAiTmF2ZWdhZG9yIFdlYiIgewogICAgICAgICAgICAgICAgc2hhcGUgV2ViQnJvd3NlcgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRoZW1lIGFtYXpvbi13ZWItc2VydmljZXMtMjAyNS4wNwogICAgfQoKICAgIGNvbmZpZ3VyYXRpb24gewogICAgICAgIHNjb3BlIHNvZnR3YXJlc3lzdGVtCiAgICB9Cn0=",
+    "structurizr.inspection.info" : "0",
+    "structurizr.inspection.ignore" : "2",
+    "structurizr.inspection.warning" : "0"
+  },
+  "views" : {
+    "configuration" : {
+      "styles" : {
+        "elements" : [ {
+          "background" : "#ffffff",
+          "color" : "#b45309",
+          "stroke" : "#b45309",
+          "tag" : "Admin"
+        }, {
+          "shape" : "Cylinder",
+          "tag" : "Banco de Dados"
+        }, {
+          "background" : "#ffffff",
+          "color" : "#2b6cb0",
+          "stroke" : "#2b6cb0",
+          "tag" : "Container"
+        }, {
+          "background" : "#ffffff",
+          "color" : "#666666",
+          "stroke" : "#666666",
+          "tag" : "External"
+        }, {
+          "shape" : "WebBrowser",
+          "tag" : "Navegador Web"
+        }, {
+          "background" : "#ffffff",
+          "tag" : "Person"
+        }, {
+          "background" : "#ffffff",
+          "color" : "#1168bd",
+          "stroke" : "#1168bd",
+          "tag" : "Software System"
+        } ]
+      },
+      "terminology" : { },
+      "themes" : [ "amazon-web-services-2025.07" ]
+    },
+    "containerViews" : [ {
+      "automaticLayout" : {
+        "edgeSeparation" : 50,
+        "nodeSeparation" : 50,
+        "rankDirection" : "LeftRight",
+        "rankSeparation" : 100,
+        "vertices" : true
+      },
+      "elements" : [ {
+        "id" : "1",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "2",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "3",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "5",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "8",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "11",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "13",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "15",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "17",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "21",
+        "x" : 0,
+        "y" : 0
+      } ],
+      "externalSoftwareSystemBoundariesVisible" : false,
+      "key" : "ContainerDiagram",
+      "name" : "Container View: Full Cycle Gateway",
+      "order" : 2,
+      "relationships" : [ {
+        "id" : "10"
+      }, {
+        "id" : "12"
+      }, {
+        "id" : "14"
+      }, {
+        "id" : "16"
+      }, {
+        "id" : "18"
+      }, {
+        "id" : "19"
+      }, {
+        "id" : "22"
+      }, {
+        "id" : "24"
+      }, {
+        "id" : "6"
+      }, {
+        "id" : "9"
+      } ],
+      "softwareSystemId" : "4"
+    } ],
+    "deploymentViews" : [ {
+      "automaticLayout" : {
+        "edgeSeparation" : 50,
+        "nodeSeparation" : 50,
+        "rankDirection" : "LeftRight",
+        "rankSeparation" : 100,
+        "vertices" : true
+      },
+      "elements" : [ {
+        "id" : "25",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "26",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "27",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "28",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "29",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "30",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "31",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "33",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "34",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "37",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "38",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "39",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "40",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "43",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "44",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "45",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "47",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "48",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "49",
+        "x" : 0,
+        "y" : 0
+      } ],
+      "environment" : "Live",
+      "key" : "LiveDeployment",
+      "name" : "Deployment View: Full Cycle Gateway - Live",
+      "order" : 3,
+      "relationships" : [ {
+        "id" : "32"
+      }, {
+        "id" : "35"
+      }, {
+        "id" : "36"
+      }, {
+        "id" : "41"
+      }, {
+        "id" : "42"
+      }, {
+        "id" : "46"
+      }, {
+        "id" : "50"
+      } ],
+      "softwareSystemId" : "4"
+    } ],
+    "systemContextViews" : [ {
+      "automaticLayout" : {
+        "edgeSeparation" : 50,
+        "nodeSeparation" : 50,
+        "rankDirection" : "LeftRight",
+        "rankSeparation" : 100,
+        "vertices" : true
+      },
+      "elements" : [ {
+        "id" : "1",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "2",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "3",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "4",
+        "x" : 0,
+        "y" : 0
+      } ],
+      "enterpriseBoundaryVisible" : true,
+      "key" : "ContextDiagram",
+      "name" : "System Context View: Full Cycle Gateway",
+      "order" : 1,
+      "relationships" : [ {
+        "id" : "20"
+      }, {
+        "id" : "23"
+      }, {
+        "id" : "7"
+      } ],
+      "softwareSystemId" : "4"
+    } ]
+  }
+}
