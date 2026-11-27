@@ -1,7 +1,7 @@
 ## ContainerDiagram
 
 ```mermaid
-graph LR
+graph TB
   linkStyle default fill:#ffffff
 
   subgraph diagram ["Container View: Full Cycle Gateway"]
@@ -49,7 +49,7 @@ graph LR
 ## ContextDiagram
 
 ```mermaid
-graph LR
+graph TB
   linkStyle default fill:#ffffff
 
   subgraph diagram ["System Context View: Full Cycle Gateway"]
@@ -73,20 +73,20 @@ graph LR
 ## LiveDeployment
 
 ```mermaid
-graph LR
+graph TB
   linkStyle default fill:#ffffff
 
   subgraph diagram ["Deployment View: Full Cycle Gateway - Live"]
     style diagram fill:#ffffff,stroke:#ffffff
 
     subgraph 25 ["US-East-1"]
-      style 25 fill:#ffffff,stroke:#444444,color:#444444
+      style 25 fill:#ffffff,stroke:#888888,color:#222222
 
       subgraph 26 ["Autoscaling group frontend"]
-        style 26 fill:#ffffff,stroke:#444444,color:#444444
+        style 26 fill:#ffffff,stroke:#888888,color:#222222
 
         subgraph 27 ["Amazon EC2 - Frontend"]
-          style 27 fill:#ffffff,stroke:#444444,color:#444444
+          style 27 fill:#ffffff,stroke:#888888,color:#222222
 
           28["<div style='font-weight: bold'>Painel de Controle</div><div style='font-size: 70%; margin-top: 0px'>[Container: Next.js]</div><div style='font-size: 80%; margin-top:10px'>Monitora as transações de<br />pagamento e seus status.</div>"]
           style 28 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
@@ -95,10 +95,10 @@ graph LR
       end
 
       subgraph 29 ["Autoscaling group backend"]
-        style 29 fill:#ffffff,stroke:#444444,color:#444444
+        style 29 fill:#ffffff,stroke:#888888,color:#222222
 
         subgraph 30 ["Amazon EC2 - Backend"]
-          style 30 fill:#ffffff,stroke:#444444,color:#444444
+          style 30 fill:#ffffff,stroke:#888888,color:#222222
 
           31["<div style='font-weight: bold'>Backend</div><div style='font-size: 70%; margin-top: 0px'>[Container: Nest.js]</div><div style='font-size: 80%; margin-top:10px'>API que recebe a solicitação<br />de pagamento.</div>"]
           style 31 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
@@ -107,31 +107,31 @@ graph LR
       end
 
       subgraph 33 ["Amazon EC2 - Processor"]
-        style 33 fill:#ffffff,stroke:#444444,color:#444444
+        style 33 fill:#ffffff,stroke:#888888,color:#222222
 
         34["<div style='font-weight: bold'>Processador de pagamentos</div><div style='font-size: 70%; margin-top: 0px'>[Container: Go]</div><div style='font-size: 80%; margin-top:10px'>Processa pagamento:<br />autorizando ou rejeitando.</div>"]
         style 34 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
       end
 
       subgraph 37 ["Managed Grafana"]
-        style 37 fill:#ffffff,stroke:#444444,color:#444444
+        style 37 fill:#ffffff,stroke:#888888,color:#222222
 
         38["<div style='font-weight: bold'>Dashboard de métricas</div><div style='font-size: 70%; margin-top: 0px'>[Container: Grafana]</div><div style='font-size: 80%; margin-top:10px'>Exibe métricas de pagamentos.</div>"]
         style 38 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
       end
 
       subgraph 39 ["Managed Prometheus"]
-        style 39 fill:#ffffff,stroke:#444444,color:#444444
+        style 39 fill:#ffffff,stroke:#888888,color:#222222
 
         40[("<div style='font-weight: bold'>Métricas de pagamento</div><div style='font-size: 70%; margin-top: 0px'>[Container: Prometheus]</div><div style='font-size: 80%; margin-top:10px'>Armazena métricas de<br />pagamento.</div>")]
         style 40 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
       end
 
       subgraph 43 ["Amazon RDS backend"]
-        style 43 fill:#ffffff,stroke:#444444,color:#444444
+        style 43 fill:#ffffff,stroke:#888888,color:#222222
 
         subgraph 44 ["MySQL - Backend"]
-          style 44 fill:#ffffff,stroke:#444444,color:#444444
+          style 44 fill:#ffffff,stroke:#888888,color:#222222
 
           45[("<div style='font-weight: bold'>Requisições de Transações</div><div style='font-size: 70%; margin-top: 0px'>[Container: MySQL schema]</div><div style='font-size: 80%; margin-top:10px'>Armazena as requisições de<br />transações de pagamento.</div>")]
           style 45 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
@@ -140,10 +140,10 @@ graph LR
       end
 
       subgraph 47 ["Amazon RDS processor"]
-        style 47 fill:#ffffff,stroke:#444444,color:#444444
+        style 47 fill:#ffffff,stroke:#888888,color:#222222
 
         subgraph 48 ["MySQL - Processor"]
-          style 48 fill:#ffffff,stroke:#444444,color:#444444
+          style 48 fill:#ffffff,stroke:#888888,color:#222222
 
           49[("<div style='font-weight: bold'>Transações</div><div style='font-size: 70%; margin-top: 0px'>[Container: MySQL schema]</div><div style='font-size: 80%; margin-top:10px'>Armazena as transações de<br />pagamento.</div>")]
           style 49 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0

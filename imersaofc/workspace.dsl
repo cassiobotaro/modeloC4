@@ -102,49 +102,90 @@ workspace "Imersão Full Cycle" {
     views {
         systemContext full_cycle_gateway "ContextDiagram" {
             include *
-            autoLayout
         }
 
         container full_cycle_gateway "ContainerDiagram" {
             include *
-            autoLayout lr
         }
 
         deployment full_cycle_gateway "Live" "LiveDeployment" {
             include *
-            autoLayout lr
         }
 
-        # Texto >= 4.5:1 sobre o fundo branco das caixas
+        # Caixas com fundo neutro e cor no texto e na borda.
+        # Texto: >= 4.5:1 sobre o fundo da caixa. Borda e setas: >= 3:1 contra
+        # o fundo da tela no tema claro (#ffffff) e no escuro (#111111).
         styles {
             element "Person" {
-                background #ffffff
-            }
-            element "Software System" {
-                background #ffffff
-                stroke #1168bd
-                color #1168bd
-            }
-            element "Container" {
-                background #ffffff
-                stroke #2b6cb0
-                color #2b6cb0
-            }
-            element "External" {
-                stroke #666666
-                color #666666
-                background #ffffff
-            }
-            element "Admin" {
-                stroke #b45309
-                color #b45309
-                background #ffffff
+                shape Person
             }
             element "Banco de Dados" {
                 shape Cylinder
             }
             element "Navegador Web" {
                 shape WebBrowser
+            }
+            # Rótulos mais largos para não quebrar nomes de tópicos
+            relationship "Relationship" {
+                width 300
+            }
+
+            light {
+                element "Element" {
+                    background #ffffff
+                }
+                element "Software System" {
+                    stroke #1168bd
+                    color #1168bd
+                }
+                element "Container" {
+                    stroke #2b6cb0
+                    color #2b6cb0
+                }
+                element "External" {
+                    stroke #666666
+                    color #666666
+                }
+                element "Admin" {
+                    stroke #b45309
+                    color #b45309
+                }
+                element "Deployment Node" {
+                    stroke #888888
+                    color #222222
+                }
+                relationship "Relationship" {
+                    color #555555
+                }
+            }
+
+            dark {
+                element "Element" {
+                    background #1c1c1c
+                }
+                element "Software System" {
+                    stroke #6cb4ff
+                    color #6cb4ff
+                }
+                element "Container" {
+                    stroke #8ec5ff
+                    color #8ec5ff
+                }
+                element "External" {
+                    stroke #b8b8b8
+                    color #b8b8b8
+                }
+                element "Admin" {
+                    stroke #f5a524
+                    color #f5a524
+                }
+                element "Deployment Node" {
+                    stroke #8a8a8a
+                    color #e0e0e0
+                }
+                relationship "Relationship" {
+                    color #bbbbbb
+                }
             }
         }
         theme amazon-web-services-2025.07
