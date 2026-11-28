@@ -70,7 +70,10 @@ Os diagramas acompanham o tema claro ou escuro do GitHub. O modelo fica em [`wor
 
 ## Código do Adaptador do Sistema Bancário Central
 
-<img alt="Código do Adaptador do Sistema Bancário Central" src="Code.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Code-dark.png">
+  <img alt="Código do Adaptador do Sistema Bancário Central" src="Code.png">
+</picture>
 
 ## Login: colaboração
 
@@ -90,7 +93,10 @@ Os diagramas acompanham o tema claro ou escuro do GitHub. O modelo fica em [`wor
 
 ## Login: sequência
 
-<img alt="Login: sequência" src="Dynamic-Sequence.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Dynamic-Sequence-dark.png">
+  <img alt="Login: sequência" src="Dynamic-Sequence.png">
+</picture>
 
 ## Implantação em desenvolvimento
 
