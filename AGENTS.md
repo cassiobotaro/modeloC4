@@ -11,7 +11,7 @@ As pastas `cms/`, `imersaofc/`, `internetbanking/` e `maonamassa/` seguem o mesm
 | `workspace.dsl` | Fonte do modelo e das views | Você |
 | `workspace.json` | Gerado pela interface do Structurizr a partir do DSL. Guarda o layout manual das views sem `autoLayout` | Só a interface do Structurizr |
 | `<View>.png`, `<View>-key.png` | Diagrama e legenda exportados no modo claro, um par por view | O export, rodado localmente |
-| `<View>-dark.png`, `<View>-key-dark.png` | O mesmo par exportado no modo escuro. As views de imagem do PlantUML (`Code` e `Dynamic-Sequence`, no `internetbanking`) não têm versão escura | O export, rodado localmente |
+| `<View>-dark.png`, `<View>-key-dark.png` | O mesmo par exportado no modo escuro. O export ignora a versão escura das views de imagem do PlantUML (`Code` e `Dynamic-Sequence`, no `internetbanking`): converta o SVG do campo `contentDark` do `workspace.json` para PNG, por exemplo com o Inkscape | O export, rodado localmente |
 | `README.md` | Mostra os diagramas no GitHub, com `<picture>` escolhendo o PNG claro ou escuro conforme o tema de quem lê | Você, ao criar ou remover uma view |
 | `docs/` (só em `cms/`) | Documentação importada pelo `!docs` | Você |
 | `theme.json` (só em `internetbanking/`) | Tema local referenciado pelo DSL | Você |

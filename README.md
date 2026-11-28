@@ -2,6 +2,18 @@
 
 Este repositório contém todos os diagramas contidos na [apresentação do modelo C4](slides.pdf).
 
+## Exemplos
+
+Cada pasta mostra os diagramas no próprio README, no tema claro ou escuro do GitHub.
+
+| Exemplo | O que é | Diagramas |
+|---|---|---|
+| [Experimento](experimento/) | Desenhos feitos à mão por pessoas desenvolvedoras para os requisitos de um CMS, antes do modelo C4 | 6 desenhos |
+| [CMS](cms/) | O CMS do experimento modelado em C4, com documentação dos requisitos | Contexto, containers, componentes, dinâmico e implantação |
+| [Mão na Massa CMS](maonamassa/) | Outro CMS, com aplicação web e aplicativo móvel | Contexto e containers |
+| [Imersão Full Cycle](imersaofc/) | Gateway de pagamentos implantado na AWS, com os ícones do tema da AWS | Contexto, containers e implantação |
+| [Sistema de Internet Banking](internetbanking/) | Tradução do exemplo do [c4model.com](https://c4model.com/example), com os sete tipos de diagrama do C4 | Panorama, contexto, containers, componentes, código, dinâmicos e implantação |
+
 ## Gerando os diagramas
 
 A imagem [`structurizr/structurizr`](https://hub.docker.com/r/structurizr/structurizr), executada via Docker, gera os diagramas. As funções abaixo encurtam os comandos. Elas usam sintaxe do zsh, então copie-as para o seu `~/.zshrc`.
