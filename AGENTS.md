@@ -11,7 +11,6 @@ As pastas `cms/`, `imersaofc/`, `internetbanking/` e `maonamassa/` seguem o mesm
 | `workspace.dsl` | Fonte do modelo e das views | Você |
 | `workspace.json` | Gerado pela interface do Structurizr a partir do DSL. Guarda o layout manual das views sem `autoLayout` | Só a interface do Structurizr |
 | `<View>.png`, `<View>-key.png` | Diagrama e legenda exportados, um par por view | O export, rodado localmente |
-| `diagramas.md` | Views exportadas em Mermaid | O export, rodado localmente |
 | `docs/` (só em `cms/`) | Documentação importada pelo `!docs` | Você |
 | `theme.json` (só em `internetbanking/`) | Tema local referenciado pelo DSL | Você |
 
