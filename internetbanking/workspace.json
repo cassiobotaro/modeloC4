@@ -5,7 +5,7 @@
   "description" : "Diagramas de exemplo do modelo C4 para um sistema fictício de Internet Banking.",
   "documentation" : { },
   "id" : 1,
-  "lastModifiedDate" : "2026-11-28T13:34:49Z",
+  "lastModifiedDate" : "2026-11-28T17:26:45Z",
   "model" : {
     "deploymentNodes" : [ {
       "children" : [ {
@@ -16,7 +16,7 @@
             "id" : "54",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "dev.wan.laptop.816c02f9-0c76-44bb-b64e-1e676796757d.f665f9c2-8961-4854-8f0b-6753f82d48c1"
+              "structurizr.dsl.identifier" : "dev.wan.laptop.995a614c-985a-4184-ba79-1cded3597a53.ec631747-bf93-449e-8f33-4b74223cd50d"
             },
             "relationships" : [ {
               "description" : "Faz requisições de API para",
@@ -33,7 +33,7 @@
           "instances" : "1",
           "name" : "Navegador Web",
           "properties" : {
-            "structurizr.dsl.identifier" : "dev.wan.laptop.816c02f9-0c76-44bb-b64e-1e676796757d"
+            "structurizr.dsl.identifier" : "dev.wan.laptop.995a614c-985a-4184-ba79-1cded3597a53"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Chrome, Firefox, Safari ou Edge"
@@ -45,7 +45,7 @@
               "id" : "57",
               "instanceId" : 1,
               "properties" : {
-                "structurizr.dsl.identifier" : "dev.wan.laptop.d0bee45a-56bc-4cfd-b7bc-717c65a80c9b.3ebb5919-863a-407c-89d6-44568bc977b9.84ffd49b-9066-4d00-89db-0695af7292d7"
+                "structurizr.dsl.identifier" : "dev.wan.laptop.0cc27950-be84-4c2f-b263-806d306b4dc0.90a842f4-734c-4fac-8950-d2baeb659fe7.b89b864c-f6ec-4714-9f25-2ade6673f6fc"
               },
               "relationships" : [ {
                 "description" : "Entrega",
@@ -61,7 +61,7 @@
             "instances" : "1",
             "name" : "Servidor Web",
             "properties" : {
-              "structurizr.dsl.identifier" : "dev.wan.laptop.d0bee45a-56bc-4cfd-b7bc-717c65a80c9b.3ebb5919-863a-407c-89d6-44568bc977b9"
+              "structurizr.dsl.identifier" : "dev.wan.laptop.0cc27950-be84-4c2f-b263-806d306b4dc0.90a842f4-734c-4fac-8950-d2baeb659fe7"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "nginx"
@@ -71,7 +71,7 @@
           "instances" : "1",
           "name" : "Contêiner do Servidor Web",
           "properties" : {
-            "structurizr.dsl.identifier" : "dev.wan.laptop.d0bee45a-56bc-4cfd-b7bc-717c65a80c9b"
+            "structurizr.dsl.identifier" : "dev.wan.laptop.0cc27950-be84-4c2f-b263-806d306b4dc0"
           },
           "tags" : "Element,Deployment Node,Docker",
           "technology" : "Contêiner Docker"
@@ -82,7 +82,7 @@
             "id" : "60",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "dev.wan.laptop.914028c8-29f1-405c-b903-29b1a328126d.d9b22373-650e-4bce-b990-76b11030c83f"
+              "structurizr.dsl.identifier" : "dev.wan.laptop.5a4e15d4-1e6a-4b33-a30e-aa0ba1079781.d8645b0b-7f42-4b77-af8d-3e153a9dcc58"
             },
             "relationships" : [ {
               "description" : "Lê e grava em",
@@ -120,7 +120,7 @@
           "instances" : "1",
           "name" : "Máquina Virtual Java",
           "properties" : {
-            "structurizr.dsl.identifier" : "dev.wan.laptop.914028c8-29f1-405c-b903-29b1a328126d"
+            "structurizr.dsl.identifier" : "dev.wan.laptop.5a4e15d4-1e6a-4b33-a30e-aa0ba1079781"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Eclipse Temurin - JDK 21 - LTS"
@@ -132,7 +132,7 @@
               "id" : "64",
               "instanceId" : 1,
               "properties" : {
-                "structurizr.dsl.identifier" : "dev.wan.laptop.8434d3f9-231c-4c0d-9581-7889130c0d3d.15d07ca8-ab0a-4c10-bc93-15b53a1ae849.developerDatabaseInstance"
+                "structurizr.dsl.identifier" : "dev.wan.laptop.943a68f2-53d6-4927-8a08-648d4dcd3ae8.30429aa1-f539-40a2-9190-cf18fbc7ce98.developerDatabaseInstance"
               },
               "tags" : "Container Instance"
             } ],
@@ -141,7 +141,7 @@
             "instances" : "1",
             "name" : "Servidor de Banco de Dados",
             "properties" : {
-              "structurizr.dsl.identifier" : "dev.wan.laptop.8434d3f9-231c-4c0d-9581-7889130c0d3d.15d07ca8-ab0a-4c10-bc93-15b53a1ae849"
+              "structurizr.dsl.identifier" : "dev.wan.laptop.943a68f2-53d6-4927-8a08-648d4dcd3ae8.30429aa1-f539-40a2-9190-cf18fbc7ce98"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "MySQL 8.4 LTS"
@@ -151,7 +151,7 @@
           "instances" : "1",
           "name" : "Contêiner do Servidor de Banco de Dados",
           "properties" : {
-            "structurizr.dsl.identifier" : "dev.wan.laptop.8434d3f9-231c-4c0d-9581-7889130c0d3d"
+            "structurizr.dsl.identifier" : "dev.wan.laptop.943a68f2-53d6-4927-8a08-648d4dcd3ae8"
           },
           "tags" : "Element,Deployment Node,Docker",
           "technology" : "Contêiner Docker"
@@ -163,7 +163,7 @@
               "id" : "68",
               "instanceId" : 1,
               "properties" : {
-                "structurizr.dsl.identifier" : "dev.wan.laptop.0227f921-8659-4550-81c7-25e8d6a2403a.7b4c43f4-4834-411d-a542-01776b585053.56f911ee-de3c-4c0f-952d-3d574d87356f"
+                "structurizr.dsl.identifier" : "dev.wan.laptop.690e4809-a7f3-4ab2-b0b9-2066ff197472.25a0e50a-c3c3-44a5-96bc-a037acf09bfc.1f787682-c700-47c0-963c-c2355fe74410"
               },
               "tags" : "Container Instance"
             } ],
@@ -172,7 +172,7 @@
             "instances" : "1",
             "name" : "Servidor de Extratos",
             "properties" : {
-              "structurizr.dsl.identifier" : "dev.wan.laptop.0227f921-8659-4550-81c7-25e8d6a2403a.7b4c43f4-4834-411d-a542-01776b585053"
+              "structurizr.dsl.identifier" : "dev.wan.laptop.690e4809-a7f3-4ab2-b0b9-2066ff197472.25a0e50a-c3c3-44a5-96bc-a037acf09bfc"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "MinIO"
@@ -182,7 +182,7 @@
           "instances" : "1",
           "name" : "Contêiner do Servidor de Extratos",
           "properties" : {
-            "structurizr.dsl.identifier" : "dev.wan.laptop.0227f921-8659-4550-81c7-25e8d6a2403a"
+            "structurizr.dsl.identifier" : "dev.wan.laptop.690e4809-a7f3-4ab2-b0b9-2066ff197472"
           },
           "tags" : "Element,Deployment Node,Docker",
           "technology" : "Contêiner Docker"
@@ -192,14 +192,14 @@
           "instances" : "1",
           "name" : "Simple Email Service Simulado",
           "properties" : {
-            "structurizr.dsl.identifier" : "dev.wan.laptop.569315ba-f3f7-4111-95a3-86851cc410a1"
+            "structurizr.dsl.identifier" : "dev.wan.laptop.840587ef-2657-4096-8ae0-1c526ec556aa"
           },
           "softwareSystemInstances" : [ {
             "environment" : "Desenvolvimento",
             "id" : "71",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "dev.wan.laptop.569315ba-f3f7-4111-95a3-86851cc410a1.a3774bae-5c8a-4918-b94f-7bd73ab6c519"
+              "structurizr.dsl.identifier" : "dev.wan.laptop.840587ef-2657-4096-8ae0-1c526ec556aa.811d541e-66cd-4dbd-9292-cff5fd56ddc3"
             },
             "softwareSystemId" : "2",
             "tags" : "Software System Instance"
@@ -223,14 +223,14 @@
           "instances" : "1",
           "name" : "corebanking-dev",
           "properties" : {
-            "structurizr.dsl.identifier" : "dev.wan.35285245-ae8b-4714-a81c-886645f44160.9dd0ff45-707b-4714-9903-a7c9df8f393b"
+            "structurizr.dsl.identifier" : "dev.wan.41bfc2e5-5548-40e3-bcec-e76a8d50eccf.577f1dab-181e-47b4-ab0e-73193f1fd653"
           },
           "softwareSystemInstances" : [ {
             "environment" : "Desenvolvimento",
             "id" : "75",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "dev.wan.35285245-ae8b-4714-a81c-886645f44160.9dd0ff45-707b-4714-9903-a7c9df8f393b.bc611a55-04fc-409c-8773-4e744d030dc0"
+              "structurizr.dsl.identifier" : "dev.wan.41bfc2e5-5548-40e3-bcec-e76a8d50eccf.577f1dab-181e-47b4-ab0e-73193f1fd653.774eaf2e-168a-47a5-bb69-e3e689088e0d"
             },
             "softwareSystemId" : "5",
             "tags" : "Software System Instance"
@@ -243,7 +243,7 @@
         "instances" : "1",
         "name" : "Data Center do Big Bank",
         "properties" : {
-          "structurizr.dsl.identifier" : "dev.wan.35285245-ae8b-4714-a81c-886645f44160"
+          "structurizr.dsl.identifier" : "dev.wan.41bfc2e5-5548-40e3-bcec-e76a8d50eccf"
         },
         "tags" : "Element,Deployment Node"
       } ],
@@ -264,7 +264,7 @@
           "id" : "79",
           "instanceId" : 1,
           "properties" : {
-            "structurizr.dsl.identifier" : "live.customerComputer.webBrowser.3fdbf4ad-85aa-4912-bf1e-dbd9c18c7dd0"
+            "structurizr.dsl.identifier" : "live.customerComputer.webBrowser.97c46d07-5385-4e1e-a725-4d4eeedd5d30"
           },
           "relationships" : [ {
             "description" : "Faz requisições de API para",
@@ -302,14 +302,14 @@
         "instances" : "1",
         "name" : "corebanking-live",
         "properties" : {
-          "structurizr.dsl.identifier" : "live.7855d2a5-304e-4b92-85a0-3b70ff97ebb1.bf9766b0-3c8e-4d78-8aa7-811850be5e1c"
+          "structurizr.dsl.identifier" : "live.3460ce03-d671-4783-8bc1-9c5c4f41f244.8a3ade25-012e-4343-9b83-014565b41a89"
         },
         "softwareSystemInstances" : [ {
           "environment" : "Produção",
           "id" : "82",
           "instanceId" : 1,
           "properties" : {
-            "structurizr.dsl.identifier" : "live.7855d2a5-304e-4b92-85a0-3b70ff97ebb1.bf9766b0-3c8e-4d78-8aa7-811850be5e1c.d36ab5b5-9d13-4ac6-95f2-f628470482af"
+            "structurizr.dsl.identifier" : "live.3460ce03-d671-4783-8bc1-9c5c4f41f244.8a3ade25-012e-4343-9b83-014565b41a89.2011e05e-6922-4135-a1be-34f896d2357f"
           },
           "softwareSystemId" : "5",
           "tags" : "Software System Instance"
@@ -323,7 +323,7 @@
       "instances" : "1",
       "name" : "Data Center do Big Bank",
       "properties" : {
-        "structurizr.dsl.identifier" : "live.7855d2a5-304e-4b92-85a0-3b70ff97ebb1",
+        "structurizr.dsl.identifier" : "live.3460ce03-d671-4783-8bc1-9c5c4f41f244",
         "structurizr.inspection.model.deploymentnode.technology" : "ignore"
       },
       "tags" : "Element,Deployment Node"
@@ -336,7 +336,7 @@
             "id" : "87",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "live.aws-region.s3.staticContentBucket.ca571738-0f44-4101-aee7-569c40588c3e"
+              "structurizr.dsl.identifier" : "live.aws-region.s3.staticContentBucket.25e1f3df-35b6-455f-8212-be4132b2910c"
             },
             "relationships" : [ {
               "description" : "Entrega",
@@ -389,7 +389,7 @@
               "id" : "94",
               "instanceId" : 1,
               "properties" : {
-                "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562.bba3aea9-c196-4e04-bb1b-d08d0b53a5e8.a0496ba9-0428-44c6-82d1-221a1501e5af.backendInstance"
+                "structurizr.dsl.identifier" : "live.aws-region.9a5aaa2a-e61c-41ae-a386-620cbad136c5.eb0b03c0-a5e5-4550-9e2f-442b2e726cd9.e1c12c20-feae-4c66-a455-1f6f96047ce9.backendInstance"
               },
               "relationships" : [ {
                 "description" : "Envia e-mails aos clientes usando",
@@ -427,7 +427,7 @@
             "instances" : "1",
             "name" : "Máquina Virtual Java",
             "properties" : {
-              "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562.bba3aea9-c196-4e04-bb1b-d08d0b53a5e8.a0496ba9-0428-44c6-82d1-221a1501e5af"
+              "structurizr.dsl.identifier" : "live.aws-region.9a5aaa2a-e61c-41ae-a386-620cbad136c5.eb0b03c0-a5e5-4550-9e2f-442b2e726cd9.e1c12c20-feae-4c66-a455-1f6f96047ce9"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "Eclipse Temurin - JDK 21 - LTS"
@@ -437,7 +437,7 @@
           "instances" : "1..10",
           "name" : "Contêiner do Backend",
           "properties" : {
-            "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562.bba3aea9-c196-4e04-bb1b-d08d0b53a5e8"
+            "structurizr.dsl.identifier" : "live.aws-region.9a5aaa2a-e61c-41ae-a386-620cbad136c5.eb0b03c0-a5e5-4550-9e2f-442b2e726cd9"
           },
           "tags" : "Element,Deployment Node,Docker",
           "technology" : "Contêiner Docker"
@@ -447,7 +447,7 @@
         "instances" : "1",
         "name" : "Computação Serverless",
         "properties" : {
-          "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562"
+          "structurizr.dsl.identifier" : "live.aws-region.9a5aaa2a-e61c-41ae-a386-620cbad136c5"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "AWS Fargate"
@@ -459,7 +459,7 @@
             "id" : "101",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "live.aws-region.73377176-8abd-4e8e-a2a6-dcf73faf89d2.bae0bfd9-294a-4745-aa4c-962c75f21237.dbInstance"
+              "structurizr.dsl.identifier" : "live.aws-region.69c15b26-d2d3-4e19-b53a-4efd8f6c4bd5.e80d40a2-1259-49fa-955b-b20f10337787.dbInstance"
             },
             "tags" : "Container Instance"
           } ],
@@ -468,7 +468,7 @@
           "instances" : "1",
           "name" : "Servidor de Banco de Dados",
           "properties" : {
-            "structurizr.dsl.identifier" : "live.aws-region.73377176-8abd-4e8e-a2a6-dcf73faf89d2.bae0bfd9-294a-4745-aa4c-962c75f21237"
+            "structurizr.dsl.identifier" : "live.aws-region.69c15b26-d2d3-4e19-b53a-4efd8f6c4bd5.e80d40a2-1259-49fa-955b-b20f10337787"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "MySQL 8.4 LTS"
@@ -478,7 +478,7 @@
         "instances" : "1",
         "name" : "Banco de Dados Relacional Gerenciado",
         "properties" : {
-          "structurizr.dsl.identifier" : "live.aws-region.73377176-8abd-4e8e-a2a6-dcf73faf89d2"
+          "structurizr.dsl.identifier" : "live.aws-region.69c15b26-d2d3-4e19-b53a-4efd8f6c4bd5"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "Amazon Relational Database Service"
@@ -533,7 +533,7 @@
         "id" : "84",
         "instanceId" : 1,
         "properties" : {
-          "structurizr.dsl.identifier" : "live.aws-region.105103ed-1339-4d1e-add7-4fc208557f56"
+          "structurizr.dsl.identifier" : "live.aws-region.884bb68f-f327-4db8-88d3-aacc6ac74ad3"
         },
         "softwareSystemId" : "2",
         "tags" : "Software System Instance"
