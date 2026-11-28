@@ -4,7 +4,7 @@ Este repositório guarda os exemplos de diagramas C4 da [apresentação](slides.
 
 ## Estrutura de cada exemplo
 
-As pastas `cms/`, `imersaofc/`, `intencoes/`, `internetbanking/` e `maonamassa/` seguem o mesmo formato:
+As pastas `cms/`, `imersaofc/`, `internetbanking/` e `maonamassa/` seguem o mesmo formato:
 
 | Arquivo | Papel | Quem altera |
 |---|---|---|
@@ -15,11 +15,13 @@ As pastas `cms/`, `imersaofc/`, `intencoes/`, `internetbanking/` e `maonamassa/`
 | `docs/` (só em `cms/`) | Documentação importada pelo `!docs` | Você |
 | `theme.json`, ícones `.png` | Tema e ícones locais referenciados pelo DSL | Você |
 
+A pasta `experimento/` não é um exemplo: ela guarda as fotos dos desenhos feitos à mão no experimento da apresentação e não tem DSL.
+
 ## Regras
 
 - Edite só o `workspace.dsl`. Nunca edite o `workspace.json` à mão: ele guarda posições de elementos e vértices de relações ligados aos identificadores do modelo.
 - Não renomeie identificadores de elementos nem chaves de views (`"ContainerDiagram"`, `"SystemContext"` etc.). O layout salvo no `workspace.json` se perde quando a chave muda.
-- Use temas embutidos na imagem Docker (`theme amazon-web-services-2025.07`) ou arquivos locais. O serviço `static.structurizr.com` foi desativado em 30/09/2026, e o `validate` falha quando não consegue baixar um tema. Hoje `intencoes` e `maonamassa` ainda apontam para ele e falham na validação.
+- Use temas embutidos na imagem Docker (`theme amazon-web-services-2025.07`) ou arquivos locais. O serviço `static.structurizr.com` foi desativado em 30/09/2026, e o `validate` falha quando não consegue baixar um tema.
 - Escreva nomes, descrições e rótulos em português. As palavras-chave do DSL ficam em inglês.
 - Use a sintaxe atual do DSL. Não escreva `enterprise`, `!extend`, `!ref`, `branding`, `dashed true|false` nem `location`.
 - Nos estilos de cor, defina blocos `light { }` e `dark { }`, como em `cms/` e `imersaofc/`. O texto precisa de contraste mínimo de 4,5:1 sobre o fundo da caixa, e bordas e setas de 3:1 contra o fundo da tela (`#ffffff` no claro, `#111111` no escuro).
