@@ -1,0 +1,51 @@
+name: Valida DSL
+
+on:
+  push:
+    paths:
+      - "**/*.dsl"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "**/*.dsl"
+      - ".github/workflows/validate.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # Mesma versão usada localmente; atualizar de propósito, não por acaso
+  STRUCTURIZR_IMAGE: structurizr/structurizr:2026.10.26
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Baixa a imagem do Structurizr
+        run: docker pull --quiet "$STRUCTURIZR_IMAGE"
+
+      - name: Valida os arquivos .dsl
+        run: |
+          falhas=0
+          while IFS= read -r arquivo; do
+            dir=$(dirname "$arquivo")
+            echo "::group::$arquivo"
+            # STRUCTURIZR_THEMES resolve offline os temas embutidos na imagem
+            if ! docker run --rm \
+                -u "$(id -u):$(id -g)" \
+                -v "$PWD/$dir":/usr/local/structurizr \
+                -e STRUCTURIZR_THEMES=/usr/local/structurizr-themes \
+                "$STRUCTURIZR_IMAGE" validate -workspace "$(basename "$arquivo")"; then
+              echo "::error file=$arquivo::Structurizr não conseguiu validar $arquivo"
+              falhas=$((falhas + 1))
+            fi
+            echo "::endgroup::"
+          done < <(git ls-files '*.dsl')
+
+          if [ "$falhas" -gt 0 ]; then
+            echo "$falhas arquivo(s) .dsl com erro"
+            exit 1
+          fi
