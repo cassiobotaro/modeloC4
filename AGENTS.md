@@ -10,11 +10,13 @@ As pastas `cms/`, `imersaofc/`, `internetbanking/` e `maonamassa/` seguem o mesm
 |---|---|---|
 | `workspace.dsl` | Fonte do modelo e das views | Você |
 | `workspace.json` | Gerado pela interface do Structurizr a partir do DSL. Guarda o layout manual das views sem `autoLayout` | Só a interface do Structurizr |
-| `<View>.png`, `<View>-key.png` | Diagrama e legenda exportados, um par por view | O export, rodado localmente |
+| `<View>.png`, `<View>-key.png` | Diagrama e legenda exportados no modo claro, um par por view | O export, rodado localmente |
+| `<View>-dark.png`, `<View>-key-dark.png` | O mesmo par exportado no modo escuro. As views de imagem do PlantUML (`Code` e `Dynamic-Sequence`, no `internetbanking`) não têm versão escura | O export, rodado localmente |
+| `README.md` | Mostra os diagramas no GitHub, com `<picture>` escolhendo o PNG claro ou escuro conforme o tema de quem lê | Você, ao criar ou remover uma view |
 | `docs/` (só em `cms/`) | Documentação importada pelo `!docs` | Você |
 | `theme.json` (só em `internetbanking/`) | Tema local referenciado pelo DSL | Você |
 
-A pasta `experimento/` não é um exemplo: ela guarda as fotos dos desenhos feitos à mão no experimento da apresentação e não tem DSL.
+A pasta `experimento/` não é um exemplo: ela guarda as fotos dos desenhos feitos à mão no experimento da apresentação, com um `README.md` que as mostra, e não tem DSL.
 
 ## Regras
 
@@ -57,7 +59,7 @@ docker run --rm -u $(id -u):$(id -g) -v "$PWD":/usr/local/structurizr \
     -workspace workspace.json -format png -output diagrams
 ```
 
-Exporte a partir do `workspace.json`, nunca do `workspace.dsl`: o export do DSL ignora o layout manual. Por isso, depois de mudar o DSL, abra o exemplo na interface para atualizar o `workspace.json` antes de exportar. Os PNGs versionados ficam na raiz da pasta, então copie-os de `diagrams/` para lá. O README traz atalhos zsh para estes comandos.
+Exporte a partir do `workspace.json`, nunca do `workspace.dsl`: o export do DSL ignora o layout manual. Por isso, depois de mudar o DSL, abra o exemplo na interface para atualizar o `workspace.json` antes de exportar. Os PNGs versionados ficam na raiz da pasta, então copie-os de `diagrams/` para lá. Depois rode o export de novo com `-mode dark` e copie os PNGs para a raiz com o sufixo `-dark` antes da extensão (`Containers-dark.png`, `Containers-key-dark.png`). O README traz atalhos zsh para estes comandos.
 
 ## CI
 
