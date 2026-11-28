@@ -24,7 +24,7 @@ A pasta `experimento/` não é um exemplo: ela guarda as fotos dos desenhos feit
 - Use temas embutidos na imagem Docker (`theme amazon-web-services-2025.07`) ou arquivos locais. O serviço `static.structurizr.com` foi desativado em 30/09/2026, e o `validate` falha quando não consegue baixar um tema.
 - Escreva nomes, descrições e rótulos em português. As palavras-chave do DSL ficam em inglês.
 - Use a sintaxe atual do DSL. Não escreva `enterprise`, `!extend`, `!ref`, `branding`, `dashed true|false` nem `location`.
-- Nos estilos de cor, defina blocos `light { }` e `dark { }`, como em `cms/` e `imersaofc/`. O texto precisa de contraste mínimo de 4,5:1 sobre o fundo da caixa, e bordas e setas de 3:1 contra o fundo da tela (`#ffffff` no claro, `#111111` no escuro).
+- Garanta o contraste nos dois modos, claro e escuro: o texto precisa de no mínimo 4,5:1 sobre o fundo da caixa, e bordas e setas de 3:1 contra o fundo da tela (`#ffffff` no claro, `#111111` no escuro). Elementos sem cor definida também contam, porque o Structurizr calcula a borda a partir do fundo e ela pode sumir. Separar as cores em blocos `light { }` e `dark { }`, como em `cms/`, `imersaofc/` e `maonamassa/`, não é obrigatório, mas é a boa prática: uma cor de texto ou borda raramente passa nos dois fundos ao mesmo tempo. A exceção é o `internetbanking/`, que reproduz o exemplo do c4model.com e deve ficar fiel às cores do original, mesmo abaixo desses contrastes.
 
 ## Comandos
 

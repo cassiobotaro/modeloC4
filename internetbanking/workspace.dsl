@@ -308,94 +308,42 @@ workspace "Sistema de Internet Banking" {
     }
 
     views {
-        # Formas e espessuras ficam no tema local; cores ficam aqui, por modo.
+        # Formas e espessuras ficam no tema local; cores ficam aqui.
         theme theme.json
 
         styles {
-            # Texto: >= 4,5:1 sobre o fundo da caixa. Borda: >= 3:1 contra o
-            # fundo da tela (#ffffff no claro, #111111 no escuro). A laranja
-            # (#ed8609) e a azul-esverdeada (#1a849c) do original ficam abaixo
-            # disso no claro e foram escurecidas.
-            light {
-                element "Element" {
-                    background #ffffff
-                }
-                element "Cliente" {
-                    color #297e06
-                    stroke #297e06
-                }
-                element "Equipe do Banco" {
-                    color #1a7a90
-                    stroke #1a7a90
-                }
-                element "Sistema de Internet Banking" {
-                    color #1168bd
-                    stroke #1168bd
-                }
-                element "Container" {
-                    color #1168bd
-                    stroke #1168bd
-                }
-                element "Component" {
-                    color #1168bd
-                    stroke #1168bd
-                }
-                element "Amazon Simple Email Service" {
-                    color #bf101d
-                    stroke #bf101d
-                }
-                element "Sistema Bancário Central" {
-                    color #b45309
-                    stroke #b45309
-                }
-                element "Caixa Eletrônico" {
-                    color #8411bd
-                    stroke #8411bd
-                }
-                relationship "Relationship" {
-                    color #555555
-                }
+            # Cores do original do c4model.com, iguais nos modos claro e escuro
+            element "Cliente" {
+                color #297e06
+                stroke #297e06
             }
-
-            dark {
-                element "Element" {
-                    background #1c1c1c
-                }
-                element "Cliente" {
-                    color #5cc93a
-                    stroke #5cc93a
-                }
-                element "Equipe do Banco" {
-                    color #4fc3de
-                    stroke #4fc3de
-                }
-                element "Sistema de Internet Banking" {
-                    color #6cb4ff
-                    stroke #6cb4ff
-                }
-                element "Container" {
-                    color #6cb4ff
-                    stroke #6cb4ff
-                }
-                element "Component" {
-                    color #6cb4ff
-                    stroke #6cb4ff
-                }
-                element "Amazon Simple Email Service" {
-                    color #ff7a7a
-                    stroke #ff7a7a
-                }
-                element "Sistema Bancário Central" {
-                    color #ed8609
-                    stroke #ed8609
-                }
-                element "Caixa Eletrônico" {
-                    color #c58af9
-                    stroke #c58af9
-                }
-                relationship "Relationship" {
-                    color #bbbbbb
-                }
+            element "Equipe do Banco" {
+                color #1a849c
+                stroke #1a849c
+            }
+            element "Sistema de Internet Banking" {
+                color #1168bd
+                stroke #1168bd
+            }
+            element "Container" {
+                color #1168bd
+                stroke #1168bd
+            }
+            element "Component" {
+                color #1168bd
+                stroke #1168bd
+            }
+            element "Amazon Simple Email Service" {
+                color #bf101d
+                stroke #bf101d
+            }
+            element "Sistema Bancário Central" {
+                color #ed8609
+                stroke #ed8609
+            }
+            element "Caixa Eletrônico" {
+                color #8411bd
+                stroke #8411bd
             }
         }
 

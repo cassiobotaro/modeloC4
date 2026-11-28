@@ -1,6 +1,6 @@
 {
     "name": "Internet Banking",
-    "description": "Formas e espessuras do exemplo de Internet Banking do c4model.com, com as tags traduzidas. As cores ficam no workspace.dsl, separadas por modo claro e escuro.",
+    "description": "Formas e espessuras do exemplo de Internet Banking do c4model.com, com as tags traduzidas. As cores ficam no workspace.dsl.",
     "elements": [
         {
             "tag": "Element",
