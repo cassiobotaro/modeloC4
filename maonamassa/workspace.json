@@ -1,171 +1,271 @@
 {
-  "id" : 1,
-  "name" : "Mão na Massa CMS",
-  "description" : "Description",
-  "lastModifiedDate" : "2023-04-24T23:23:21Z",
-  "properties" : {
-    "structurizr.dsl" : "d29ya3NwYWNlICJNw6NvIG5hIE1hc3NhIENNUyIgewogICAgbW9kZWwgewogICAgICAgIGNsaWVudCA9IHBlcnNvbiAiVXN1w6FyaW8iICJDb25zdW1pZG9yIGRlIGNvbnRlw7pkby4iCiAgICAgICAgYWRtaW4gPSBwZXJzb24gIkFkbWluIiAiQWRtaW5pc3RyYWRvciBkZSBjb250ZcO6ZG8uIgoKICAgICAgICBjbXMgPSBzb2Z0d2FyZVN5c3RlbSAiTcOjbyBuYSBNYXNzYSBDTVMiIHsKICAgICAgICAgICAgZnJvbnR3ZWIgPSBjb250YWluZXIgIlBsYXRhZm9ybWEgV0VCIC0gU1BBIiAiUHJvdmVyIGNvbnRlw7pkbyBwYXJhIHVzdWFyaW9zIGUgYWNlc3NvIGFkbWluaXN0cmF0aXZvIGFvIENNUy4iICJWdWUuanMiCiAgICAgICAgICAgIGZyb250bW9iaWxlID0gY29udGFpbmVyICJNb2JpbGUiICJQcm92ZXIgY29udGXDumRvIHBhcmEgdXN1YXJpb3MgZSBhY2Vzc28gYWRtaW5pc3RyYXRpdm8gYW8gQ01TLiIgIkZsdXR0ZXIiCiAgICAgICAgICAgIGJhY2thcGkgPSBjb250YWluZXIgIkJhY2tlbmQiICJHZXJlbmNpYXIgZSBwcm92ZXIgY29udGXDumRvcyBkYSBwbGF0YWZvcm1hIGUgY29udHJvbGUgZGUgYWNlc3NvLiIgIk5lc3RKUywgVHlwZXNjcmlwdCIKICAgICAgICAgICAgYmQgPSBjb250YWluZXIgIkJhbmNvIGRlIGRhZG9zIFNRTCIgIkFybWF6ZW5hciBpbmZvcm1hw6fDtWVzIGRvcyB1c3XDoXJpb3MgZSBkZSBjb250ZcO6ZG8uIiAiUG9zdGdyZVNRTCIKICAgICAgICB9CiAgICAgICAgY2xpZW50IC0+IGZyb250d2ViICJBY2Vzc2EgbyBjb250ZcO6ZG8gZGEiICJIVFRQUyIKICAgICAgICBjbGllbnQgLT4gZnJvbnRtb2JpbGUgIkFjZXNzYSBvIGNvbnRlw7pkbyBkbyIgIkhUVFBTIgogICAgICAgIGFkbWluIC0+IGZyb250d2ViICJBY2Vzc2EgcGFpbmVsIGFkbWluaXN0cmF0aXZvIGRhIiAiSFRUUFMiCiAgICAgICAgYWRtaW4gLT4gZnJvbnRtb2JpbGUgIkFjZXNzYSBwYWluZWwgYWRtaW5pc3RyYXRpdm8gZG8iICJIVFRQUyIKICAgICAgICBmcm9udHdlYiAtPiBiYWNrYXBpICJSZWFsaXphIGNoYW1hZGFzIGRlIGFwaSBubyIgIkhUVFBTLCBKU09OIgogICAgICAgIGZyb250bW9iaWxlIC0+IGJhY2thcGkgIlJlYWxpemEgY2hhbWFkYXMgZGUgYXBpIG5vIiAiSFRUUFMsIEpTT04iCiAgICAgICAgYmFja2FwaSAtPiBiZCAiTMOqIGUgZXNjcmV2ZSBubyIKICAgIH0KCiAgICB2aWV3cyB7CiAgICAgICAgc3lzdGVtQ29udGV4dCBjbXMgIkNvbnRleHREaWFncmFtIiB7CiAgICAgICAgICAgIGluY2x1ZGUgKgogICAgICAgICAgICBhdXRvTGF5b3V0CiAgICAgICAgfQoKICAgICAgICBjb250YWluZXIgY21zICJDb250YWluZXJEaWFncmFtIiB7CiAgICAgICAgICAgIGluY2x1ZGUgKgogICAgICAgICAgICBhdXRvTGF5b3V0IGxyCiAgICAgICAgfQogICAgICAgIHRoZW1lICJkZWZhdWx0IgoKICAgIH0KfQo="
+  "configuration" : {
+    "scope" : "SoftwareSystem"
   },
-  "configuration" : { },
+  "description" : "Description",
+  "documentation" : { },
+  "id" : 1,
+  "lastModifiedDate" : "2026-11-28T17:27:21Z",
   "model" : {
     "people" : [ {
+      "description" : "Administrador de conteúdo.",
       "id" : "1",
-      "tags" : "Element,Person",
-      "properties" : {
-        "structurizr.dsl.identifier" : "client"
-      },
-      "name" : "Usuário",
-      "description" : "Consumidor de conteúdo.",
-      "relationships" : [ {
-        "id" : "8",
-        "tags" : "Relationship",
-        "sourceId" : "1",
-        "destinationId" : "4",
-        "description" : "Acessa o conteúdo da",
-        "technology" : "HTTPS"
-      }, {
-        "id" : "9",
-        "sourceId" : "1",
-        "destinationId" : "3",
-        "description" : "Acessa o conteúdo da",
-        "technology" : "HTTPS",
-        "linkedRelationshipId" : "8"
-      }, {
-        "id" : "10",
-        "tags" : "Relationship",
-        "sourceId" : "1",
-        "destinationId" : "5",
-        "description" : "Acessa o conteúdo do",
-        "technology" : "HTTPS"
-      } ],
-      "location" : "Unspecified"
-    }, {
-      "id" : "2",
-      "tags" : "Element,Person",
+      "name" : "Admin",
       "properties" : {
         "structurizr.dsl.identifier" : "admin"
       },
-      "name" : "Admin",
-      "description" : "Administrador de conteúdo.",
       "relationships" : [ {
-        "id" : "11",
-        "tags" : "Relationship",
-        "sourceId" : "2",
-        "destinationId" : "4",
-        "description" : "Acessa painel administrativo da",
-        "technology" : "HTTPS"
+        "description" : "Administra o conteúdo do",
+        "destinationId" : "3",
+        "id" : "8",
+        "sourceId" : "1",
+        "tags" : "Relationship"
       }, {
+        "description" : "Administra o conteúdo usando",
+        "destinationId" : "4",
+        "id" : "10",
+        "sourceId" : "1",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Person"
+    }, {
+      "description" : "Consumidor de conteúdo.",
+      "id" : "2",
+      "name" : "Usuário",
+      "properties" : {
+        "structurizr.dsl.identifier" : "client"
+      },
+      "relationships" : [ {
+        "description" : "Lê o conteúdo publicado no",
+        "destinationId" : "3",
+        "id" : "9",
+        "sourceId" : "2",
+        "tags" : "Relationship"
+      }, {
+        "description" : "Lê o conteúdo usando",
+        "destinationId" : "4",
+        "id" : "11",
+        "sourceId" : "2",
+        "tags" : "Relationship"
+      }, {
+        "description" : "Lê o conteúdo usando",
+        "destinationId" : "5",
         "id" : "12",
         "sourceId" : "2",
-        "destinationId" : "3",
-        "description" : "Acessa painel administrativo da",
-        "technology" : "HTTPS",
-        "linkedRelationshipId" : "11"
-      }, {
-        "id" : "13",
-        "tags" : "Relationship",
-        "sourceId" : "2",
-        "destinationId" : "5",
-        "description" : "Acessa painel administrativo do",
-        "technology" : "HTTPS"
+        "tags" : "Relationship"
       } ],
-      "location" : "Unspecified"
+      "tags" : "Element,Person"
     } ],
     "softwareSystems" : [ {
-      "id" : "3",
-      "tags" : "Element,Software System",
-      "properties" : {
-        "structurizr.dsl.identifier" : "cms"
-      },
-      "name" : "Mão na Massa CMS",
-      "location" : "Unspecified",
       "containers" : [ {
-        "id" : "5",
-        "tags" : "Element,Container",
-        "properties" : {
-          "structurizr.dsl.identifier" : "frontmobile"
-        },
-        "name" : "Mobile",
-        "description" : "Prover conteúdo para usuarios e acesso administrativo ao CMS.",
-        "relationships" : [ {
-          "id" : "15",
-          "tags" : "Relationship",
-          "sourceId" : "5",
-          "destinationId" : "6",
-          "description" : "Realiza chamadas de api no",
-          "technology" : "HTTPS, JSON"
-        } ],
-        "technology" : "Flutter",
-        "documentation" : { }
-      }, {
-        "id" : "7",
-        "tags" : "Element,Container",
-        "properties" : {
-          "structurizr.dsl.identifier" : "bd"
-        },
-        "name" : "Banco de dados SQL",
-        "description" : "Armazenar informações dos usuários e de conteúdo.",
-        "technology" : "PostgreSQL",
-        "documentation" : { }
-      }, {
+        "description" : "Oferece o conteúdo aos usuários e o painel administrativo pelo navegador.",
+        "documentation" : { },
         "id" : "4",
-        "tags" : "Element,Container",
+        "name" : "Aplicação Web (SPA)",
         "properties" : {
           "structurizr.dsl.identifier" : "frontweb"
         },
-        "name" : "Plataforma WEB - SPA",
-        "description" : "Prover conteúdo para usuarios e acesso administrativo ao CMS.",
         "relationships" : [ {
-          "id" : "14",
-          "tags" : "Relationship",
-          "sourceId" : "4",
+          "description" : "Faz chamadas de API para",
           "destinationId" : "6",
-          "description" : "Realiza chamadas de api no",
-          "technology" : "HTTPS, JSON"
+          "id" : "13",
+          "sourceId" : "4",
+          "tags" : "Relationship",
+          "technology" : "JSON/HTTPS"
         } ],
-        "technology" : "Vue.js",
-        "documentation" : { }
+        "tags" : "Element,Container,Navegador Web",
+        "technology" : "Vue.js"
       }, {
+        "description" : "Oferece o conteúdo aos usuários pelo celular.",
+        "documentation" : { },
+        "id" : "5",
+        "name" : "Aplicativo Móvel",
+        "properties" : {
+          "structurizr.dsl.identifier" : "frontmobile"
+        },
+        "relationships" : [ {
+          "description" : "Faz chamadas de API para",
+          "destinationId" : "6",
+          "id" : "14",
+          "sourceId" : "5",
+          "tags" : "Relationship",
+          "technology" : "JSON/HTTPS"
+        } ],
+        "tags" : "Element,Container,Aplicativo Móvel",
+        "technology" : "Flutter"
+      }, {
+        "description" : "Gerencia e fornece o conteúdo da plataforma e controla o acesso.",
+        "documentation" : { },
         "id" : "6",
-        "tags" : "Element,Container",
+        "name" : "Backend",
         "properties" : {
           "structurizr.dsl.identifier" : "backapi"
         },
-        "name" : "Backend",
-        "description" : "Gerenciar e prover conteúdos da plataforma e controle de acesso.",
         "relationships" : [ {
-          "id" : "16",
-          "tags" : "Relationship",
-          "sourceId" : "6",
+          "description" : "Lê e grava em",
           "destinationId" : "7",
-          "description" : "Lê e escreve no"
+          "id" : "15",
+          "sourceId" : "6",
+          "tags" : "Relationship",
+          "technology" : "SQL/TCP"
         } ],
-        "technology" : "NestJS, Typescript",
-        "documentation" : { }
+        "tags" : "Element,Container",
+        "technology" : "NestJS e TypeScript"
+      }, {
+        "description" : "Armazena as informações dos usuários e o conteúdo.",
+        "documentation" : { },
+        "id" : "7",
+        "name" : "Banco de Dados",
+        "properties" : {
+          "structurizr.dsl.identifier" : "bd"
+        },
+        "tags" : "Element,Container,Banco de Dados",
+        "technology" : "PostgreSQL"
       } ],
-      "documentation" : { }
+      "description" : "Plataforma que publica conteúdo para usuários e permite que administradores o gerenciem.",
+      "documentation" : { },
+      "id" : "3",
+      "name" : "Mão na Massa CMS",
+      "properties" : {
+        "structurizr.dsl.identifier" : "cms"
+      },
+      "tags" : "Element,Software System"
     } ]
   },
-  "documentation" : { },
+  "name" : "Mão na Massa CMS",
+  "properties" : {
+    "structurizr.inspection.error" : "7",
+    "structurizr.dsl" : "d29ya3NwYWNlICJNw6NvIG5hIE1hc3NhIENNUyIgewogICAgbW9kZWwgewogICAgICAgIGFkbWluID0gcGVyc29uICJBZG1pbiIgIkFkbWluaXN0cmFkb3IgZGUgY29udGXDumRvLiIKICAgICAgICBjbGllbnQgPSBwZXJzb24gIlVzdcOhcmlvIiAiQ29uc3VtaWRvciBkZSBjb250ZcO6ZG8uIgoKICAgICAgICBjbXMgPSBzb2Z0d2FyZVN5c3RlbSAiTcOjbyBuYSBNYXNzYSBDTVMiICJQbGF0YWZvcm1hIHF1ZSBwdWJsaWNhIGNvbnRlw7pkbyBwYXJhIHVzdcOhcmlvcyBlIHBlcm1pdGUgcXVlIGFkbWluaXN0cmFkb3JlcyBvIGdlcmVuY2llbS4iIHsKICAgICAgICAgICAgZnJvbnR3ZWIgPSBjb250YWluZXIgIkFwbGljYcOnw6NvIFdlYiAoU1BBKSIgIk9mZXJlY2UgbyBjb250ZcO6ZG8gYW9zIHVzdcOhcmlvcyBlIG8gcGFpbmVsIGFkbWluaXN0cmF0aXZvIHBlbG8gbmF2ZWdhZG9yLiIgIlZ1ZS5qcyIgewogICAgICAgICAgICAgICAgdGFnICJOYXZlZ2Fkb3IgV2ViIgogICAgICAgICAgICB9CiAgICAgICAgICAgIGZyb250bW9iaWxlID0gY29udGFpbmVyICJBcGxpY2F0aXZvIE3Ds3ZlbCIgIk9mZXJlY2UgbyBjb250ZcO6ZG8gYW9zIHVzdcOhcmlvcyBwZWxvIGNlbHVsYXIuIiAiRmx1dHRlciIgewogICAgICAgICAgICAgICAgdGFnICJBcGxpY2F0aXZvIE3Ds3ZlbCIKICAgICAgICAgICAgfQogICAgICAgICAgICBiYWNrYXBpID0gY29udGFpbmVyICJCYWNrZW5kIiAiR2VyZW5jaWEgZSBmb3JuZWNlIG8gY29udGXDumRvIGRhIHBsYXRhZm9ybWEgZSBjb250cm9sYSBvIGFjZXNzby4iICJOZXN0SlMgZSBUeXBlU2NyaXB0IgogICAgICAgICAgICBiZCA9IGNvbnRhaW5lciAiQmFuY28gZGUgRGFkb3MiICJBcm1hemVuYSBhcyBpbmZvcm1hw6fDtWVzIGRvcyB1c3XDoXJpb3MgZSBvIGNvbnRlw7pkby4iICJQb3N0Z3JlU1FMIiB7CiAgICAgICAgICAgICAgICB0YWcgIkJhbmNvIGRlIERhZG9zIgogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAjIFJlbGHDp8O1ZXMgY29tIG8gc2lzdGVtYSwgcGFyYSBvIGRpYWdyYW1hIGRlIGNvbnRleHRvIG7Do28gaGVyZGFyIG9zIHLDs3R1bG9zIGRvcyBjb250YWluZXJzCiAgICAgICAgYWRtaW4gLT4gY21zICJBZG1pbmlzdHJhIG8gY29udGXDumRvIGRvIgogICAgICAgIGNsaWVudCAtPiBjbXMgIkzDqiBvIGNvbnRlw7pkbyBwdWJsaWNhZG8gbm8iCgogICAgICAgIGFkbWluIC0+IGZyb250d2ViICJBZG1pbmlzdHJhIG8gY29udGXDumRvIHVzYW5kbyIKICAgICAgICBjbGllbnQgLT4gZnJvbnR3ZWIgIkzDqiBvIGNvbnRlw7pkbyB1c2FuZG8iCiAgICAgICAgY2xpZW50IC0+IGZyb250bW9iaWxlICJMw6ogbyBjb250ZcO6ZG8gdXNhbmRvIgogICAgICAgIGZyb250d2ViIC0+IGJhY2thcGkgIkZheiBjaGFtYWRhcyBkZSBBUEkgcGFyYSIgIkpTT04vSFRUUFMiCiAgICAgICAgZnJvbnRtb2JpbGUgLT4gYmFja2FwaSAiRmF6IGNoYW1hZGFzIGRlIEFQSSBwYXJhIiAiSlNPTi9IVFRQUyIKICAgICAgICBiYWNrYXBpIC0+IGJkICJMw6ogZSBncmF2YSBlbSIgIlNRTC9UQ1AiCiAgICB9CgogICAgdmlld3MgewogICAgICAgIHN5c3RlbUNvbnRleHQgY21zICJDb250ZXh0RGlhZ3JhbSIgewogICAgICAgICAgICBpbmNsdWRlICoKICAgICAgICAgICAgYXV0b0xheW91dAogICAgICAgIH0KCiAgICAgICAgY29udGFpbmVyIGNtcyAiQ29udGFpbmVyRGlhZ3JhbSIgewogICAgICAgICAgICBpbmNsdWRlICoKICAgICAgICAgICAgYXV0b0xheW91dCBsciA0MDAgMzAwCiAgICAgICAgfQoKICAgICAgICBzdHlsZXMgewogICAgICAgICAgICBlbGVtZW50ICJQZXJzb24iIHsKICAgICAgICAgICAgICAgIHNoYXBlIFBlcnNvbgogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsZW1lbnQgIk5hdmVnYWRvciBXZWIiIHsKICAgICAgICAgICAgICAgIHNoYXBlIFdlYkJyb3dzZXIKICAgICAgICAgICAgfQogICAgICAgICAgICBlbGVtZW50ICJBcGxpY2F0aXZvIE3Ds3ZlbCIgewogICAgICAgICAgICAgICAgc2hhcGUgTW9iaWxlRGV2aWNlUG9ydHJhaXQKICAgICAgICAgICAgfQogICAgICAgICAgICBlbGVtZW50ICJCYW5jbyBkZSBEYWRvcyIgewogICAgICAgICAgICAgICAgc2hhcGUgQ3lsaW5kZXIKICAgICAgICAgICAgfQoKICAgICAgICAgICAgbGlnaHQgewogICAgICAgICAgICAgICAgZWxlbWVudCAiRWxlbWVudCIgewogICAgICAgICAgICAgICAgICAgIGJhY2tncm91bmQgI2ZmZmZmZgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWxlbWVudCAiUGVyc29uIiB7CiAgICAgICAgICAgICAgICAgICAgc3Ryb2tlICMxMTY4YmQKICAgICAgICAgICAgICAgICAgICBjb2xvciAjMTE2OGJkCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbGVtZW50ICJTb2Z0d2FyZSBTeXN0ZW0iIHsKICAgICAgICAgICAgICAgICAgICBzdHJva2UgIzExNjhiZAogICAgICAgICAgICAgICAgICAgIGNvbG9yICMxMTY4YmQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsZW1lbnQgIkNvbnRhaW5lciIgewogICAgICAgICAgICAgICAgICAgIHN0cm9rZSAjMmI2Y2IwCiAgICAgICAgICAgICAgICAgICAgY29sb3IgIzJiNmNiMAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmVsYXRpb25zaGlwICJSZWxhdGlvbnNoaXAiIHsKICAgICAgICAgICAgICAgICAgICBjb2xvciAjNTU1NTU1CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGRhcmsgewogICAgICAgICAgICAgICAgZWxlbWVudCAiRWxlbWVudCIgewogICAgICAgICAgICAgICAgICAgIGJhY2tncm91bmQgIzFjMWMxYwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWxlbWVudCAiUGVyc29uIiB7CiAgICAgICAgICAgICAgICAgICAgc3Ryb2tlICM2Y2I0ZmYKICAgICAgICAgICAgICAgICAgICBjb2xvciAjNmNiNGZmCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbGVtZW50ICJTb2Z0d2FyZSBTeXN0ZW0iIHsKICAgICAgICAgICAgICAgICAgICBzdHJva2UgIzZjYjRmZgogICAgICAgICAgICAgICAgICAgIGNvbG9yICM2Y2I0ZmYKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsZW1lbnQgIkNvbnRhaW5lciIgewogICAgICAgICAgICAgICAgICAgIHN0cm9rZSAjOGVjNWZmCiAgICAgICAgICAgICAgICAgICAgY29sb3IgIzhlYzVmZgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmVsYXRpb25zaGlwICJSZWxhdGlvbnNoaXAiIHsKICAgICAgICAgICAgICAgICAgICBjb2xvciAjYmJiYmJiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgY29uZmlndXJhdGlvbiB7CiAgICAgICAgc2NvcGUgc29mdHdhcmVzeXN0ZW0KICAgIH0KfQ==",
+    "structurizr.inspection.info" : "0",
+    "structurizr.inspection.ignore" : "0",
+    "structurizr.inspection.warning" : "0"
+  },
   "views" : {
-    "systemContextViews" : [ {
-      "key" : "ContextDiagram",
-      "order" : 1,
-      "softwareSystemId" : "3",
-      "automaticLayout" : {
-        "implementation" : "Graphviz",
-        "rankDirection" : "TopBottom",
-        "rankSeparation" : 300,
-        "nodeSeparation" : 300,
-        "edgeSeparation" : 0,
-        "vertices" : false
+    "configuration" : {
+      "styles" : {
+        "elements" : [ {
+          "shape" : "MobileDevicePortrait",
+          "tag" : "Aplicativo Móvel"
+        }, {
+          "shape" : "Cylinder",
+          "tag" : "Banco de Dados"
+        }, {
+          "shape" : "WebBrowser",
+          "tag" : "Navegador Web"
+        }, {
+          "shape" : "Person",
+          "tag" : "Person"
+        }, {
+          "color" : "#8ec5ff",
+          "colorScheme" : "Dark",
+          "stroke" : "#8ec5ff",
+          "tag" : "Container"
+        }, {
+          "background" : "#1c1c1c",
+          "colorScheme" : "Dark",
+          "tag" : "Element"
+        }, {
+          "color" : "#6cb4ff",
+          "colorScheme" : "Dark",
+          "stroke" : "#6cb4ff",
+          "tag" : "Person"
+        }, {
+          "color" : "#6cb4ff",
+          "colorScheme" : "Dark",
+          "stroke" : "#6cb4ff",
+          "tag" : "Software System"
+        }, {
+          "color" : "#2b6cb0",
+          "colorScheme" : "Light",
+          "stroke" : "#2b6cb0",
+          "tag" : "Container"
+        }, {
+          "background" : "#ffffff",
+          "colorScheme" : "Light",
+          "tag" : "Element"
+        }, {
+          "color" : "#1168bd",
+          "colorScheme" : "Light",
+          "stroke" : "#1168bd",
+          "tag" : "Person"
+        }, {
+          "color" : "#1168bd",
+          "colorScheme" : "Light",
+          "stroke" : "#1168bd",
+          "tag" : "Software System"
+        } ],
+        "relationships" : [ {
+          "color" : "#bbbbbb",
+          "colorScheme" : "Dark",
+          "tag" : "Relationship"
+        }, {
+          "color" : "#555555",
+          "colorScheme" : "Light",
+          "tag" : "Relationship"
+        } ]
       },
-      "enterpriseBoundaryVisible" : true,
+      "terminology" : { }
+    },
+    "containerViews" : [ {
+      "automaticLayout" : {
+        "edgeSeparation" : 50,
+        "nodeSeparation" : 300,
+        "rankDirection" : "LeftRight",
+        "rankSeparation" : 400,
+        "vertices" : true
+      },
+      "elements" : [ {
+        "id" : "1",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "2",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "4",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "5",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "6",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "7",
+        "x" : 0,
+        "y" : 0
+      } ],
+      "externalSoftwareSystemBoundariesVisible" : false,
+      "key" : "ContainerDiagram",
+      "name" : "Container View: Mão na Massa CMS",
+      "order" : 2,
       "relationships" : [ {
+        "id" : "10"
+      }, {
+        "id" : "11"
+      }, {
         "id" : "12"
       }, {
-        "id" : "9"
+        "id" : "13"
+      }, {
+        "id" : "14"
+      }, {
+        "id" : "15"
       } ],
+      "softwareSystemId" : "3"
+    } ],
+    "systemContextViews" : [ {
+      "automaticLayout" : {
+        "edgeSeparation" : 50,
+        "nodeSeparation" : 50,
+        "rankDirection" : "LeftRight",
+        "rankSeparation" : 100,
+        "vertices" : true
+      },
       "elements" : [ {
         "id" : "1",
         "x" : 0,
@@ -178,67 +278,17 @@
         "id" : "3",
         "x" : 0,
         "y" : 0
-      } ]
-    } ],
-    "containerViews" : [ {
-      "key" : "ContainerDiagram",
-      "order" : 2,
-      "softwareSystemId" : "3",
-      "automaticLayout" : {
-        "implementation" : "Graphviz",
-        "rankDirection" : "LeftRight",
-        "rankSeparation" : 300,
-        "nodeSeparation" : 300,
-        "edgeSeparation" : 0,
-        "vertices" : false
-      },
-      "externalSoftwareSystemBoundariesVisible" : true,
+      } ],
+      "enterpriseBoundaryVisible" : true,
+      "key" : "ContextDiagram",
+      "name" : "System Context View: Mão na Massa CMS",
+      "order" : 1,
       "relationships" : [ {
-        "id" : "16"
-      }, {
-        "id" : "15"
-      }, {
-        "id" : "14"
-      }, {
-        "id" : "13"
-      }, {
-        "id" : "11"
-      }, {
         "id" : "8"
       }, {
-        "id" : "10"
+        "id" : "9"
       } ],
-      "elements" : [ {
-        "id" : "1",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "2",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "4",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "5",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "6",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "7",
-        "x" : 0,
-        "y" : 0
-      } ]
-    } ],
-    "configuration" : {
-      "branding" : { },
-      "styles" : { },
-      "themes" : [ "https://static.structurizr.com/themes/default/theme.json" ],
-      "terminology" : { }
-    }
+      "softwareSystemId" : "3"
+    } ]
   }
 }
