@@ -56,7 +56,7 @@ function c4_update() {
 }
 ```
 
-Com exceção de `c4_update`, as funções trabalham no diretório atual. Entre no diretório do exemplo (ex.: `cd niveis`) antes de chamá-las.
+Com exceção de `c4_update`, as funções trabalham no diretório atual. Entre no diretório do exemplo (ex.: `cd internetbanking`) antes de chamá-las.
 
 ### Baixar as imagens
 

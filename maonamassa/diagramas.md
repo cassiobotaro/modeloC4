@@ -4,55 +4,53 @@
 graph LR
   linkStyle default fill:#ffffff
 
-  subgraph diagram ["Mão na Massa CMS - Containers"]
+  subgraph diagram ["Container View: Mão na Massa CMS"]
     style diagram fill:#ffffff,stroke:#ffffff
 
-    1["<div style='font-weight: bold'>Usuário</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Consumidor de conteúdo.</div>"]
-    style 1 fill:#08427b,stroke:#052e56,color:#ffffff
-    2["<div style='font-weight: bold'>Admin</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Administrador de conteúdo.</div>"]
-    style 2 fill:#08427b,stroke:#052e56,color:#ffffff
+    1["<div style='font-weight: bold'>Admin</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Administrador de conteúdo.</div>"]
+    style 1 fill:#ffffff,stroke:#1168bd,color:#1168bd
+    2["<div style='font-weight: bold'>Usuário</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Consumidor de conteúdo.</div>"]
+    style 2 fill:#ffffff,stroke:#1168bd,color:#1168bd
 
-    subgraph 3 [Mão na Massa CMS]
-      style 3 fill:#ffffff,stroke:#0b4884,color:#0b4884
+    subgraph 3 ["Mão na Massa CMS"]
+      style 3 fill:#ffffff,stroke:#1168bd,color:#1168bd
 
-      4("<div style='font-weight: bold'>Plataforma WEB - SPA</div><div style='font-size: 70%; margin-top: 0px'>[Container: Vue.js]</div><div style='font-size: 80%; margin-top:10px'>Prover conteúdo para usuarios<br />e acesso administrativo ao<br />CMS.</div>")
-      style 4 fill:#438dd5,stroke:#2e6295,color:#ffffff
-      5("<div style='font-weight: bold'>Mobile</div><div style='font-size: 70%; margin-top: 0px'>[Container: Flutter]</div><div style='font-size: 80%; margin-top:10px'>Prover conteúdo para usuarios<br />e acesso administrativo ao<br />CMS.</div>")
-      style 5 fill:#438dd5,stroke:#2e6295,color:#ffffff
-      6("<div style='font-weight: bold'>Backend</div><div style='font-size: 70%; margin-top: 0px'>[Container: NestJS, Typescript]</div><div style='font-size: 80%; margin-top:10px'>Gerenciar e prover conteúdos<br />da plataforma e controle de<br />acesso.</div>")
-      style 6 fill:#438dd5,stroke:#2e6295,color:#ffffff
-      7("<div style='font-weight: bold'>Banco de dados SQL</div><div style='font-size: 70%; margin-top: 0px'>[Container: PostgreSQL]</div><div style='font-size: 80%; margin-top:10px'>Armazenar informações dos<br />usuários e de conteúdo.</div>")
-      style 7 fill:#438dd5,stroke:#2e6295,color:#ffffff
+      4["<div style='font-weight: bold'>Aplicação Web (SPA)</div><div style='font-size: 70%; margin-top: 0px'>[Container: Vue.js]</div><div style='font-size: 80%; margin-top:10px'>Oferece o conteúdo aos<br />usuários e o painel<br />administrativo pelo<br />navegador.</div>"]
+      style 4 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
+      5["<div style='font-weight: bold'>Aplicativo Móvel</div><div style='font-size: 70%; margin-top: 0px'>[Container: Flutter]</div><div style='font-size: 80%; margin-top:10px'>Oferece o conteúdo aos<br />usuários pelo celular.</div>"]
+      style 5 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
+      6["<div style='font-weight: bold'>Backend</div><div style='font-size: 70%; margin-top: 0px'>[Container: NestJS e TypeScript]</div><div style='font-size: 80%; margin-top:10px'>Gerencia e fornece o conteúdo<br />da plataforma e controla o<br />acesso.</div>"]
+      style 6 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
+      7[("<div style='font-weight: bold'>Banco de Dados</div><div style='font-size: 70%; margin-top: 0px'>[Container: PostgreSQL]</div><div style='font-size: 80%; margin-top:10px'>Armazena as informações dos<br />usuários e o conteúdo.</div>")]
+      style 7 fill:#ffffff,stroke:#2b6cb0,color:#2b6cb0
     end
 
-    1-. "<div>Acessa o conteúdo do</div><div style='font-size: 70%'>[HTTPS]</div>" .->5
-    2-. "<div>Acessa painel administrativo<br />da</div><div style='font-size: 70%'>[HTTPS]</div>" .->4
-    2-. "<div>Acessa painel administrativo<br />do</div><div style='font-size: 70%'>[HTTPS]</div>" .->5
-    4-. "<div>Realiza chamadas de api no</div><div style='font-size: 70%'>[HTTPS, JSON]</div>" .->6
-    5-. "<div>Realiza chamadas de api no</div><div style='font-size: 70%'>[HTTPS, JSON]</div>" .->6
-    6-. "<div>Lê e escreve no</div><div style='font-size: 70%'></div>" .->7
-    1-. "<div>Acessa o conteúdo da</div><div style='font-size: 70%'>[HTTPS]</div>" .->4
-  end
-```
+    1-. "<div>Administra o conteúdo usando</div><div style='font-size: 70%'></div>" .->4
+    2-. "<div>Lê o conteúdo usando</div><div style='font-size: 70%'></div>" .->4
+    2-. "<div>Lê o conteúdo usando</div><div style='font-size: 70%'></div>" .->5
+    4-. "<div>Faz chamadas de API para</div><div style='font-size: 70%'>[JSON/HTTPS]</div>" .->6
+    5-. "<div>Faz chamadas de API para</div><div style='font-size: 70%'>[JSON/HTTPS]</div>" .->6
+    6-. "<div>Lê e grava em</div><div style='font-size: 70%'>[SQL/TCP]</div>" .->7
+
+  end```
 
 ## ContextDiagram
 
 ```mermaid
-graph TB
+graph LR
   linkStyle default fill:#ffffff
 
-  subgraph diagram ["Mão na Massa CMS - System Context"]
+  subgraph diagram ["System Context View: Mão na Massa CMS"]
     style diagram fill:#ffffff,stroke:#ffffff
 
-    1["<div style='font-weight: bold'>Usuário</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Consumidor de conteúdo.</div>"]
-    style 1 fill:#08427b,stroke:#052e56,color:#ffffff
-    2["<div style='font-weight: bold'>Admin</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Administrador de conteúdo.</div>"]
-    style 2 fill:#08427b,stroke:#052e56,color:#ffffff
-    3("<div style='font-weight: bold'>Mão na Massa CMS</div><div style='font-size: 70%; margin-top: 0px'>[Software System]</div>")
-    style 3 fill:#1168bd,stroke:#0b4884,color:#ffffff
+    1["<div style='font-weight: bold'>Admin</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Administrador de conteúdo.</div>"]
+    style 1 fill:#ffffff,stroke:#1168bd,color:#1168bd
+    2["<div style='font-weight: bold'>Usuário</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Consumidor de conteúdo.</div>"]
+    style 2 fill:#ffffff,stroke:#1168bd,color:#1168bd
+    3["<div style='font-weight: bold'>Mão na Massa CMS</div><div style='font-size: 70%; margin-top: 0px'>[Software System]</div><div style='font-size: 80%; margin-top:10px'>Plataforma que publica<br />conteúdo para usuários e<br />permite que administradores o<br />gerenciem.</div>"]
+    style 3 fill:#ffffff,stroke:#1168bd,color:#1168bd
 
-    2-. "<div>Acessa painel administrativo<br />da</div><div style='font-size: 70%'>[HTTPS]</div>" .->3
-    1-. "<div>Acessa o conteúdo da</div><div style='font-size: 70%'>[HTTPS]</div>" .->3
-  end
-```
+    1-. "<div>Administra o conteúdo do</div><div style='font-size: 70%'></div>" .->3
+    2-. "<div>Lê o conteúdo publicado no</div><div style='font-size: 70%'></div>" .->3
 
+  end```

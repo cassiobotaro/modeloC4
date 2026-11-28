@@ -5,9 +5,7 @@
   "description" : "Description",
   "documentation" : { },
   "id" : 1,
-  "lastModifiedAgent" : "structurizr/diagrams/d68b7b90-9655-4365-9d91-b481acd8b564",
-  "lastModifiedDate" : "2026-11-27T16:52:59Z",
-  "lastModifiedUser" : "848381828",
+  "lastModifiedDate" : "2026-11-28T17:25:30Z",
   "model" : {
     "deploymentNodes" : [ {
       "children" : [ {
@@ -59,7 +57,7 @@
             "instances" : "1",
             "name" : "Gunicorn",
             "properties" : {
-              "structurizr.dsl.identifier" : "5ba4e6c0-0434-4ec2-9da0-5b84143fb277"
+              "structurizr.dsl.identifier" : "a90620ab-abeb-4743-bc78-5a1ee2659a84"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "Gunicorn 20.x"
@@ -70,9 +68,9 @@
           "instances" : "4",
           "name" : "VM - Portal",
           "properties" : {
-            "structurizr.dsl.identifier" : "4147186b-11d3-43a4-b399-09407583fbe8"
+            "structurizr.dsl.identifier" : "5d544a6c-611d-41c4-afd5-fe06f34f643e"
           },
-          "tags" : "Element,Deployment Node",
+          "tags" : "Element,Deployment Node,",
           "technology" : "Ubuntu 26.04 LTS"
         }, {
           "containerInstances" : [ {
@@ -114,7 +112,7 @@
           "instances" : "1",
           "name" : "VM - Worker",
           "properties" : {
-            "structurizr.dsl.identifier" : "48474cc1-19a6-4672-8469-40ba75f064e0"
+            "structurizr.dsl.identifier" : "24ca423e-6ac9-4034-bec6-25b9bb5690c0"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -136,7 +134,7 @@
           "instances" : "1",
           "name" : "VM - Banco de Dados (Primário)",
           "properties" : {
-            "structurizr.dsl.identifier" : "95bb9070-7e9c-4de6-af5b-5609b2decab1"
+            "structurizr.dsl.identifier" : "554e492b-ad1f-481e-8306-07fcb4037bca"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -158,7 +156,7 @@
           "instances" : "1",
           "name" : "VM - Banco de Dados (Réplica)",
           "properties" : {
-            "structurizr.dsl.identifier" : "c6738fd4-46d5-41cb-b81e-df4d00352a1a"
+            "structurizr.dsl.identifier" : "fb562ce9-81b4-402f-87e4-675717c19c43"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -181,7 +179,7 @@
             "instances" : "1",
             "name" : "RabbitMQ",
             "properties" : {
-              "structurizr.dsl.identifier" : "98dc19ca-c0fd-4d53-84fa-8289c2a2ed4a"
+              "structurizr.dsl.identifier" : "37dc374c-fede-42bf-a5a2-1c9c19759e07"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "RabbitMQ 3.x"
@@ -192,7 +190,7 @@
           "instances" : "1",
           "name" : "VM - RabbitMQ",
           "properties" : {
-            "structurizr.dsl.identifier" : "21acb510-0f45-4a78-a35f-5c4e76dfb1d5"
+            "structurizr.dsl.identifier" : "dc1771a3-6c24-46f8-ba57-7b4d78947fc7"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -222,7 +220,7 @@
         "instances" : "1",
         "name" : "Região se-1",
         "properties" : {
-          "structurizr.dsl.identifier" : "00f49223-d59b-4b91-be9f-89559eacd3a3"
+          "structurizr.dsl.identifier" : "91ac2db4-2b42-44ce-bd40-5d9e32dbdda5"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "Magalu Cloud Region"
@@ -244,7 +242,7 @@
         "instances" : "1",
         "name" : "Object Storage - Magalu",
         "properties" : {
-          "structurizr.dsl.identifier" : "0045454c-2ebb-4f9e-b79c-4de57f6b25bb"
+          "structurizr.dsl.identifier" : "4ee38cc8-908d-425a-8995-ab4d49c64547"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "Magalu Object Storage"
@@ -255,7 +253,7 @@
       "instances" : "1",
       "name" : "Magalu Cloud",
       "properties" : {
-        "structurizr.dsl.identifier" : "d4de80d9-70ca-4daf-90b3-5f3b56e4a222"
+        "structurizr.dsl.identifier" : "6daedffd-ada1-4e66-bcb1-6afd80a2cfd1"
       },
       "tags" : "Element,Deployment Node",
       "technology" : "Magalu Cloud Infrastructure"
@@ -292,7 +290,7 @@
       "instances" : "1",
       "name" : "Dispositivos Móveis",
       "properties" : {
-        "structurizr.dsl.identifier" : "5e62a418-cd41-4f9e-b5b0-747806681c57"
+        "structurizr.dsl.identifier" : "6f7e62c5-5f27-4c20-be2e-512c539fff25"
       },
       "tags" : "Element,Deployment Node",
       "technology" : "Android/iOS"
@@ -657,9 +655,9 @@
   },
   "name" : "CMS",
   "properties" : {
+    "structurizr.inspection.error" : "0",
     "structurizr.inspection.info" : "0",
     "structurizr.inspection.ignore" : "2",
-    "structurizr.inspection.error" : "0",
     "structurizr.inspection.warning" : "0"
   },
   "views" : {
@@ -730,12 +728,8 @@
     } ],
     "configuration" : {
       "lastSavedView" : "Containers",
-      "metadataSymbols" : "SquareBrackets",
       "styles" : {
         "elements" : [ {
-          "shape" : "WebBrowser",
-          "tag" : "browser"
-        }, {
           "background" : "#9fe5c4",
           "color" : "#062417",
           "stroke" : "#0c4b33",
@@ -748,6 +742,22 @@
           "strokeWidth" : 2,
           "tag" : "Container"
         }, {
+          "background" : "#0c4b33",
+          "color" : "#ffffff",
+          "shape" : "Person",
+          "stroke" : "#2e9168",
+          "strokeWidth" : 2,
+          "tag" : "Person"
+        }, {
+          "background" : "#1a6b4a",
+          "color" : "#ffffff",
+          "stroke" : "#2e9168",
+          "strokeWidth" : 2,
+          "tag" : "Software System"
+        }, {
+          "shape" : "WebBrowser",
+          "tag" : "browser"
+        }, {
           "shape" : "Cylinder",
           "tag" : "db"
         }, {
@@ -759,21 +769,8 @@
           "shape" : "MobileDevicePortrait",
           "tag" : "mobile"
         }, {
-          "background" : "#0c4b33",
-          "color" : "#ffffff",
-          "shape" : "Person",
-          "stroke" : "#2e9168",
-          "strokeWidth" : 2,
-          "tag" : "Person"
-        }, {
           "shape" : "Pipe",
           "tag" : "queue"
-        }, {
-          "background" : "#1a6b4a",
-          "color" : "#ffffff",
-          "stroke" : "#2e9168",
-          "strokeWidth" : 2,
-          "tag" : "Software System"
         }, {
           "shape" : "Folder",
           "tag" : "storage"
