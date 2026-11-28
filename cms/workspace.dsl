@@ -150,18 +150,16 @@ deployment cms prod "Deployment-001" {
 
 # verde (paleta inspirada no Django)
 # Texto: >= 4.5:1 sobre o fundo da caixa. Caixa ou borda: >= 3:1 contra o
-# fundo da tela no tema claro (#ffffff) e no escuro (#1b1b1b).
+# fundo da tela no tema claro (#ffffff) e no escuro (#111111).
 element Person {
   shape Person
   background #0c4b33
   color #ffffff
-  stroke #2e9168
   strokeWidth 2
 }
 element "Software System" {
   background #1a6b4a
   color #ffffff
-  stroke #2e9168
   strokeWidth 2
 }
 # Verde médio com texto branco: o nome de um container usado como limite
@@ -170,7 +168,6 @@ element "Software System" {
 element Container {
   background #1f7a55
   color #ffffff
-  stroke #2e9168
   strokeWidth 2
 }
 element Component {
@@ -178,6 +175,31 @@ element Component {
   color #062417
   stroke #0c4b33
   strokeWidth 2
+}
+
+# A borda verde também colore o nome dos limites de sistema e de container,
+# que é texto sobre a tela: precisa de 4.5:1 e muda conforme o modo.
+light {
+  element Person {
+    stroke #1f7a55
+  }
+  element "Software System" {
+    stroke #1f7a55
+  }
+  element Container {
+    stroke #1f7a55
+  }
+}
+dark {
+  element Person {
+    stroke #2e9168
+  }
+  element "Software System" {
+    stroke #2e9168
+  }
+  element Container {
+    stroke #2e9168
+  }
 }
 
       # tags

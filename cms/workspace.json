@@ -5,7 +5,7 @@
   "description" : "Description",
   "documentation" : { },
   "id" : 1,
-  "lastModifiedDate" : "2026-11-28T17:25:30Z",
+  "lastModifiedDate" : "2026-11-28T19:14:00Z",
   "model" : {
     "deploymentNodes" : [ {
       "children" : [ {
@@ -57,7 +57,7 @@
             "instances" : "1",
             "name" : "Gunicorn",
             "properties" : {
-              "structurizr.dsl.identifier" : "a90620ab-abeb-4743-bc78-5a1ee2659a84"
+              "structurizr.dsl.identifier" : "211739e9-c525-4b7c-848a-a9e2a3669ad4"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "Gunicorn 20.x"
@@ -68,7 +68,7 @@
           "instances" : "4",
           "name" : "VM - Portal",
           "properties" : {
-            "structurizr.dsl.identifier" : "5d544a6c-611d-41c4-afd5-fe06f34f643e"
+            "structurizr.dsl.identifier" : "36b0164c-1848-477d-8421-e9797a7e2219"
           },
           "tags" : "Element,Deployment Node,",
           "technology" : "Ubuntu 26.04 LTS"
@@ -112,7 +112,7 @@
           "instances" : "1",
           "name" : "VM - Worker",
           "properties" : {
-            "structurizr.dsl.identifier" : "24ca423e-6ac9-4034-bec6-25b9bb5690c0"
+            "structurizr.dsl.identifier" : "90c92831-226c-448e-b1fe-1d2f543b4edd"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -134,7 +134,7 @@
           "instances" : "1",
           "name" : "VM - Banco de Dados (Primário)",
           "properties" : {
-            "structurizr.dsl.identifier" : "554e492b-ad1f-481e-8306-07fcb4037bca"
+            "structurizr.dsl.identifier" : "cf26c193-cbb4-4850-bdcd-784ff49f24ce"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -156,7 +156,7 @@
           "instances" : "1",
           "name" : "VM - Banco de Dados (Réplica)",
           "properties" : {
-            "structurizr.dsl.identifier" : "fb562ce9-81b4-402f-87e4-675717c19c43"
+            "structurizr.dsl.identifier" : "1bf6e99e-ea69-441a-ac1a-01bdb4e4079d"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -179,7 +179,7 @@
             "instances" : "1",
             "name" : "RabbitMQ",
             "properties" : {
-              "structurizr.dsl.identifier" : "37dc374c-fede-42bf-a5a2-1c9c19759e07"
+              "structurizr.dsl.identifier" : "92baaa0b-fcce-4a57-b7ee-1b7c36a76054"
             },
             "tags" : "Element,Deployment Node",
             "technology" : "RabbitMQ 3.x"
@@ -190,7 +190,7 @@
           "instances" : "1",
           "name" : "VM - RabbitMQ",
           "properties" : {
-            "structurizr.dsl.identifier" : "dc1771a3-6c24-46f8-ba57-7b4d78947fc7"
+            "structurizr.dsl.identifier" : "46f595ee-3fe7-4b14-9f9e-0ad07acdaf34"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Ubuntu 26.04 LTS"
@@ -220,7 +220,7 @@
         "instances" : "1",
         "name" : "Região se-1",
         "properties" : {
-          "structurizr.dsl.identifier" : "91ac2db4-2b42-44ce-bd40-5d9e32dbdda5"
+          "structurizr.dsl.identifier" : "fafed79d-a168-4b7c-8709-22b7f2120389"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "Magalu Cloud Region"
@@ -242,7 +242,7 @@
         "instances" : "1",
         "name" : "Object Storage - Magalu",
         "properties" : {
-          "structurizr.dsl.identifier" : "4ee38cc8-908d-425a-8995-ab4d49c64547"
+          "structurizr.dsl.identifier" : "c5aec6e3-d459-4eb9-85a6-609f3a624cef"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "Magalu Object Storage"
@@ -253,7 +253,7 @@
       "instances" : "1",
       "name" : "Magalu Cloud",
       "properties" : {
-        "structurizr.dsl.identifier" : "6daedffd-ada1-4e66-bcb1-6afd80a2cfd1"
+        "structurizr.dsl.identifier" : "b844cc97-e79e-4925-a2de-53b81aa699bf"
       },
       "tags" : "Element,Deployment Node",
       "technology" : "Magalu Cloud Infrastructure"
@@ -290,7 +290,7 @@
       "instances" : "1",
       "name" : "Dispositivos Móveis",
       "properties" : {
-        "structurizr.dsl.identifier" : "6f7e62c5-5f27-4c20-be2e-512c539fff25"
+        "structurizr.dsl.identifier" : "e0e6ced0-7b0d-47d5-973a-e76a0a50a1ae"
       },
       "tags" : "Element,Deployment Node",
       "technology" : "Android/iOS"
@@ -738,20 +738,17 @@
         }, {
           "background" : "#1f7a55",
           "color" : "#ffffff",
-          "stroke" : "#2e9168",
           "strokeWidth" : 2,
           "tag" : "Container"
         }, {
           "background" : "#0c4b33",
           "color" : "#ffffff",
           "shape" : "Person",
-          "stroke" : "#2e9168",
           "strokeWidth" : 2,
           "tag" : "Person"
         }, {
           "background" : "#1a6b4a",
           "color" : "#ffffff",
-          "stroke" : "#2e9168",
           "strokeWidth" : 2,
           "tag" : "Software System"
         }, {
@@ -777,6 +774,30 @@
         }, {
           "shape" : "Hexagon",
           "tag" : "worker"
+        }, {
+          "colorScheme" : "Dark",
+          "stroke" : "#2e9168",
+          "tag" : "Container"
+        }, {
+          "colorScheme" : "Dark",
+          "stroke" : "#2e9168",
+          "tag" : "Person"
+        }, {
+          "colorScheme" : "Dark",
+          "stroke" : "#2e9168",
+          "tag" : "Software System"
+        }, {
+          "colorScheme" : "Light",
+          "stroke" : "#1f7a55",
+          "tag" : "Container"
+        }, {
+          "colorScheme" : "Light",
+          "stroke" : "#1f7a55",
+          "tag" : "Person"
+        }, {
+          "colorScheme" : "Light",
+          "stroke" : "#1f7a55",
+          "tag" : "Software System"
         } ]
       },
       "terminology" : { }
