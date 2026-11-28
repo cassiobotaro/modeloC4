@@ -1,9 +1,20 @@
 workspace "Mão na Massa CMS" {
     model {
+        # Pessoas não usam protocolo, então as setas que saem delas não têm tecnologia
+        properties {
+            "structurizr.inspection.model.relationship[person->container].technology" "ignore"
+            "structurizr.inspection.model.relationship[person->softwaresystem].technology" "ignore"
+        }
+
         admin = person "Admin" "Administrador de conteúdo."
         client = person "Usuário" "Consumidor de conteúdo."
 
         cms = softwareSystem "Mão na Massa CMS" "Plataforma que publica conteúdo para usuários e permite que administradores o gerenciem." {
+            properties {
+                "structurizr.inspection.model.softwaresystem.documentation" "ignore"
+                "structurizr.inspection.model.softwaresystem.decisions" "ignore"
+            }
+
             frontweb = container "Aplicação Web (SPA)" "Oferece o conteúdo aos usuários e o painel administrativo pelo navegador." "Vue.js" {
                 tag "Navegador Web"
             }
