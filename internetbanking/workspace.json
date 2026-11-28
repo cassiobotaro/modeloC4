@@ -1,0 +1,1976 @@
+{
+  "configuration" : {
+    "scope" : "SoftwareSystem"
+  },
+  "description" : "Diagramas de exemplo do modelo C4 para um sistema fictício de Internet Banking.",
+  "documentation" : { },
+  "id" : 1,
+  "lastModifiedDate" : "2026-11-28T13:34:49Z",
+  "model" : {
+    "deploymentNodes" : [ {
+      "children" : [ {
+        "children" : [ {
+          "containerInstances" : [ {
+            "containerId" : "12",
+            "environment" : "Desenvolvimento",
+            "id" : "54",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "dev.wan.laptop.816c02f9-0c76-44bb-b64e-1e676796757d.f665f9c2-8961-4854-8f0b-6753f82d48c1"
+            },
+            "relationships" : [ {
+              "description" : "Faz requisições de API para",
+              "destinationId" : "60",
+              "id" : "61",
+              "linkedRelationshipId" : "17",
+              "sourceId" : "54",
+              "technology" : "JSON/HTTP"
+            } ],
+            "tags" : "Container Instance"
+          } ],
+          "environment" : "Desenvolvimento",
+          "id" : "53",
+          "instances" : "1",
+          "name" : "Navegador Web",
+          "properties" : {
+            "structurizr.dsl.identifier" : "dev.wan.laptop.816c02f9-0c76-44bb-b64e-1e676796757d"
+          },
+          "tags" : "Element,Deployment Node",
+          "technology" : "Chrome, Firefox, Safari ou Edge"
+        }, {
+          "children" : [ {
+            "containerInstances" : [ {
+              "containerId" : "13",
+              "environment" : "Desenvolvimento",
+              "id" : "57",
+              "instanceId" : 1,
+              "properties" : {
+                "structurizr.dsl.identifier" : "dev.wan.laptop.d0bee45a-56bc-4cfd-b7bc-717c65a80c9b.3ebb5919-863a-407c-89d6-44568bc977b9.84ffd49b-9066-4d00-89db-0695af7292d7"
+              },
+              "relationships" : [ {
+                "description" : "Entrega",
+                "destinationId" : "54",
+                "id" : "58",
+                "linkedRelationshipId" : "45",
+                "sourceId" : "57"
+              } ],
+              "tags" : "Container Instance"
+            } ],
+            "environment" : "Desenvolvimento",
+            "id" : "56",
+            "instances" : "1",
+            "name" : "Servidor Web",
+            "properties" : {
+              "structurizr.dsl.identifier" : "dev.wan.laptop.d0bee45a-56bc-4cfd-b7bc-717c65a80c9b.3ebb5919-863a-407c-89d6-44568bc977b9"
+            },
+            "tags" : "Element,Deployment Node",
+            "technology" : "nginx"
+          } ],
+          "environment" : "Desenvolvimento",
+          "id" : "55",
+          "instances" : "1",
+          "name" : "Contêiner do Servidor Web",
+          "properties" : {
+            "structurizr.dsl.identifier" : "dev.wan.laptop.d0bee45a-56bc-4cfd-b7bc-717c65a80c9b"
+          },
+          "tags" : "Element,Deployment Node,Docker",
+          "technology" : "Contêiner Docker"
+        }, {
+          "containerInstances" : [ {
+            "containerId" : "16",
+            "environment" : "Desenvolvimento",
+            "id" : "60",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "dev.wan.laptop.914028c8-29f1-405c-b903-29b1a328126d.d9b22373-650e-4bce-b990-76b11030c83f"
+            },
+            "relationships" : [ {
+              "description" : "Lê e grava em",
+              "destinationId" : "64",
+              "id" : "65",
+              "linkedRelationshipId" : "32",
+              "sourceId" : "60",
+              "technology" : "Protocolo MySQL"
+            }, {
+              "description" : "Lê e grava em",
+              "destinationId" : "68",
+              "id" : "69",
+              "linkedRelationshipId" : "39",
+              "sourceId" : "60",
+              "technology" : "API do AWS S3/HTTP"
+            }, {
+              "description" : "Envia e-mails aos clientes usando",
+              "destinationId" : "71",
+              "id" : "72",
+              "linkedRelationshipId" : "42",
+              "sourceId" : "60",
+              "technology" : "API do AWS SES/HTTP"
+            }, {
+              "description" : "Faz requisições de API para",
+              "destinationId" : "75",
+              "id" : "76",
+              "linkedRelationshipId" : "35",
+              "sourceId" : "60",
+              "technology" : "XML/HTTPS"
+            } ],
+            "tags" : "Container Instance"
+          } ],
+          "environment" : "Desenvolvimento",
+          "id" : "59",
+          "instances" : "1",
+          "name" : "Máquina Virtual Java",
+          "properties" : {
+            "structurizr.dsl.identifier" : "dev.wan.laptop.914028c8-29f1-405c-b903-29b1a328126d"
+          },
+          "tags" : "Element,Deployment Node",
+          "technology" : "Eclipse Temurin - JDK 21 - LTS"
+        }, {
+          "children" : [ {
+            "containerInstances" : [ {
+              "containerId" : "14",
+              "environment" : "Desenvolvimento",
+              "id" : "64",
+              "instanceId" : 1,
+              "properties" : {
+                "structurizr.dsl.identifier" : "dev.wan.laptop.8434d3f9-231c-4c0d-9581-7889130c0d3d.15d07ca8-ab0a-4c10-bc93-15b53a1ae849.developerDatabaseInstance"
+              },
+              "tags" : "Container Instance"
+            } ],
+            "environment" : "Desenvolvimento",
+            "id" : "63",
+            "instances" : "1",
+            "name" : "Servidor de Banco de Dados",
+            "properties" : {
+              "structurizr.dsl.identifier" : "dev.wan.laptop.8434d3f9-231c-4c0d-9581-7889130c0d3d.15d07ca8-ab0a-4c10-bc93-15b53a1ae849"
+            },
+            "tags" : "Element,Deployment Node",
+            "technology" : "MySQL 8.4 LTS"
+          } ],
+          "environment" : "Desenvolvimento",
+          "id" : "62",
+          "instances" : "1",
+          "name" : "Contêiner do Servidor de Banco de Dados",
+          "properties" : {
+            "structurizr.dsl.identifier" : "dev.wan.laptop.8434d3f9-231c-4c0d-9581-7889130c0d3d"
+          },
+          "tags" : "Element,Deployment Node,Docker",
+          "technology" : "Contêiner Docker"
+        }, {
+          "children" : [ {
+            "containerInstances" : [ {
+              "containerId" : "15",
+              "environment" : "Desenvolvimento",
+              "id" : "68",
+              "instanceId" : 1,
+              "properties" : {
+                "structurizr.dsl.identifier" : "dev.wan.laptop.0227f921-8659-4550-81c7-25e8d6a2403a.7b4c43f4-4834-411d-a542-01776b585053.56f911ee-de3c-4c0f-952d-3d574d87356f"
+              },
+              "tags" : "Container Instance"
+            } ],
+            "environment" : "Desenvolvimento",
+            "id" : "67",
+            "instances" : "1",
+            "name" : "Servidor de Extratos",
+            "properties" : {
+              "structurizr.dsl.identifier" : "dev.wan.laptop.0227f921-8659-4550-81c7-25e8d6a2403a.7b4c43f4-4834-411d-a542-01776b585053"
+            },
+            "tags" : "Element,Deployment Node",
+            "technology" : "MinIO"
+          } ],
+          "environment" : "Desenvolvimento",
+          "id" : "66",
+          "instances" : "1",
+          "name" : "Contêiner do Servidor de Extratos",
+          "properties" : {
+            "structurizr.dsl.identifier" : "dev.wan.laptop.0227f921-8659-4550-81c7-25e8d6a2403a"
+          },
+          "tags" : "Element,Deployment Node,Docker",
+          "technology" : "Contêiner Docker"
+        }, {
+          "environment" : "Desenvolvimento",
+          "id" : "70",
+          "instances" : "1",
+          "name" : "Simple Email Service Simulado",
+          "properties" : {
+            "structurizr.dsl.identifier" : "dev.wan.laptop.569315ba-f3f7-4111-95a3-86851cc410a1"
+          },
+          "softwareSystemInstances" : [ {
+            "environment" : "Desenvolvimento",
+            "id" : "71",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "dev.wan.laptop.569315ba-f3f7-4111-95a3-86851cc410a1.a3774bae-5c8a-4918-b94f-7bd73ab6c519"
+            },
+            "softwareSystemId" : "2",
+            "tags" : "Software System Instance"
+          } ],
+          "tags" : "Element,Deployment Node,Docker",
+          "technology" : "Contêiner Docker"
+        } ],
+        "environment" : "Desenvolvimento",
+        "id" : "52",
+        "instances" : "1",
+        "name" : "Notebook do Desenvolvedor",
+        "properties" : {
+          "structurizr.dsl.identifier" : "dev.wan.laptop"
+        },
+        "tags" : "Element,Deployment Node",
+        "technology" : "Microsoft Windows 11 ou Apple macOS"
+      }, {
+        "children" : [ {
+          "environment" : "Desenvolvimento",
+          "id" : "74",
+          "instances" : "1",
+          "name" : "corebanking-dev",
+          "properties" : {
+            "structurizr.dsl.identifier" : "dev.wan.35285245-ae8b-4714-a81c-886645f44160.9dd0ff45-707b-4714-9903-a7c9df8f393b"
+          },
+          "softwareSystemInstances" : [ {
+            "environment" : "Desenvolvimento",
+            "id" : "75",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "dev.wan.35285245-ae8b-4714-a81c-886645f44160.9dd0ff45-707b-4714-9903-a7c9df8f393b.bc611a55-04fc-409c-8773-4e744d030dc0"
+            },
+            "softwareSystemId" : "5",
+            "tags" : "Software System Instance"
+          } ],
+          "tags" : "Element,Deployment Node",
+          "technology" : "Ubuntu 24.04 LTS"
+        } ],
+        "environment" : "Desenvolvimento",
+        "id" : "73",
+        "instances" : "1",
+        "name" : "Data Center do Big Bank",
+        "properties" : {
+          "structurizr.dsl.identifier" : "dev.wan.35285245-ae8b-4714-a81c-886645f44160"
+        },
+        "tags" : "Element,Deployment Node"
+      } ],
+      "environment" : "Desenvolvimento",
+      "id" : "51",
+      "instances" : "1",
+      "name" : "Rede de Longa Distância do Big Bank",
+      "properties" : {
+        "structurizr.dsl.identifier" : "dev.wan",
+        "structurizr.inspection.model.deploymentnode.technology" : "ignore"
+      },
+      "tags" : "Element,Deployment Node"
+    }, {
+      "children" : [ {
+        "containerInstances" : [ {
+          "containerId" : "12",
+          "environment" : "Produção",
+          "id" : "79",
+          "instanceId" : 1,
+          "properties" : {
+            "structurizr.dsl.identifier" : "live.customerComputer.webBrowser.3fdbf4ad-85aa-4912-bf1e-dbd9c18c7dd0"
+          },
+          "relationships" : [ {
+            "description" : "Faz requisições de API para",
+            "destinationId" : "107",
+            "id" : "108",
+            "sourceId" : "79",
+            "tags" : "Relationship",
+            "technology" : "JSON/HTTPS"
+          } ],
+          "tags" : "Container Instance"
+        } ],
+        "environment" : "Produção",
+        "id" : "78",
+        "instances" : "1",
+        "name" : "Navegador Web",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.customerComputer.webBrowser"
+        },
+        "tags" : "Element,Deployment Node",
+        "technology" : "Chrome, Firefox, Safari ou Edge"
+      } ],
+      "environment" : "Produção",
+      "id" : "77",
+      "instances" : "1",
+      "name" : "Computador do Cliente",
+      "properties" : {
+        "structurizr.dsl.identifier" : "live.customerComputer"
+      },
+      "tags" : "Element,Deployment Node",
+      "technology" : "Microsoft Windows ou Apple macOS"
+    }, {
+      "children" : [ {
+        "environment" : "Produção",
+        "id" : "81",
+        "instances" : "1",
+        "name" : "corebanking-live",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.7855d2a5-304e-4b92-85a0-3b70ff97ebb1.bf9766b0-3c8e-4d78-8aa7-811850be5e1c"
+        },
+        "softwareSystemInstances" : [ {
+          "environment" : "Produção",
+          "id" : "82",
+          "instanceId" : 1,
+          "properties" : {
+            "structurizr.dsl.identifier" : "live.7855d2a5-304e-4b92-85a0-3b70ff97ebb1.bf9766b0-3c8e-4d78-8aa7-811850be5e1c.d36ab5b5-9d13-4ac6-95f2-f628470482af"
+          },
+          "softwareSystemId" : "5",
+          "tags" : "Software System Instance"
+        } ],
+        "tags" : "Element,Deployment Node",
+        "technology" : "Ubuntu 24.04 LTS"
+      } ],
+      "environment" : "Produção",
+      "group" : "Big Bank",
+      "id" : "80",
+      "instances" : "1",
+      "name" : "Data Center do Big Bank",
+      "properties" : {
+        "structurizr.dsl.identifier" : "live.7855d2a5-304e-4b92-85a0-3b70ff97ebb1",
+        "structurizr.inspection.model.deploymentnode.technology" : "ignore"
+      },
+      "tags" : "Element,Deployment Node"
+    }, {
+      "children" : [ {
+        "children" : [ {
+          "containerInstances" : [ {
+            "containerId" : "13",
+            "environment" : "Produção",
+            "id" : "87",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "live.aws-region.s3.staticContentBucket.ca571738-0f44-4101-aee7-569c40588c3e"
+            },
+            "relationships" : [ {
+              "description" : "Entrega",
+              "destinationId" : "79",
+              "id" : "88",
+              "linkedRelationshipId" : "45",
+              "sourceId" : "87"
+            } ],
+            "tags" : "Container Instance"
+          } ],
+          "environment" : "Produção",
+          "id" : "86",
+          "instances" : "1",
+          "name" : "Repositório de Conteúdo Estático",
+          "properties" : {
+            "structurizr.dsl.identifier" : "live.aws-region.s3.staticContentBucket"
+          },
+          "tags" : "Element,Deployment Node",
+          "technology" : "Bucket S3"
+        } ],
+        "containerInstances" : [ {
+          "containerId" : "15",
+          "environment" : "Produção",
+          "id" : "89",
+          "instanceId" : 1,
+          "perspectives" : [ {
+            "description" : "Os objetos são criptografados no servidor com AES-256.",
+            "name" : "Segurança"
+          } ],
+          "properties" : {
+            "structurizr.dsl.identifier" : "live.aws-region.s3.statementStoreInstance"
+          },
+          "tags" : "Container Instance"
+        } ],
+        "environment" : "Produção",
+        "id" : "85",
+        "instances" : "1",
+        "name" : "Armazenamento de Objetos na Nuvem",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.aws-region.s3"
+        },
+        "tags" : "Element,Deployment Node",
+        "technology" : "Amazon Simple Storage Service"
+      }, {
+        "children" : [ {
+          "children" : [ {
+            "containerInstances" : [ {
+              "containerId" : "16",
+              "environment" : "Produção",
+              "id" : "94",
+              "instanceId" : 1,
+              "properties" : {
+                "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562.bba3aea9-c196-4e04-bb1b-d08d0b53a5e8.a0496ba9-0428-44c6-82d1-221a1501e5af.backendInstance"
+              },
+              "relationships" : [ {
+                "description" : "Envia e-mails aos clientes usando",
+                "destinationId" : "84",
+                "id" : "97",
+                "linkedRelationshipId" : "42",
+                "sourceId" : "94",
+                "technology" : "API do AWS SES/HTTPS"
+              }, {
+                "description" : "Lê e grava em",
+                "destinationId" : "89",
+                "id" : "98",
+                "linkedRelationshipId" : "39",
+                "sourceId" : "94",
+                "technology" : "API do AWS S3/HTTPS"
+              }, {
+                "description" : "Lê e grava em",
+                "destinationId" : "101",
+                "id" : "102",
+                "linkedRelationshipId" : "32",
+                "sourceId" : "94",
+                "technology" : "Protocolo MySQL/TLS"
+              }, {
+                "description" : "Obtém informações de contas e faz pagamentos usando",
+                "destinationId" : "103",
+                "id" : "111",
+                "sourceId" : "94",
+                "tags" : "Relationship",
+                "technology" : "XML/HTTPS"
+              } ],
+              "tags" : "Container Instance"
+            } ],
+            "environment" : "Produção",
+            "id" : "93",
+            "instances" : "1",
+            "name" : "Máquina Virtual Java",
+            "properties" : {
+              "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562.bba3aea9-c196-4e04-bb1b-d08d0b53a5e8.a0496ba9-0428-44c6-82d1-221a1501e5af"
+            },
+            "tags" : "Element,Deployment Node",
+            "technology" : "Eclipse Temurin - JDK 21 - LTS"
+          } ],
+          "environment" : "Produção",
+          "id" : "92",
+          "instances" : "1..10",
+          "name" : "Contêiner do Backend",
+          "properties" : {
+            "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562.bba3aea9-c196-4e04-bb1b-d08d0b53a5e8"
+          },
+          "tags" : "Element,Deployment Node,Docker",
+          "technology" : "Contêiner Docker"
+        } ],
+        "environment" : "Produção",
+        "id" : "91",
+        "instances" : "1",
+        "name" : "Computação Serverless",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.aws-region.c7d8cd48-97e7-4d5d-9117-59b5be7fc562"
+        },
+        "tags" : "Element,Deployment Node",
+        "technology" : "AWS Fargate"
+      }, {
+        "children" : [ {
+          "containerInstances" : [ {
+            "containerId" : "14",
+            "environment" : "Produção",
+            "id" : "101",
+            "instanceId" : 1,
+            "properties" : {
+              "structurizr.dsl.identifier" : "live.aws-region.73377176-8abd-4e8e-a2a6-dcf73faf89d2.bae0bfd9-294a-4745-aa4c-962c75f21237.dbInstance"
+            },
+            "tags" : "Container Instance"
+          } ],
+          "environment" : "Produção",
+          "id" : "100",
+          "instances" : "1",
+          "name" : "Servidor de Banco de Dados",
+          "properties" : {
+            "structurizr.dsl.identifier" : "live.aws-region.73377176-8abd-4e8e-a2a6-dcf73faf89d2.bae0bfd9-294a-4745-aa4c-962c75f21237"
+          },
+          "tags" : "Element,Deployment Node",
+          "technology" : "MySQL 8.4 LTS"
+        } ],
+        "environment" : "Produção",
+        "id" : "99",
+        "instances" : "1",
+        "name" : "Banco de Dados Relacional Gerenciado",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.aws-region.73377176-8abd-4e8e-a2a6-dcf73faf89d2"
+        },
+        "tags" : "Element,Deployment Node",
+        "technology" : "Amazon Relational Database Service"
+      } ],
+      "environment" : "Produção",
+      "group" : "Amazon Web Services",
+      "id" : "83",
+      "infrastructureNodes" : [ {
+        "description" : "Encaminha o tráfego HTTPS de entrada para o Backend.",
+        "environment" : "Produção",
+        "id" : "90",
+        "name" : "Balanceador de Carga",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.aws-region.alb"
+        },
+        "relationships" : [ {
+          "description" : "Encaminha requisições de API para",
+          "destinationId" : "94",
+          "id" : "110",
+          "sourceId" : "90",
+          "tags" : "Relationship",
+          "technology" : "JSON/HTTP"
+        } ],
+        "tags" : "Element,Infrastructure Node",
+        "technology" : "Application Load Balancer"
+      }, {
+        "description" : "Oferece uma conexão de rede privada e dedicada entre a AWS e a rede local do banco.",
+        "environment" : "Produção",
+        "id" : "103",
+        "name" : "Ponte de Rede",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.aws-region.directConnect"
+        },
+        "relationships" : [ {
+          "description" : "Obtém informações de contas e faz pagamentos usando",
+          "destinationId" : "82",
+          "id" : "112",
+          "sourceId" : "103",
+          "tags" : "Relationship,Via Rede Privada",
+          "technology" : "XML/HTTPS"
+        } ],
+        "tags" : "Element,Infrastructure Node",
+        "technology" : "AWS Direct Connect"
+      } ],
+      "instances" : "1",
+      "name" : "eu-west-1",
+      "properties" : {
+        "structurizr.dsl.identifier" : "live.aws-region"
+      },
+      "softwareSystemInstances" : [ {
+        "environment" : "Produção",
+        "id" : "84",
+        "instanceId" : 1,
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.aws-region.105103ed-1339-4d1e-add7-4fc208557f56"
+        },
+        "softwareSystemId" : "2",
+        "tags" : "Software System Instance"
+      } ],
+      "tags" : "Element,Deployment Node",
+      "technology" : "Região da Amazon Web Services"
+    }, {
+      "environment" : "Produção",
+      "group" : "Cloudflare",
+      "id" : "104",
+      "infrastructureNodes" : [ {
+        "description" : "Registro DNS CNAME com proxy, que dá acesso em cache ao conteúdo estático.",
+        "environment" : "Produção",
+        "id" : "105",
+        "name" : "ib.bigbank.com",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.cloudflare.ibCname"
+        },
+        "relationships" : [ {
+          "description" : "É um alias de",
+          "destinationId" : "86",
+          "id" : "106",
+          "sourceId" : "105",
+          "tags" : "Relationship"
+        } ],
+        "tags" : "Element,Infrastructure Node",
+        "technology" : "DNS CNAME"
+      }, {
+        "description" : "Registro DNS CNAME sem proxy, que dá acesso ao Backend do Sistema de Internet Banking.",
+        "environment" : "Produção",
+        "id" : "107",
+        "name" : "ib-api.bigbank.com",
+        "properties" : {
+          "structurizr.dsl.identifier" : "live.cloudflare.ibBackendCname"
+        },
+        "relationships" : [ {
+          "description" : "É um alias de",
+          "destinationId" : "90",
+          "id" : "109",
+          "sourceId" : "107",
+          "tags" : "Relationship"
+        } ],
+        "tags" : "Element,Infrastructure Node",
+        "technology" : "DNS CNAME"
+      } ],
+      "instances" : "1",
+      "name" : "Serviços de DNS",
+      "properties" : {
+        "structurizr.dsl.identifier" : "live.cloudflare"
+      },
+      "tags" : "Element,Deployment Node",
+      "technology" : "Cloudflare DNS"
+    } ],
+    "people" : [ {
+      "description" : "Cliente do banco com uma ou mais contas pessoais.",
+      "id" : "1",
+      "name" : "Cliente Pessoa Física",
+      "properties" : {
+        "structurizr.dsl.identifier" : "customer"
+      },
+      "relationships" : [ {
+        "description" : "Consulta saldos e faz pagamentos usando",
+        "destinationId" : "7",
+        "id" : "8",
+        "sourceId" : "1",
+        "tags" : "Relationship"
+      }, {
+        "description" : "Carrega a interface a partir de",
+        "destinationId" : "13",
+        "id" : "43",
+        "sourceId" : "1",
+        "tags" : "Relationship"
+      }, {
+        "description" : "Consulta saldos e faz pagamentos usando",
+        "destinationId" : "12",
+        "id" : "44",
+        "sourceId" : "1",
+        "tags" : "Relationship"
+      }, {
+        "description" : "Tira dúvidas com",
+        "destinationId" : "3",
+        "id" : "46",
+        "sourceId" : "1",
+        "tags" : "Relationship",
+        "technology" : "Telefone"
+      }, {
+        "description" : "Saca dinheiro usando",
+        "destinationId" : "6",
+        "id" : "48",
+        "sourceId" : "1",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Person,Cliente"
+    }, {
+      "description" : "Equipe de atendimento ao cliente do banco.",
+      "group" : "Big Bank",
+      "id" : "3",
+      "name" : "Equipe de Atendimento",
+      "properties" : {
+        "structurizr.dsl.identifier" : "supportStaff"
+      },
+      "relationships" : [ {
+        "description" : "Atende os clientes usando",
+        "destinationId" : "5",
+        "id" : "47",
+        "sourceId" : "3",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Person,Equipe do Banco"
+    }, {
+      "description" : "Equipe de administração e suporte do banco.",
+      "group" : "Big Bank",
+      "id" : "4",
+      "name" : "Equipe de Back Office",
+      "properties" : {
+        "structurizr.dsl.identifier" : "backoffice"
+      },
+      "relationships" : [ {
+        "description" : "Investiga e resolve problemas usando",
+        "destinationId" : "5",
+        "id" : "50",
+        "sourceId" : "4",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Person,Equipe do Banco"
+    } ],
+    "properties" : {
+      "structurizr.groupSeparator" : "/"
+    },
+    "softwareSystems" : [ {
+      "description" : "Provedor de e-mail na nuvem.",
+      "documentation" : { },
+      "group" : "Amazon Web Services",
+      "id" : "2",
+      "name" : "Amazon Simple Email Service",
+      "properties" : {
+        "structurizr.dsl.identifier" : "email"
+      },
+      "relationships" : [ {
+        "description" : "Envia e-mails para",
+        "destinationId" : "1",
+        "id" : "11",
+        "sourceId" : "2",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Software System,Amazon Simple Email Service"
+    }, {
+      "description" : "Executa as funções centrais do banco, como cadastro de clientes, gestão de contas e transações.",
+      "documentation" : { },
+      "group" : "Big Bank",
+      "id" : "5",
+      "name" : "Sistema Bancário Central",
+      "perspectives" : [ {
+        "description" : "Time A",
+        "name" : "Responsável"
+      } ],
+      "properties" : {
+        "structurizr.dsl.identifier" : "coreBankingSystem"
+      },
+      "tags" : "Element,Software System,Sistema Bancário Central"
+    }, {
+      "description" : "Permite que os clientes saquem dinheiro e consultem o saldo das contas.",
+      "documentation" : { },
+      "group" : "Big Bank",
+      "id" : "6",
+      "name" : "Caixa Eletrônico",
+      "perspectives" : [ {
+        "description" : "Time B",
+        "name" : "Responsável"
+      } ],
+      "properties" : {
+        "structurizr.dsl.identifier" : "atm"
+      },
+      "relationships" : [ {
+        "description" : "Faz transações usando",
+        "destinationId" : "5",
+        "id" : "49",
+        "sourceId" : "6",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Software System,Caixa Eletrônico"
+    }, {
+      "containers" : [ {
+        "description" : "Aplicação de página única que oferece as funções de Internet Banking aos clientes pelo navegador.",
+        "documentation" : { },
+        "id" : "12",
+        "name" : "Interface Web",
+        "properties" : {
+          "structurizr.dsl.identifier" : "internetBankingSystem.ui"
+        },
+        "relationships" : [ {
+          "description" : "Faz requisições de API para",
+          "destinationId" : "16",
+          "id" : "17",
+          "sourceId" : "12",
+          "tags" : "Relationship",
+          "technology" : "JSON/HTTP"
+        }, {
+          "description" : "Faz requisições de login para",
+          "destinationId" : "18",
+          "id" : "25",
+          "sourceId" : "12",
+          "tags" : "Relationship",
+          "technology" : "JSON/HTTP"
+        }, {
+          "description" : "Solicita a lista de contas bancárias a",
+          "destinationId" : "19",
+          "id" : "26",
+          "sourceId" : "12",
+          "tags" : "Relationship",
+          "technology" : "JSON/HTTP"
+        }, {
+          "description" : "Solicita extratos a",
+          "destinationId" : "20",
+          "id" : "27",
+          "sourceId" : "12",
+          "tags" : "Relationship",
+          "technology" : "JSON/HTTP"
+        } ],
+        "tags" : "Element,Container,Aplicação de Página Única",
+        "technology" : "JavaScript e Angular"
+      }, {
+        "description" : "HTML, CSS, JavaScript etc.",
+        "documentation" : { },
+        "id" : "13",
+        "name" : "Conteúdo Estático",
+        "properties" : {
+          "structurizr.dsl.identifier" : "internetBankingSystem.staticContent"
+        },
+        "relationships" : [ {
+          "description" : "Entrega",
+          "destinationId" : "12",
+          "id" : "45",
+          "properties" : {
+            "structurizr.inspection.model.relationship.technology" : "ignore"
+          },
+          "sourceId" : "13",
+          "tags" : "Relationship"
+        } ],
+        "tags" : "Element,Container,Diretório",
+        "technology" : "Diretório"
+      }, {
+        "description" : "Informações das contas de usuário, logs de acesso etc.",
+        "documentation" : { },
+        "id" : "14",
+        "name" : "Banco de Dados",
+        "properties" : {
+          "structurizr.dsl.identifier" : "internetBankingSystem.databaseSchema"
+        },
+        "tags" : "Element,Container,Schema de Banco Relacional",
+        "technology" : "Schema de banco de dados MySQL"
+      }, {
+        "description" : "Extratos das contas gerados como arquivos PDF.",
+        "documentation" : { },
+        "id" : "15",
+        "name" : "Repositório de Extratos",
+        "properties" : {
+          "structurizr.dsl.identifier" : "internetBankingSystem.statementStore"
+        },
+        "tags" : "Element,Container,Bucket do Amazon S3",
+        "technology" : "Bucket do Amazon S3"
+      }, {
+        "components" : [ {
+          "description" : "Endpoint de API para o login do cliente.",
+          "documentation" : { },
+          "id" : "18",
+          "name" : "API de Login",
+          "properties" : {
+            "structurizr.dsl.identifier" : "internetBankingSystem.backend.signinApi"
+          },
+          "relationships" : [ {
+            "description" : "Valida as credenciais usando",
+            "destinationId" : "22",
+            "id" : "28",
+            "sourceId" : "18",
+            "tags" : "Relationship"
+          } ],
+          "tags" : "Element,Component",
+          "technology" : "Spring MVC"
+        }, {
+          "description" : "Endpoint de API com o resumo das contas bancárias.",
+          "documentation" : { },
+          "id" : "19",
+          "name" : "API de Resumo de Contas",
+          "properties" : {
+            "structurizr.dsl.identifier" : "internetBankingSystem.backend.accountsSummaryApi"
+          },
+          "relationships" : [ {
+            "description" : "Solicita listas de contas bancárias a",
+            "destinationId" : "23",
+            "id" : "29",
+            "sourceId" : "19",
+            "tags" : "Relationship"
+          }, {
+            "description" : "Valida o token de autenticação usando",
+            "destinationId" : "22",
+            "id" : "30",
+            "sourceId" : "19",
+            "tags" : "Relationship"
+          } ],
+          "tags" : "Element,Component",
+          "technology" : "Spring MVC"
+        }, {
+          "description" : "Endpoint de API para acesso aos extratos em PDF.",
+          "documentation" : { },
+          "id" : "20",
+          "name" : "API de Extratos",
+          "properties" : {
+            "structurizr.dsl.identifier" : "internetBankingSystem.backend.statementApi"
+          },
+          "relationships" : [ {
+            "description" : "Valida o token de autenticação usando",
+            "destinationId" : "22",
+            "id" : "36",
+            "sourceId" : "20",
+            "tags" : "Relationship"
+          }, {
+            "description" : "Solicita extratos a",
+            "destinationId" : "21",
+            "id" : "37",
+            "sourceId" : "20",
+            "tags" : "Relationship"
+          } ],
+          "tags" : "Element,Component",
+          "technology" : "Spring MVC"
+        }, {
+          "description" : "Dá acesso aos extratos em PDF.",
+          "documentation" : { },
+          "id" : "21",
+          "name" : "Componente de Extratos",
+          "properties" : {
+            "structurizr.dsl.identifier" : "internetBankingSystem.backend.statementComponent"
+          },
+          "relationships" : [ {
+            "description" : "Lê e grava em",
+            "destinationId" : "15",
+            "id" : "38",
+            "sourceId" : "21",
+            "tags" : "Relationship",
+            "technology" : "API do AWS S3/HTTP"
+          }, {
+            "description" : "Solicita informações de extrato a",
+            "destinationId" : "23",
+            "id" : "40",
+            "sourceId" : "21",
+            "tags" : "Relationship"
+          } ],
+          "tags" : "Element,Component",
+          "technology" : "Spring Bean"
+        }, {
+          "description" : "Oferece as funções de login, troca de senha etc.",
+          "documentation" : { },
+          "id" : "22",
+          "name" : "Componente de Segurança",
+          "properties" : {
+            "structurizr.dsl.identifier" : "internetBankingSystem.backend.securityComponent"
+          },
+          "relationships" : [ {
+            "description" : "Lê e grava em",
+            "destinationId" : "14",
+            "id" : "31",
+            "sourceId" : "22",
+            "tags" : "Relationship",
+            "technology" : "Protocolo MySQL"
+          }, {
+            "description" : "Envia e-mails usando",
+            "destinationId" : "24",
+            "id" : "33",
+            "sourceId" : "22",
+            "tags" : "Relationship"
+          } ],
+          "tags" : "Element,Component",
+          "technology" : "Spring Bean"
+        }, {
+          "description" : "Wrapper Java em torno da API do Sistema Bancário Central.",
+          "documentation" : { },
+          "id" : "23",
+          "name" : "Adaptador do Sistema Bancário Central",
+          "properties" : {
+            "structurizr.dsl.identifier" : "internetBankingSystem.backend.coreBankingSystemAdapter"
+          },
+          "relationships" : [ {
+            "description" : "Faz requisições de API para",
+            "destinationId" : "5",
+            "id" : "34",
+            "sourceId" : "23",
+            "tags" : "Relationship",
+            "technology" : "XML/HTTPS"
+          } ],
+          "tags" : "Element,Component",
+          "technology" : "Spring Bean"
+        }, {
+          "description" : "Envia e-mails aos usuários.",
+          "documentation" : { },
+          "id" : "24",
+          "name" : "Componente de E-mail",
+          "properties" : {
+            "structurizr.dsl.identifier" : "internetBankingSystem.backend.emailComponent"
+          },
+          "relationships" : [ {
+            "description" : "Envia e-mails aos clientes usando",
+            "destinationId" : "2",
+            "id" : "41",
+            "sourceId" : "24",
+            "tags" : "Relationship",
+            "technology" : "API do AWS SES/HTTP"
+          } ],
+          "tags" : "Element,Component",
+          "technology" : "Spring Bean"
+        } ],
+        "description" : "Oferece as funções de Internet Banking por uma API JSON/HTTP.",
+        "documentation" : { },
+        "id" : "16",
+        "name" : "Backend",
+        "properties" : {
+          "structurizr.dsl.identifier" : "internetBankingSystem.backend"
+        },
+        "relationships" : [ {
+          "description" : "Lê e grava em",
+          "destinationId" : "14",
+          "id" : "32",
+          "linkedRelationshipId" : "31",
+          "sourceId" : "16",
+          "technology" : "Protocolo MySQL"
+        }, {
+          "description" : "Faz requisições de API para",
+          "destinationId" : "5",
+          "id" : "35",
+          "linkedRelationshipId" : "34",
+          "sourceId" : "16",
+          "technology" : "XML/HTTPS"
+        }, {
+          "description" : "Lê e grava em",
+          "destinationId" : "15",
+          "id" : "39",
+          "linkedRelationshipId" : "38",
+          "sourceId" : "16",
+          "technology" : "API do AWS S3/HTTP"
+        }, {
+          "description" : "Envia e-mails aos clientes usando",
+          "destinationId" : "2",
+          "id" : "42",
+          "linkedRelationshipId" : "41",
+          "sourceId" : "16",
+          "technology" : "API do AWS SES/HTTP"
+        } ],
+        "tags" : "Element,Container,Aplicação no Servidor",
+        "technology" : "Java e Spring Boot"
+      } ],
+      "description" : "Permite que os clientes consultem suas contas e façam pagamentos pela web.",
+      "documentation" : { },
+      "group" : "Big Bank",
+      "id" : "7",
+      "name" : "Sistema de Internet Banking",
+      "perspectives" : [ {
+        "description" : "Time C",
+        "name" : "Responsável"
+      } ],
+      "properties" : {
+        "structurizr.dsl.identifier" : "internetBankingSystem"
+      },
+      "relationships" : [ {
+        "description" : "Obtém informações de contas e faz pagamentos usando",
+        "destinationId" : "5",
+        "id" : "9",
+        "sourceId" : "7",
+        "tags" : "Relationship"
+      }, {
+        "description" : "Envia e-mails aos clientes usando",
+        "destinationId" : "2",
+        "id" : "10",
+        "sourceId" : "7",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Software System,Sistema de Internet Banking"
+    } ]
+  },
+  "name" : "Sistema de Internet Banking",
+  "properties" : {
+    "structurizr.inspection.error" : "0",
+    "structurizr.inspection.model.relationship.technology" : "ignore",
+    "structurizr.inspection.model.softwaresystem.documentation" : "ignore",
+    "structurizr.inspection.model.deploymentnode.description" : "ignore",
+    "structurizr.inspection.model.softwaresystem.decisions" : "ignore",
+    "structurizr.inspection.info" : "0",
+    "structurizr.inspection.ignore" : "53",
+    "structurizr.inspection.warning" : "0"
+  },
+  "views" : {
+    "componentViews" : [ {
+      "animations" : [ {
+        "elements" : [ "12", "14", "15", "2", "5" ],
+        "order" : 1
+      }, {
+        "elements" : [ "18", "22", "24" ],
+        "order" : 2,
+        "relationships" : [ "25", "28", "31", "33", "41" ]
+      }, {
+        "elements" : [ "19", "23" ],
+        "order" : 3,
+        "relationships" : [ "26", "29", "30", "34" ]
+      }, {
+        "elements" : [ "20", "21" ],
+        "order" : 4,
+        "relationships" : [ "27", "36", "37", "38", "40" ]
+      } ],
+      "containerId" : "16",
+      "description" : "Diagrama de componentes do Backend do Sistema de Internet Banking | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "dimensions" : {
+        "height" : 2590,
+        "width" : 3695
+      },
+      "elements" : [ {
+        "id" : "2",
+        "x" : 3144,
+        "y" : 695
+      }, {
+        "id" : "5",
+        "x" : 3144,
+        "y" : 1179
+      }, {
+        "id" : "12",
+        "x" : 824,
+        "y" : 114
+      }, {
+        "id" : "14",
+        "x" : 1136,
+        "y" : 2020
+      }, {
+        "id" : "15",
+        "x" : 199,
+        "y" : 2020
+      }, {
+        "id" : "18",
+        "x" : 824,
+        "y" : 695
+      }, {
+        "id" : "19",
+        "x" : 1449,
+        "y" : 695
+      }, {
+        "id" : "20",
+        "x" : 199,
+        "y" : 695
+      }, {
+        "id" : "21",
+        "x" : 200,
+        "y" : 1179
+      }, {
+        "id" : "22",
+        "x" : 1136,
+        "y" : 1475
+      }, {
+        "id" : "23",
+        "x" : 2260,
+        "y" : 1179
+      }, {
+        "id" : "24",
+        "x" : 2259,
+        "y" : 695
+      } ],
+      "externalContainerBoundariesVisible" : false,
+      "key" : "Components",
+      "name" : "Component View: Sistema de Internet Banking - Backend",
+      "order" : 4,
+      "relationships" : [ {
+        "id" : "25",
+        "position" : 30
+      }, {
+        "id" : "26"
+      }, {
+        "id" : "27",
+        "position" : 50
+      }, {
+        "id" : "28",
+        "position" : 30
+      }, {
+        "id" : "29",
+        "position" : 30
+      }, {
+        "id" : "30",
+        "position" : 35
+      }, {
+        "id" : "31",
+        "position" : 25
+      }, {
+        "id" : "33",
+        "position" : 55
+      }, {
+        "id" : "34",
+        "position" : 55
+      }, {
+        "id" : "36",
+        "position" : 30
+      }, {
+        "id" : "37",
+        "position" : 45
+      }, {
+        "id" : "38",
+        "position" : 35
+      }, {
+        "id" : "40",
+        "position" : 10
+      }, {
+        "id" : "41",
+        "position" : 55
+      } ]
+    } ],
+    "configuration" : {
+      "defaultView" : "SystemContext",
+      "lastSavedView" : "Containers",
+      "metadataSymbols" : "SquareBrackets",
+      "properties" : {
+        "plantuml.format" : "svg",
+        "structurizr.boundaryPadding" : "50",
+        "plantuml.url" : "https://plantuml.com/plantuml",
+        "structurizr.deploymentNodePadding" : "50",
+        "plantuml.inline" : "true",
+        "structurizr.groupPadding" : "50",
+        "structurizr.sort" : "created",
+        "structurizr.metadata" : "false"
+      },
+      "styles" : {
+        "elements" : [ {
+          "shape" : "WebBrowser",
+          "tag" : "Aplicação de Página Única"
+        }, {
+          "shape" : "Shell",
+          "tag" : "Aplicação no Servidor"
+        }, {
+          "strokeWidth" : 5,
+          "tag" : "Boundary"
+        }, {
+          "shape" : "Bucket",
+          "tag" : "Bucket do Amazon S3"
+        }, {
+          "shape" : "Component",
+          "tag" : "Component"
+        }, {
+          "strokeWidth" : 3,
+          "tag" : "Deployment Node"
+        }, {
+          "shape" : "Folder",
+          "tag" : "Diretório"
+        }, {
+          "shape" : "RoundedBox",
+          "strokeWidth" : 7,
+          "tag" : "Element"
+        }, {
+          "strokeWidth" : 5,
+          "tag" : "Group"
+        }, {
+          "shape" : "Ellipse",
+          "tag" : "Infrastructure Node"
+        }, {
+          "fontSize" : 22,
+          "shape" : "Person",
+          "tag" : "Person"
+        }, {
+          "shape" : "Cylinder",
+          "tag" : "Schema de Banco Relacional"
+        }, {
+          "color" : "#ff7a7a",
+          "colorScheme" : "Dark",
+          "stroke" : "#ff7a7a",
+          "tag" : "Amazon Simple Email Service"
+        }, {
+          "color" : "#c58af9",
+          "colorScheme" : "Dark",
+          "stroke" : "#c58af9",
+          "tag" : "Caixa Eletrônico"
+        }, {
+          "color" : "#5cc93a",
+          "colorScheme" : "Dark",
+          "stroke" : "#5cc93a",
+          "tag" : "Cliente"
+        }, {
+          "color" : "#6cb4ff",
+          "colorScheme" : "Dark",
+          "stroke" : "#6cb4ff",
+          "tag" : "Component"
+        }, {
+          "color" : "#6cb4ff",
+          "colorScheme" : "Dark",
+          "stroke" : "#6cb4ff",
+          "tag" : "Container"
+        }, {
+          "background" : "#1c1c1c",
+          "colorScheme" : "Dark",
+          "tag" : "Element"
+        }, {
+          "color" : "#4fc3de",
+          "colorScheme" : "Dark",
+          "stroke" : "#4fc3de",
+          "tag" : "Equipe do Banco"
+        }, {
+          "color" : "#ed8609",
+          "colorScheme" : "Dark",
+          "stroke" : "#ed8609",
+          "tag" : "Sistema Bancário Central"
+        }, {
+          "color" : "#6cb4ff",
+          "colorScheme" : "Dark",
+          "stroke" : "#6cb4ff",
+          "tag" : "Sistema de Internet Banking"
+        }, {
+          "color" : "#bf101d",
+          "colorScheme" : "Light",
+          "stroke" : "#bf101d",
+          "tag" : "Amazon Simple Email Service"
+        }, {
+          "color" : "#8411bd",
+          "colorScheme" : "Light",
+          "stroke" : "#8411bd",
+          "tag" : "Caixa Eletrônico"
+        }, {
+          "color" : "#297e06",
+          "colorScheme" : "Light",
+          "stroke" : "#297e06",
+          "tag" : "Cliente"
+        }, {
+          "color" : "#1168bd",
+          "colorScheme" : "Light",
+          "stroke" : "#1168bd",
+          "tag" : "Component"
+        }, {
+          "color" : "#1168bd",
+          "colorScheme" : "Light",
+          "stroke" : "#1168bd",
+          "tag" : "Container"
+        }, {
+          "background" : "#ffffff",
+          "colorScheme" : "Light",
+          "tag" : "Element"
+        }, {
+          "color" : "#1a7a90",
+          "colorScheme" : "Light",
+          "stroke" : "#1a7a90",
+          "tag" : "Equipe do Banco"
+        }, {
+          "color" : "#b45309",
+          "colorScheme" : "Light",
+          "stroke" : "#b45309",
+          "tag" : "Sistema Bancário Central"
+        }, {
+          "color" : "#1168bd",
+          "colorScheme" : "Light",
+          "stroke" : "#1168bd",
+          "tag" : "Sistema de Internet Banking"
+        } ],
+        "relationships" : [ {
+          "tag" : "Relationship",
+          "thickness" : 4,
+          "width" : 300
+        }, {
+          "style" : "Solid",
+          "tag" : "Via Rede Privada"
+        }, {
+          "color" : "#bbbbbb",
+          "colorScheme" : "Dark",
+          "tag" : "Relationship"
+        }, {
+          "color" : "#555555",
+          "colorScheme" : "Light",
+          "tag" : "Relationship"
+        } ]
+      },
+      "terminology" : { }
+    },
+    "containerViews" : [ {
+      "animations" : [ {
+        "elements" : [ "1", "2", "5" ],
+        "order" : 1,
+        "relationships" : [ "11" ]
+      }, {
+        "elements" : [ "12" ],
+        "order" : 2,
+        "relationships" : [ "44" ]
+      }, {
+        "elements" : [ "13" ],
+        "order" : 3,
+        "relationships" : [ "43", "45" ]
+      }, {
+        "elements" : [ "16" ],
+        "order" : 4,
+        "relationships" : [ "17", "35", "42" ]
+      }, {
+        "elements" : [ "14" ],
+        "order" : 5,
+        "relationships" : [ "32" ]
+      }, {
+        "elements" : [ "15" ],
+        "order" : 6,
+        "relationships" : [ "39" ]
+      } ],
+      "description" : "Diagrama de containers do Sistema de Internet Banking | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "dimensions" : {
+        "height" : 2339,
+        "width" : 2471
+      },
+      "elements" : [ {
+        "id" : "1",
+        "x" : 567,
+        "y" : 60
+      }, {
+        "id" : "2",
+        "x" : 1921,
+        "y" : 535
+      }, {
+        "id" : "5",
+        "x" : 1921,
+        "y" : 1260
+      }, {
+        "id" : "12",
+        "x" : 935,
+        "y" : 750
+      }, {
+        "id" : "13",
+        "x" : 150,
+        "y" : 750
+      }, {
+        "id" : "14",
+        "x" : 1310,
+        "y" : 1770
+      }, {
+        "id" : "15",
+        "x" : 560,
+        "y" : 1770
+      }, {
+        "id" : "16",
+        "x" : 935,
+        "y" : 1260
+      } ],
+      "externalSoftwareSystemBoundariesVisible" : false,
+      "key" : "Containers",
+      "name" : "Container View: Sistema de Internet Banking",
+      "order" : 3,
+      "relationships" : [ {
+        "id" : "11"
+      }, {
+        "id" : "17",
+        "position" : 40
+      }, {
+        "id" : "32",
+        "position" : 45
+      }, {
+        "id" : "35",
+        "position" : 40
+      }, {
+        "id" : "39",
+        "position" : 45
+      }, {
+        "id" : "42",
+        "position" : 40
+      }, {
+        "id" : "43",
+        "position" : 40
+      }, {
+        "id" : "44",
+        "position" : 40
+      }, {
+        "id" : "45",
+        "position" : 50
+      } ],
+      "softwareSystemId" : "7"
+    } ],
+    "deploymentViews" : [ {
+      "animations" : [ {
+        "elements" : [ "51", "52", "59", "60" ],
+        "order" : 1
+      }, {
+        "elements" : [ "53", "54" ],
+        "order" : 2,
+        "relationships" : [ "61" ]
+      }, {
+        "elements" : [ "55", "56", "57" ],
+        "order" : 3,
+        "relationships" : [ "58" ]
+      }, {
+        "elements" : [ "62", "63", "64" ],
+        "order" : 4,
+        "relationships" : [ "65" ]
+      }, {
+        "elements" : [ "66", "67", "68" ],
+        "order" : 5,
+        "relationships" : [ "69" ]
+      }, {
+        "elements" : [ "70", "71" ],
+        "order" : 6,
+        "relationships" : [ "72" ]
+      }, {
+        "elements" : [ "73", "74", "75" ],
+        "order" : 7,
+        "relationships" : [ "76" ]
+      } ],
+      "description" : "Exemplo de implantação do Sistema de Internet Banking em desenvolvimento | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "dimensions" : {
+        "height" : 2435,
+        "width" : 3668
+      },
+      "elements" : [ {
+        "id" : "51",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "52",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "53",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "54",
+        "x" : 1216,
+        "y" : 260
+      }, {
+        "id" : "55",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "56",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "57",
+        "x" : 299,
+        "y" : 260
+      }, {
+        "id" : "59",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "60",
+        "x" : 1216,
+        "y" : 945
+      }, {
+        "id" : "62",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "63",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "64",
+        "x" : 2134,
+        "y" : 1475
+      }, {
+        "id" : "66",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "67",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "68",
+        "x" : 299,
+        "y" : 1495
+      }, {
+        "id" : "70",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "71",
+        "x" : 2184,
+        "y" : 260
+      }, {
+        "id" : "73",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "74",
+        "x" : 175,
+        "y" : 175
+      }, {
+        "id" : "75",
+        "x" : 2967,
+        "y" : 945
+      } ],
+      "environment" : "Desenvolvimento",
+      "key" : "Deployment-Development",
+      "name" : "Deployment View: Sistema de Internet Banking - Desenvolvimento",
+      "order" : 8,
+      "relationships" : [ {
+        "id" : "58"
+      }, {
+        "id" : "61",
+        "position" : 55
+      }, {
+        "id" : "65",
+        "position" : 50
+      }, {
+        "id" : "69",
+        "position" : 50
+      }, {
+        "id" : "72"
+      }, {
+        "id" : "76"
+      } ],
+      "softwareSystemId" : "7"
+    }, {
+      "animations" : [ {
+        "elements" : [ "104", "105" ],
+        "order" : 1
+      }, {
+        "elements" : [ "83", "85", "86", "87" ],
+        "order" : 2,
+        "relationships" : [ "106" ]
+      }, {
+        "elements" : [ "77", "78", "79" ],
+        "order" : 3,
+        "relationships" : [ "88" ]
+      }, {
+        "elements" : [ "107" ],
+        "order" : 4,
+        "relationships" : [ "108" ]
+      }, {
+        "elements" : [ "90" ],
+        "order" : 5,
+        "relationships" : [ "109" ]
+      }, {
+        "elements" : [ "91", "92", "93", "94" ],
+        "order" : 6,
+        "relationships" : [ "110" ]
+      }, {
+        "elements" : [ "100", "101", "99" ],
+        "order" : 7,
+        "relationships" : [ "102" ]
+      }, {
+        "elements" : [ "89" ],
+        "order" : 8,
+        "relationships" : [ "98" ]
+      }, {
+        "elements" : [ "84" ],
+        "order" : 9,
+        "relationships" : [ "97" ]
+      }, {
+        "elements" : [ "80", "81", "82" ],
+        "order" : 10
+      }, {
+        "elements" : [ "103" ],
+        "order" : 11,
+        "relationships" : [ "111", "112" ]
+      } ],
+      "description" : "Exemplo de implantação do Sistema de Internet Banking em produção | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "dimensions" : {
+        "height" : 4085,
+        "width" : 4099
+      },
+      "elements" : [ {
+        "id" : "77",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "78",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "79",
+        "x" : 835,
+        "y" : 161
+      }, {
+        "id" : "80",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "81",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "82",
+        "x" : 3448,
+        "y" : 2471
+      }, {
+        "id" : "83",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "84",
+        "x" : 2318,
+        "y" : 1711
+      }, {
+        "id" : "85",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "86",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "87",
+        "x" : 400,
+        "y" : 1811
+      }, {
+        "id" : "89",
+        "x" : 399,
+        "y" : 3146
+      }, {
+        "id" : "90",
+        "x" : 1271,
+        "y" : 1811
+      }, {
+        "id" : "91",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "92",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "93",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "94",
+        "x" : 1271,
+        "y" : 2471
+      }, {
+        "id" : "99",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "100",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "101",
+        "x" : 2318,
+        "y" : 3146
+      }, {
+        "id" : "103",
+        "x" : 2318,
+        "y" : 2471
+      }, {
+        "id" : "104",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "105",
+        "x" : 400,
+        "y" : 952
+      }, {
+        "id" : "107",
+        "x" : 1271,
+        "y" : 951
+      } ],
+      "environment" : "Produção",
+      "key" : "Deployment-Live",
+      "name" : "Deployment View: Sistema de Internet Banking - Produção",
+      "order" : 9,
+      "relationships" : [ {
+        "id" : "102",
+        "position" : 55
+      }, {
+        "id" : "106",
+        "position" : 60
+      }, {
+        "id" : "108",
+        "position" : 80,
+        "routing" : "Orthogonal"
+      }, {
+        "id" : "109",
+        "position" : 55
+      }, {
+        "id" : "110",
+        "position" : 30
+      }, {
+        "id" : "111",
+        "position" : 55
+      }, {
+        "id" : "112",
+        "position" : 55
+      }, {
+        "id" : "88",
+        "position" : 90,
+        "routing" : "Orthogonal",
+        "vertices" : [ {
+          "x" : 124,
+          "y" : 1875
+        } ]
+      }, {
+        "id" : "97",
+        "position" : 60
+      }, {
+        "id" : "98",
+        "position" : 70
+      } ],
+      "softwareSystemId" : "7"
+    } ],
+    "dynamicViews" : [ {
+      "description" : "Resume como funciona o login na aplicação de página única | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "dimensions" : {
+        "height" : 1594,
+        "width" : 3015
+      },
+      "elementId" : "16",
+      "elements" : [ {
+        "id" : "12",
+        "x" : 149,
+        "y" : 160
+      }, {
+        "id" : "14",
+        "x" : 2414,
+        "y" : 896
+      }, {
+        "id" : "18",
+        "x" : 1281,
+        "y" : 160
+      }, {
+        "id" : "22",
+        "x" : 1281,
+        "y" : 896
+      } ],
+      "externalBoundariesVisible" : false,
+      "key" : "Dynamic-Collaboration",
+      "name" : "Dynamic View: Sistema de Internet Banking - Backend",
+      "order" : 6,
+      "properties" : {
+        "plantuml.sequenceDiagram" : "true",
+        "plantuml.title" : "false",
+        "structurizr.zoomOnAnimation" : "true"
+      },
+      "relationships" : [ {
+        "description" : "Envia as credenciais para",
+        "id" : "25",
+        "order" : "1",
+        "position" : 45,
+        "response" : false,
+        "routing" : "Curved",
+        "vertices" : [ {
+          "x" : 909,
+          "y" : 175
+        } ]
+      }, {
+        "description" : "Valida as credenciais usando",
+        "id" : "28",
+        "order" : "2",
+        "position" : 70,
+        "response" : false,
+        "routing" : "Curved",
+        "vertices" : [ {
+          "x" : 1644,
+          "y" : 655
+        } ]
+      }, {
+        "description" : "select * from users where username = ?",
+        "id" : "31",
+        "order" : "3",
+        "position" : 50,
+        "response" : false,
+        "routing" : "Curved",
+        "vertices" : [ {
+          "x" : 2064,
+          "y" : 935
+        } ]
+      }, {
+        "description" : "Devolve os dados do usuário para",
+        "id" : "31",
+        "order" : "4",
+        "position" : 50,
+        "response" : true,
+        "routing" : "Curved",
+        "vertices" : [ {
+          "x" : 2069,
+          "y" : 1170
+        } ]
+      }, {
+        "description" : "Emite um token de sessão se a autenticação der certo",
+        "id" : "28",
+        "order" : "5",
+        "position" : 75,
+        "response" : true,
+        "routing" : "Curved",
+        "vertices" : [ {
+          "x" : 1379,
+          "y" : 665
+        } ]
+      }, {
+        "description" : "Devolve um token de sessão para",
+        "id" : "25",
+        "order" : "6",
+        "position" : 55,
+        "response" : true,
+        "routing" : "Curved",
+        "vertices" : [ {
+          "x" : 899,
+          "y" : 440
+        } ]
+      } ]
+    } ],
+    "imageViews" : [ {
+      "contentDark" : "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIGRhdGEtZGlhZ3JhbS10eXBlPSJDTEFTUyIgc3R5bGU9IndpZHRoOjQ5OHB4O2hlaWdodDo2NTNweDtiYWNrZ3JvdW5kOiMxMTExMTE7IiB3aWR0aD0iNDk4cHgiIGhlaWdodD0iNjUzcHgiIHZpZXdCb3g9IjAgMCA0OTggNjUzIiB6b29tQW5kUGFuPSJtYWduaWZ5IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBjb250ZW50U3R5bGVUeXBlPSJ0ZXh0L2NzcyI+PD9wbGFudHVtbCAxLjIwMjYuOWJldGE0Pz48ZGVmcy8+PGcgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGxlbmd0aEFkanVzdD0ic3BhY2luZyI+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjQ5OCIgaGVpZ2h0PSI2NTMiIGZpbGw9IiMxMTEiIHN0eWxlPSJzdHJva2U6bm9uZTsiLz48IS0tY2x1c3RlciBjb20uYmlnYmFuay5pYi5jb21wb25lbnQuY29yZWJhbmtpbmdzeXN0ZW0tLT48ZyBjbGFzcz0iY2x1c3RlciIgZGF0YS1xdWFsaWZpZWQtbmFtZT0iY29tLmJpZ2JhbmsuaWIuY29tcG9uZW50LmNvcmViYW5raW5nc3lzdGVtIiBpZD0iZW50MDAwMSIgZGF0YS1zb3VyY2UtbGluZT0iMTIiPjxwYXRoIGQ9Ik04LjUsNiBMMzg0LjM2OSw2IEEzLjc1LDMuNzUgMCAwIDEgMzg2Ljg2OSw4LjUgTDM5My44NjksMjguMjk3IEw0ODAuNSwyOC4yOTcgQTIuNSwyLjUgMCAwIDEgNDgzLDMwLjc5NyBMNDgzLDYzNS42OSBBMi41LDIuNSAwIDAgMSA0ODAuNSw2MzguMTkgTDguNSw2MzguMTkgQTIuNSwyLjUgMCAwIDEgNiw2MzUuNjkgTDYsOC41IEEyLjUsMi41IDAgMCAxIDguNSw2IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjEuNTsiIGZpbGw9IiMxMTEiLz48bGluZSB4MT0iNiIgeTE9IjI4LjI5NyIgeDI9IjM5My44NjkiIHkyPSIyOC4yOTciIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MS41OyIvPjx0ZXh0IHg9IjEwIiB5PSIyMC45OTUiIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjM3NC44NjkiIGZvbnQtd2VpZ2h0PSI3MDAiPmNvbS5iaWdiYW5rLmliLmNvbXBvbmVudC5jb3JlYmFua2luZ3N5c3RlbTwvdGV4dD48L2c+PCEtLWNsYXNzIENvcmVCYW5raW5nU3lzdGVtQWRhcHRlci0tPjxnIGNsYXNzPSJlbnRpdHkiIGRhdGEtcXVhbGlmaWVkLW5hbWU9ImNvbS5iaWdiYW5rLmliLmNvbXBvbmVudC5jb3JlYmFua2luZ3N5c3RlbS5Db3JlQmFua2luZ1N5c3RlbUFkYXB0ZXIiIGlkPSJlbnQwMDAyIiBkYXRhLXNvdXJjZS1saW5lPSIxNCI+PHJlY3QgeD0iNzYuNzciIHk9IjQxIiB3aWR0aD0iMzM0LjQ1OCIgaGVpZ2h0PSI2NC4yOTciIGZpbGw9IiMxMTEiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MC41OyIgcng9IjIuNSIgcnk9IjIuNSIvPjxlbGxpcHNlIGN4PSIxMzUuNDkiIGN5PSI1NyIgcng9IjExIiByeT0iMTEiIGZpbGw9IiMxMTEiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MTsiLz48cGF0aCBkPSJNMTMxLjQxMiw1Mi43NjYgTDEzMS40MTIsNTAuNjA5IEwxMzguODAzLDUwLjYwOSBMMTM4LjgwMyw1Mi43NjYgTDEzNi4zMzQsNTIuNzY2IEwxMzYuMzM0LDYwLjg0NCBMMTM4LjgwMyw2MC44NDQgTDEzOC44MDMsNjMgTDEzMS40MTIsNjMgTDEzMS40MTIsNjAuODQ0IEwxMzMuODgxLDYwLjg0NCBMMTMzLjg4MSw1Mi43NjYgTDEzMS40MTIsNTIuNzY2IFogIiBmaWxsPSIjQ0NDIi8+PGcgZGF0YS12aXNpYmlsaXR5LW1vZGlmaWVyPSJQVUJMSUNfTUVUSE9EIj48ZWxsaXBzZSBjeD0iMTYwLjk5IiBjeT0iNTguNSIgcng9IjMiIHJ5PSIzIiBmaWxsPSIjODRCRTg0IiBzdHlsZT0ic3Ryb2tlOiMwMzgwNDg7c3Ryb2tlLXdpZHRoOjE7Ii8+PC9nPjx0ZXh0IHg9IjE2Ni45OSIgeT0iNjEuODQ3IiBmaWxsPSIjQ0NDIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIxOTcuNTE4IiBmb250LXN0eWxlPSJpdGFsaWMiPkNvcmVCYW5raW5nU3lzdGVtQWRhcHRlcjwvdGV4dD48bGluZSB4MT0iNzcuNzciIHkxPSI3MyIgeDI9IjQxMC4yMjgiIHkyPSI3MyIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDowLjU7Ii8+PGxpbmUgeDE9Ijc3Ljc3IiB5MT0iODEiIHgyPSI0MTAuMjI4IiB5Mj0iODEiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MC41OyIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUFVCTElDX01FVEhPRCI+PGVsbGlwc2UgY3g9Ijg3Ljc3IiBjeT0iOTQuNjQ4IiByeD0iMyIgcnk9IjMiIGZpbGw9IiMxMTEiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MTsiLz48L2c+PHRleHQgeD0iOTYuNzciIHk9Ijk3Ljk5NSIgZmlsbD0iI0NDQyIgZm9udC1zaXplPSIxNCIgdGV4dExlbmd0aD0iMzA4LjQ1OCI+QmFua0FjY291bnRbXSBnZXRCYW5rQWNjb3VudHMoQ3VzdG9tZXIpPC90ZXh0PjwvZz48IS0tY2xhc3MgQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVySW1wbC0tPjxnIGNsYXNzPSJlbnRpdHkiIGRhdGEtcXVhbGlmaWVkLW5hbWU9ImNvbS5iaWdiYW5rLmliLmNvbXBvbmVudC5jb3JlYmFua2luZ3N5c3RlbS5Db3JlQmFua2luZ1N5c3RlbUFkYXB0ZXJJbXBsIiBpZD0iZW50MDAwMyIgZGF0YS1zb3VyY2UtbGluZT0iMTgiPjxyZWN0IHg9IjEwOC40NyIgeT0iMTY2LjMiIHdpZHRoPSIyNzEuMDYxIiBoZWlnaHQ9IjQ4IiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48ZWxsaXBzZSBjeD0iMTIzLjQ3IiBjeT0iMTgyLjMiIHJ4PSIxMSIgcnk9IjExIiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7Ii8+PHBhdGggZD0iTTEyNi40MzksMTg3Ljk0MSBRMTI1Ljg2MSwxODguMjM4IDEyNS4yMiwxODguMzc4IFExMjQuNTc5LDE4OC41MzQgMTIzLjg3NiwxODguNTM0IFExMjEuMzc2LDE4OC41MzQgMTIwLjA0OCwxODYuODk0IFExMTguNzM2LDE4NS4yMzggMTE4LjczNiwxODIuMTEzIFExMTguNzM2LDE3OC45ODggMTIwLjA0OCwxNzcuMzMxIFExMjEuMzc2LDE3NS42NzUgMTIzLjg3NiwxNzUuNjc1IFExMjQuNTc5LDE3NS42NzUgMTI1LjIyLDE3NS44MzEgUTEyNS44NzYsMTc1Ljk4OCAxMjYuNDM5LDE3Ni4yODQgTDEyNi40MzksMTc5LjAwMyBRMTI1LjgxNCwxNzguNDI1IDEyNS4yMiwxNzguMTU5IFExMjQuNjI2LDE3Ny44NzggMTI0LjAwMSwxNzcuODc4IFExMjIuNjU4LDE3Ny44NzggMTIxLjk3LDE3OC45NTYgUTEyMS4yODMsMTgwLjAxOSAxMjEuMjgzLDE4Mi4xMTMgUTEyMS4yODMsMTg0LjIwNiAxMjEuOTcsMTg1LjI4NCBRMTIyLjY1OCwxODYuMzQ3IDEyNC4wMDEsMTg2LjM0NyBRMTI0LjYyNiwxODYuMzQ3IDEyNS4yMiwxODYuMDgxIFExMjUuODE0LDE4NS44IDEyNi40MzksMTg1LjIyMiBMMTI2LjQzOSwxODcuOTQxIFogIiBmaWxsPSIjQ0NDIi8+PGcgZGF0YS12aXNpYmlsaXR5LW1vZGlmaWVyPSJQQUNLQUdFX1BSSVZBVEVfTUVUSE9EIj48cG9seWdvbiBwb2ludHM9IjE0Mi40NywxNzkuOCwxMzguNDcsMTg1LjgsMTQ2LjQ3LDE4NS44IiBmaWxsPSIjNDE3N0FGIiBzdHlsZT0ic3Ryb2tlOiMxOTYzQTA7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjwvZz48dGV4dCB4PSIxNDguNDciIHk9IjE4Ny4xNDciIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjIyOC4wNjEiPkNvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGw8L3RleHQ+PGxpbmUgeDE9IjEwOS40NyIgeTE9IjE5OC4zIiB4Mj0iMzc4LjUzMSIgeTI9IjE5OC4zIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiLz48bGluZSB4MT0iMTA5LjQ3IiB5MT0iMjA2LjMiIHgyPSIzNzguNTMxIiB5Mj0iMjA2LjMiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MC41OyIvPjwvZz48IS0tY2xhc3MgQ29yZUJhbmtpbmdTeXN0ZW1Db25uZWN0aW9uLS0+PGcgY2xhc3M9ImVudGl0eSIgZGF0YS1xdWFsaWZpZWQtbmFtZT0iY29tLmJpZ2JhbmsuaWIuY29tcG9uZW50LmNvcmViYW5raW5nc3lzdGVtLkNvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbiIgaWQ9ImVudDAwMDQiIGRhdGEtc291cmNlLWxpbmU9IjIxIj48cmVjdCB4PSI0NC4wMyIgeT0iMjkxLjMiIHdpZHRoPSIyNjMuOTQ0IiBoZWlnaHQ9IjY0LjI5NyIgZmlsbD0iIzExMSIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDowLjU7IiByeD0iMi41IiByeT0iMi41Ii8+PGVsbGlwc2UgY3g9IjU5LjAzIiBjeT0iMzA3LjMiIHJ4PSIxMSIgcnk9IjExIiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7Ii8+PHBhdGggZD0iTTYxLjk5OSwzMTIuOTQxIFE2MS40MjEsMzEzLjIzOCA2MC43OCwzMTMuMzc4IFE2MC4xMzksMzEzLjUzNCA1OS40MzYsMzEzLjUzNCBRNTYuOTM2LDMxMy41MzQgNTUuNjA4LDMxMS44OTQgUTU0LjI5NiwzMTAuMjM4IDU0LjI5NiwzMDcuMTEzIFE1NC4yOTYsMzAzLjk4OCA1NS42MDgsMzAyLjMzMSBRNTYuOTM2LDMwMC42NzUgNTkuNDM2LDMwMC42NzUgUTYwLjEzOSwzMDAuNjc1IDYwLjc4LDMwMC44MzEgUTYxLjQzNiwzMDAuOTg4IDYxLjk5OSwzMDEuMjg0IEw2MS45OTksMzA0LjAwMyBRNjEuMzc0LDMwMy40MjUgNjAuNzgsMzAzLjE1OSBRNjAuMTg2LDMwMi44NzggNTkuNTYxLDMwMi44NzggUTU4LjIxOCwzMDIuODc4IDU3LjUzLDMwMy45NTYgUTU2Ljg0MywzMDUuMDE5IDU2Ljg0MywzMDcuMTEzIFE1Ni44NDMsMzA5LjIwNiA1Ny41MywzMTAuMjg0IFE1OC4yMTgsMzExLjM0NyA1OS41NjEsMzExLjM0NyBRNjAuMTg2LDMxMS4zNDcgNjAuNzgsMzExLjA4MSBRNjEuMzc0LDMxMC44IDYxLjk5OSwzMTAuMjIyIEw2MS45OTksMzEyLjk0MSBaICIgZmlsbD0iI0NDQyIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUEFDS0FHRV9QUklWQVRFX01FVEhPRCI+PHBvbHlnb24gcG9pbnRzPSI3OC4wMywzMDQuOCw3NC4wMywzMTAuOCw4Mi4wMywzMTAuOCIgZmlsbD0iIzQxNzdBRiIgc3R5bGU9InN0cm9rZTojMTk2M0EwO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PHRleHQgeD0iODQuMDMiIHk9IjMxMi4xNDciIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjIyMC45NDQiPkNvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbjwvdGV4dD48bGluZSB4MT0iNDUuMDMiIHkxPSIzMjMuMyIgeDI9IjMwNi45NzQiIHkyPSIzMjMuMyIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDowLjU7Ii8+PGxpbmUgeDE9IjQ1LjAzIiB5MT0iMzMxLjMiIHgyPSIzMDYuOTc0IiB5Mj0iMzMxLjMiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MC41OyIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUEFDS0FHRV9QUklWQVRFX01FVEhPRCI+PHBvbHlnb24gcG9pbnRzPSI1NS4wMywzNDAuOTQ4LDUxLjAzLDM0Ni45NDgsNTkuMDMsMzQ2Ljk0OCIgZmlsbD0iIzExMSIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PHRleHQgeD0iNjQuMDMiIHk9IjM0OC4yOTUiIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjE5Ni45MjMiPlJlc3BvbnNlIGV4ZWN1dGUoUmVxdWVzdCk8L3RleHQ+PC9nPjwhLS1jbGFzcyBSZXF1ZXN0LS0+PGcgY2xhc3M9ImVudGl0eSIgZGF0YS1xdWFsaWZpZWQtbmFtZT0iY29tLmJpZ2JhbmsuaWIuY29tcG9uZW50LmNvcmViYW5raW5nc3lzdGVtLlJlcXVlc3QiIGlkPSJlbnQwMDA1IiBkYXRhLXNvdXJjZS1saW5lPSIyNSI+PHJlY3QgeD0iMjI0Ljc1IiB5PSI0MzIuNiIgd2lkdGg9IjEwMC40OTciIGhlaWdodD0iNjQuMjk3IiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48ZWxsaXBzZSBjeD0iMjM5Ljc1IiBjeT0iNDQ4LjYiIHJ4PSIxMSIgcnk9IjExIiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7Ii8+PHBhdGggZD0iTTIzNS42NzIsNDQ0LjM2NiBMMjM1LjY3Miw0NDIuMjA5IEwyNDMuMDYzLDQ0Mi4yMDkgTDI0My4wNjMsNDQ0LjM2NiBMMjQwLjU5NCw0NDQuMzY2IEwyNDAuNTk0LDQ1Mi40NDQgTDI0My4wNjMsNDUyLjQ0NCBMMjQzLjA2Myw0NTQuNiBMMjM1LjY3Miw0NTQuNiBMMjM1LjY3Miw0NTIuNDQ0IEwyMzguMTQxLDQ1Mi40NDQgTDIzOC4xNDEsNDQ0LjM2NiBMMjM1LjY3Miw0NDQuMzY2IFogIiBmaWxsPSIjQ0NDIi8+PGcgZGF0YS12aXNpYmlsaXR5LW1vZGlmaWVyPSJQQUNLQUdFX1BSSVZBVEVfTUVUSE9EIj48cG9seWdvbiBwb2ludHM9IjI1OC43NSw0NDYuMSwyNTQuNzUsNDUyLjEsMjYyLjc1LDQ1Mi4xIiBmaWxsPSIjNDE3N0FGIiBzdHlsZT0ic3Ryb2tlOiMxOTYzQTA7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjwvZz48dGV4dCB4PSIyNjQuNzUiIHk9IjQ1My40NDciIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjU3LjQ5NyIgZm9udC1zdHlsZT0iaXRhbGljIj5SZXF1ZXN0PC90ZXh0PjxsaW5lIHgxPSIyMjUuNzUiIHkxPSI0NjQuNiIgeDI9IjMyNC4yNDciIHkyPSI0NjQuNiIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDowLjU7Ii8+PGxpbmUgeDE9IjIyNS43NSIgeTE9IjQ3Mi42IiB4Mj0iMzI0LjI0NyIgeTI9IjQ3Mi42IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiLz48dGV4dCB4PSIyMzAuNzUiIHk9IjQ4OS41OTUiIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjUyLjA5NyI+dG9YbWwoKTwvdGV4dD48L2c+PCEtLWNsYXNzIEJhbmtBY2NvdW50c1JlcXVlc3QtLT48ZyBjbGFzcz0iZW50aXR5IiBkYXRhLXF1YWxpZmllZC1uYW1lPSJjb20uYmlnYmFuay5pYi5jb21wb25lbnQuY29yZWJhbmtpbmdzeXN0ZW0uQmFua0FjY291bnRzUmVxdWVzdCIgaWQ9ImVudDAwMDYiIGRhdGEtc291cmNlLWxpbmU9IjI5Ij48cmVjdCB4PSIyNjcuMTQiIHk9IjU1Ny44OSIgd2lkdGg9IjE5OS43MjgiIGhlaWdodD0iNjQuMjk3IiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48ZWxsaXBzZSBjeD0iMjgyLjE0IiBjeT0iNTczLjg5IiByeD0iMTEiIHJ5PSIxMSIgZmlsbD0iIzExMSIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDoxOyIvPjxwYXRoIGQ9Ik0yODUuMTA5LDU3OS41MzEgUTI4NC41MzEsNTc5LjgyOCAyODMuODksNTc5Ljk2OCBRMjgzLjI0OSw1ODAuMTI0IDI4Mi41NDYsNTgwLjEyNCBRMjgwLjA0Niw1ODAuMTI0IDI3OC43MTgsNTc4LjQ4NCBRMjc3LjQwNiw1NzYuODI4IDI3Ny40MDYsNTczLjcwMyBRMjc3LjQwNiw1NzAuNTc4IDI3OC43MTgsNTY4LjkyMSBRMjgwLjA0Niw1NjcuMjY1IDI4Mi41NDYsNTY3LjI2NSBRMjgzLjI0OSw1NjcuMjY1IDI4My44OSw1NjcuNDIxIFEyODQuNTQ2LDU2Ny41NzggMjg1LjEwOSw1NjcuODc0IEwyODUuMTA5LDU3MC41OTMgUTI4NC40ODQsNTcwLjAxNSAyODMuODksNTY5Ljc0OSBRMjgzLjI5Niw1NjkuNDY4IDI4Mi42NzEsNTY5LjQ2OCBRMjgxLjMyOCw1NjkuNDY4IDI4MC42NCw1NzAuNTQ2IFEyNzkuOTUzLDU3MS42MDkgMjc5Ljk1Myw1NzMuNzAzIFEyNzkuOTUzLDU3NS43OTYgMjgwLjY0LDU3Ni44NzQgUTI4MS4zMjgsNTc3LjkzNyAyODIuNjcxLDU3Ny45MzcgUTI4My4yOTYsNTc3LjkzNyAyODMuODksNTc3LjY3MSBRMjg0LjQ4NCw1NzcuMzkgMjg1LjEwOSw1NzYuODEyIEwyODUuMTA5LDU3OS41MzEgWiAiIGZpbGw9IiNDQ0MiLz48ZyBkYXRhLXZpc2liaWxpdHktbW9kaWZpZXI9IlBBQ0tBR0VfUFJJVkFURV9NRVRIT0QiPjxwb2x5Z29uIHBvaW50cz0iMzAxLjE0LDU3MS4zOSwyOTcuMTQsNTc3LjM5LDMwNS4xNCw1NzcuMzkiIGZpbGw9IiM0MTc3QUYiIHN0eWxlPSJzdHJva2U6IzE5NjNBMDtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PC9nPjx0ZXh0IHg9IjMwNy4xNCIgeT0iNTc4LjczNyIgZmlsbD0iI0NDQyIgZm9udC1zaXplPSIxNCIgdGV4dExlbmd0aD0iMTU2LjcyOCI+QmFua0FjY291bnRzUmVxdWVzdDwvdGV4dD48bGluZSB4MT0iMjY4LjE0IiB5MT0iNTg5Ljg5IiB4Mj0iNDY1Ljg2OCIgeTI9IjU4OS44OSIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDowLjU7Ii8+PGcgZGF0YS12aXNpYmlsaXR5LW1vZGlmaWVyPSJQUklWQVRFX0ZJRUxEIj48cmVjdCB4PSIyNzUuMTQiIHk9IjYwMC41MzgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9Im5vbmUiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MTsiLz48L2c+PHRleHQgeD0iMjg3LjE0IiB5PSI2MDYuODg1IiBmaWxsPSIjQ0NDIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIxMzguMzgiPkN1c3RvbWVyIGN1c3RvbWVyPC90ZXh0PjxsaW5lIHgxPSIyNjguMTQiIHkxPSI2MTQuMTg3IiB4Mj0iNDY1Ljg2OCIgeTI9IjYxNC4xODciIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MC41OyIvPjwvZz48IS0tY2xhc3MgQmFua0FjY291bnRzUmVzcG9uc2UtLT48ZyBjbGFzcz0iZW50aXR5IiBkYXRhLXF1YWxpZmllZC1uYW1lPSJjb20uYmlnYmFuay5pYi5jb21wb25lbnQuY29yZWJhbmtpbmdzeXN0ZW0uQmFua0FjY291bnRzUmVzcG9uc2UiIGlkPSJlbnQwMDA3IiBkYXRhLXNvdXJjZS1saW5lPSIzMyI+PHJlY3QgeD0iMjEuOTUiIHk9IjU1Ny44OSIgd2lkdGg9IjIxMC4wOTgiIGhlaWdodD0iNjQuMjk3IiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48ZWxsaXBzZSBjeD0iMzYuOTUiIGN5PSI1NzMuODkiIHJ4PSIxMSIgcnk9IjExIiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7Ii8+PHBhdGggZD0iTTM5LjkxOSw1NzkuNTMxIFEzOS4zNDEsNTc5LjgyOCAzOC43LDU3OS45NjggUTM4LjA1OSw1ODAuMTI0IDM3LjM1Niw1ODAuMTI0IFEzNC44NTYsNTgwLjEyNCAzMy41MjgsNTc4LjQ4NCBRMzIuMjE2LDU3Ni44MjggMzIuMjE2LDU3My43MDMgUTMyLjIxNiw1NzAuNTc4IDMzLjUyOCw1NjguOTIxIFEzNC44NTYsNTY3LjI2NSAzNy4zNTYsNTY3LjI2NSBRMzguMDU5LDU2Ny4yNjUgMzguNyw1NjcuNDIxIFEzOS4zNTYsNTY3LjU3OCAzOS45MTksNTY3Ljg3NCBMMzkuOTE5LDU3MC41OTMgUTM5LjI5NCw1NzAuMDE1IDM4LjcsNTY5Ljc0OSBRMzguMTA2LDU2OS40NjggMzcuNDgxLDU2OS40NjggUTM2LjEzOCw1NjkuNDY4IDM1LjQ1LDU3MC41NDYgUTM0Ljc2Myw1NzEuNjA5IDM0Ljc2Myw1NzMuNzAzIFEzNC43NjMsNTc1Ljc5NiAzNS40NSw1NzYuODc0IFEzNi4xMzgsNTc3LjkzNyAzNy40ODEsNTc3LjkzNyBRMzguMTA2LDU3Ny45MzcgMzguNyw1NzcuNjcxIFEzOS4yOTQsNTc3LjM5IDM5LjkxOSw1NzYuODEyIEwzOS45MTksNTc5LjUzMSBaICIgZmlsbD0iI0NDQyIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUEFDS0FHRV9QUklWQVRFX01FVEhPRCI+PHBvbHlnb24gcG9pbnRzPSI1NS45NSw1NzEuMzksNTEuOTUsNTc3LjM5LDU5Ljk1LDU3Ny4zOSIgZmlsbD0iIzQxNzdBRiIgc3R5bGU9InN0cm9rZTojMTk2M0EwO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PHRleHQgeD0iNjEuOTUiIHk9IjU3OC43MzciIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjE2Ny4wOTgiPkJhbmtBY2NvdW50c1Jlc3BvbnNlPC90ZXh0PjxsaW5lIHgxPSIyMi45NSIgeTE9IjU4OS44OSIgeDI9IjIzMS4wNDgiIHkyPSI1ODkuODkiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MC41OyIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUFJJVkFURV9GSUVMRCI+PHJlY3QgeD0iMjkuOTUiIHk9IjYwMC41MzgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9Im5vbmUiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MTsiLz48L2c+PHRleHQgeD0iNDEuOTUiIHk9IjYwNi44ODUiIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjE3MC4zNzkiPkJhbmtBY2NvdW50W10gYWNjb3VudHM8L3RleHQ+PGxpbmUgeDE9IjIyLjk1IiB5MT0iNjE0LjE4NyIgeDI9IjIzMS4wNDgiIHkyPSI2MTQuMTg3IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiLz48L2c+PCEtLWNsYXNzIFJlc3BvbnNlLS0+PGcgY2xhc3M9ImVudGl0eSIgZGF0YS1xdWFsaWZpZWQtbmFtZT0iY29tLmJpZ2JhbmsuaWIuY29tcG9uZW50LmNvcmViYW5raW5nc3lzdGVtLlJlc3BvbnNlIiBpZD0iZW50MDAwOCIgZGF0YS1zb3VyY2UtbGluZT0iMzciPjxyZWN0IHg9Ijc2LjU3IiB5PSI0MzIuNiIgd2lkdGg9IjExMC44NjciIGhlaWdodD0iNjQuMjk3IiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48ZWxsaXBzZSBjeD0iOTEuNTciIGN5PSI0NDguNiIgcng9IjExIiByeT0iMTEiIGZpbGw9IiMxMTEiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MTsiLz48cGF0aCBkPSJNODcuNDkyLDQ0NC4zNjYgTDg3LjQ5Miw0NDIuMjA5IEw5NC44ODMsNDQyLjIwOSBMOTQuODgzLDQ0NC4zNjYgTDkyLjQxNCw0NDQuMzY2IEw5Mi40MTQsNDUyLjQ0NCBMOTQuODgzLDQ1Mi40NDQgTDk0Ljg4Myw0NTQuNiBMODcuNDkyLDQ1NC42IEw4Ny40OTIsNDUyLjQ0NCBMODkuOTYxLDQ1Mi40NDQgTDg5Ljk2MSw0NDQuMzY2IEw4Ny40OTIsNDQ0LjM2NiBaICIgZmlsbD0iI0NDQyIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUEFDS0FHRV9QUklWQVRFX01FVEhPRCI+PHBvbHlnb24gcG9pbnRzPSIxMTAuNTcsNDQ2LjEsMTA2LjU3LDQ1Mi4xLDExNC41Nyw0NTIuMSIgZmlsbD0iIzQxNzdBRiIgc3R5bGU9InN0cm9rZTojMTk2M0EwO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PHRleHQgeD0iMTE2LjU3IiB5PSI0NTMuNDQ3IiBmaWxsPSIjQ0NDIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSI2Ny44NjciIGZvbnQtc3R5bGU9Iml0YWxpYyI+UmVzcG9uc2U8L3RleHQ+PGxpbmUgeDE9Ijc3LjU3IiB5MT0iNDY0LjYiIHgyPSIxODYuNDM3IiB5Mj0iNDY0LjYiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MC41OyIvPjxsaW5lIHgxPSI3Ny41NyIgeTE9IjQ3Mi42IiB4Mj0iMTg2LjQzNyIgeTI9IjQ3Mi42IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjAuNTsiLz48dGV4dCB4PSI4Mi41NyIgeT0iNDg5LjU5NSIgZmlsbD0iI0NDQyIgZm9udC1zaXplPSIxNCIgdGV4dExlbmd0aD0iNzAuOTMiPmZyb21YbWwoKTwvdGV4dD48L2c+PCEtLXJldmVyc2UgbGluayBDb3JlQmFua2luZ1N5c3RlbUFkYXB0ZXIgdG8gQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVySW1wbC0tPjxnIGNsYXNzPSJsaW5rIiBkYXRhLWVudGl0eS0xPSJlbnQwMDAyIiBkYXRhLWVudGl0eS0yPSJlbnQwMDAzIiBpZD0ibG5rMTAiIGRhdGEtc291cmNlLWxpbmU9IjQxIiBkYXRhLWxpbmstdHlwZT0iZXh0ZW5zaW9uIj48cGF0aCBkPSJNMjQ0LDEyMy42MiBDMjQ0LDE0Mi42NiAyNDQsMTQ4LjU0IDI0NCwxNjUuOTEiIHN0eWxlPSJzdHJva2U6I0NDQztzdHJva2Utd2lkdGg6MTtzdHJva2UtZGFzaGFycmF5OjcsNzsiIGZpbGw9Im5vbmUiIGlkPSJDb3JlQmFua2luZ1N5c3RlbUFkYXB0ZXItYmFja3RvLUNvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGwiIGNvZGVMaW5lPSI0MSIvPjxwb2x5Z29uIHBvaW50cz0iMjQ0LDEwNS42MiwyMzgsMTIzLjYyLDI1MCwxMjMuNjIsMjQ0LDEwNS42MiIgZmlsbD0ibm9uZSIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PCEtLWxpbmsgQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVySW1wbCB0byBDb3JlQmFua2luZ1N5c3RlbUNvbm5lY3Rpb24tLT48ZyBjbGFzcz0ibGluayIgZGF0YS1lbnRpdHktMT0iZW50MDAwMyIgZGF0YS1lbnRpdHktMj0iZW50MDAwNCIgaWQ9ImxuazExIiBkYXRhLXNvdXJjZS1saW5lPSI0MyIgZGF0YS1saW5rLXR5cGU9ImRlcGVuZGVuY3kiPjxwYXRoIGQ9Ik0xOTkuNSwyMTQuNzMgQzE4OC44OSwyMjIuNjEgMTc4LjkzLDIzMi40NyAxNzMsMjQ0LjMgQzE2NS44OCwyNTguNSAxNjUuMTg0LDI3MS4wOSAxNjcuMzA0LDI4NS45NiIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1kYXNoYXJyYXk6Nyw3OyIgZmlsbD0ibm9uZSIgaWQ9IkNvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGwtdG8tQ29yZUJhbmtpbmdTeXN0ZW1Db25uZWN0aW9uIiBjb2RlTGluZT0iNDMiLz48cG9seWdvbiBwb2ludHM9IjE2OC4wMSwyOTAuOTEsMTcwLjcsMjgxLjQzNiwxNjcuMzA0LDI4NS45NiwxNjIuNzgsMjgyLjU2NSwxNjguMDEsMjkwLjkxIiBmaWxsPSIjQ0NDIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjx0ZXh0IHg9IjE3NCIgeT0iMjU3LjM2NyIgZmlsbD0iI0NDQyIgZm9udC1zaXplPSIxMyIgdGV4dExlbmd0aD0iMTgzLjc5Ij5pbmljaWFsaXphIGUgbWFudMOpbSBlbSBwb29sPC90ZXh0Pjx0ZXh0IHg9IjEzMC4zNDkiIHk9IjI4MC4zNTciIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTMiIHRleHRMZW5ndGg9IjMzLjA3OCI+MS4uMjA8L3RleHQ+PC9nPjwhLS1saW5rIENvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGwgdG8gQmFua0FjY291bnRzUmVxdWVzdC0tPjxnIGNsYXNzPSJsaW5rIiBkYXRhLWVudGl0eS0xPSJlbnQwMDAzIiBkYXRhLWVudGl0eS0yPSJlbnQwMDA2IiBpZD0ibG5rMTIiIGRhdGEtc291cmNlLWxpbmU9IjQ0IiBkYXRhLWxpbmstdHlwZT0iZGVwZW5kZW5jeSI+PHBhdGggZD0iTTMyOC40NywyMTQuNzUgQzM0MS43MSwyMjIuMSAzNTMuNzMsMjMxLjczIDM2MiwyNDQuMyBDNDI2LjYxLDM0Mi41OCAzOTYuMzM0LDQ4OC4yODcgMzc4LjE0NCw1NTIuOTQ3IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWRhc2hhcnJheTo3LDc7IiBmaWxsPSJub25lIiBpZD0iQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVySW1wbC10by1CYW5rQWNjb3VudHNSZXF1ZXN0IiBjb2RlTGluZT0iNDQiLz48cG9seWdvbiBwb2ludHM9IjM3Ni43OSw1NTcuNzYsMzgzLjA3OCw1NTAuMTgsMzc4LjE0NCw1NTIuOTQ3LDM3NS4zNzcsNTQ4LjAxMywzNzYuNzksNTU3Ljc2IiBmaWxsPSIjQ0NDIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjx0ZXh0IHg9IjQwMSIgeT0iMzk4LjY2NyIgZmlsbD0iI0NDQyIgZm9udC1zaXplPSIxMyIgdGV4dExlbmd0aD0iMjQuMDciPmNyaWE8L3RleHQ+PC9nPjwhLS1saW5rIENvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbiB0byBSZXF1ZXN0LS0+PGcgY2xhc3M9ImxpbmsiIGRhdGEtZW50aXR5LTE9ImVudDAwMDQiIGRhdGEtZW50aXR5LTI9ImVudDAwMDUiIGlkPSJsbmsxMyIgZGF0YS1zb3VyY2UtbGluZT0iNDUiIGRhdGEtbGluay10eXBlPSJkZXBlbmRlbmN5Ij48cGF0aCBkPSJNMTk4LjQ2LDM1Ni4wNiBDMjE0LjY3LDM3OC44NSAyMzMuNTQ0LDQwNS40MTQgMjQ5LjcyNCw0MjguMTg0IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWRhc2hhcnJheTo3LDc7IiBmaWxsPSJub25lIiBpZD0iQ29yZUJhbmtpbmdTeXN0ZW1Db25uZWN0aW9uLXRvLVJlcXVlc3QiIGNvZGVMaW5lPSI0NSIvPjxwb2x5Z29uIHBvaW50cz0iMjUyLjYyLDQzMi4yNiwyNTAuNjY3LDQyMi42MDcsMjQ5LjcyNCw0MjguMTg0LDI0NC4xNDYsNDI3LjI0MSwyNTIuNjIsNDMyLjI2IiBmaWxsPSIjQ0NDIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjx0ZXh0IHg9IjIzMiIgeT0iMzk4LjY2NyIgZmlsbD0iI0NDQyIgZm9udC1zaXplPSIxMyIgdGV4dExlbmd0aD0iNTIuMTQiPmV4ZWN1dGE8L3RleHQ+PC9nPjwhLS1saW5rIENvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbiB0byBSZXNwb25zZS0tPjxnIGNsYXNzPSJsaW5rIiBkYXRhLWVudGl0eS0xPSJlbnQwMDA0IiBkYXRhLWVudGl0eS0yPSJlbnQwMDA4IiBpZD0ibG5rMTQiIGRhdGEtc291cmNlLWxpbmU9IjQ2IiBkYXRhLWxpbmstdHlwZT0iZGVwZW5kZW5jeSI+PHBhdGggZD0iTTE2Ni4wMiwzNTYuMDYgQzE1OC44MSwzNzguODUgMTUwLjY0Nyw0MDQuNzIzIDE0My40NDcsNDI3LjQ5MyIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1kYXNoYXJyYXk6Nyw3OyIgZmlsbD0ibm9uZSIgaWQ9IkNvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbi10by1SZXNwb25zZSIgY29kZUxpbmU9IjQ2Ii8+PHBvbHlnb24gcG9pbnRzPSIxNDEuOTQsNDMyLjI2LDE0OC40NjcsNDI0Ljg4NSwxNDMuNDQ3LDQyNy40OTMsMTQwLjg0LDQyMi40NzMsMTQxLjk0LDQzMi4yNiIgZmlsbD0iI0NDQyIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48dGV4dCB4PSIxNTciIHk9IjM5OC42NjciIGZpbGw9IiNDQ0MiIGZvbnQtc2l6ZT0iMTMiIHRleHRMZW5ndGg9IjI0LjA3Ij5jcmlhPC90ZXh0PjwvZz48IS0tcmV2ZXJzZSBsaW5rIFJlcXVlc3QgdG8gQmFua0FjY291bnRzUmVxdWVzdC0tPjxnIGNsYXNzPSJsaW5rIiBkYXRhLWVudGl0eS0xPSJlbnQwMDA1IiBkYXRhLWVudGl0eS0yPSJlbnQwMDA2IiBpZD0ibG5rMTUiIGRhdGEtc291cmNlLWxpbmU9IjQ4IiBkYXRhLWxpbmstdHlwZT0iZXh0ZW5zaW9uIj48cGF0aCBkPSJNMzA5LjIxOSw1MTEuNjAzIEMzMjMuMDY5LDUzMC4xNTMgMzI5Ljc2LDUzOS4xMyAzNDMuNTksNTU3LjY3IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWRhc2hhcnJheTo3LDc7IiBmaWxsPSJub25lIiBpZD0iUmVxdWVzdC1iYWNrdG8tQmFua0FjY291bnRzUmVxdWVzdCIgY29kZUxpbmU9IjQ4Ii8+PHBvbHlnb24gcG9pbnRzPSIyOTguNDUsNDk3LjE4LDMwNC40MTEsNTE1LjE5MywzMTQuMDI3LDUwOC4wMTQsMjk4LjQ1LDQ5Ny4xOCIgZmlsbD0ibm9uZSIgc3R5bGU9InN0cm9rZTojQ0NDO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PCEtLXJldmVyc2UgbGluayBSZXNwb25zZSB0byBCYW5rQWNjb3VudHNSZXNwb25zZS0tPjxnIGNsYXNzPSJsaW5rIiBkYXRhLWVudGl0eS0xPSJlbnQwMDA4IiBkYXRhLWVudGl0eS0yPSJlbnQwMDA3IiBpZD0ibG5rMTYiIGRhdGEtc291cmNlLWxpbmU9IjQ5IiBkYXRhLWxpbmstdHlwZT0iZXh0ZW5zaW9uIj48cGF0aCBkPSJNMTI5Ljk5Myw1MTUuMTY1IEMxMjkuMjMzLDUzMy43MTUgMTI5LjAyLDUzOS4xMyAxMjguMjcsNTU3LjY3IiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWRhc2hhcnJheTo3LDc7IiBmaWxsPSJub25lIiBpZD0iUmVzcG9uc2UtYmFja3RvLUJhbmtBY2NvdW50c1Jlc3BvbnNlIiBjb2RlTGluZT0iNDkiLz48cG9seWdvbiBwb2ludHM9IjEzMC43Myw0OTcuMTgsMTIzLjk5OCw1MTQuOTE5LDEzNS45ODgsNTE1LjQxMSwxMzAuNzMsNDk3LjE4IiBmaWxsPSJub25lIiBzdHlsZT0ic3Ryb2tlOiNDQ0M7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjwvZz48P3BsYW50dW1sLXNyYyBaTEJUSmk4bTVCeFZLdnBXM1NQT25LaWE5QjM0bkNHaGwzNG5OZkhvTTFoTWRqYnNZSVptRlp3N0JzUE5JWFhYbUN4NXJsTnhFVF9mRWgxa2NVQ20wTC02b0M1Rk01T3J2Y0FINklockJBTVNKMS1rVWc0VTBzQ1RkZllaR2pyVUxUS0pRUlYzSEFXenpZOHJEYzdoUDcwTmFyZnFPQjdXWFppb2U0YlpLbFlVRjRDR2ZEWEtQYkVrNXFuRWNWeWlGQW9UTm5jaVRnTkV4RDh3TDN2bXlCc0hzZzZQU3U2R1VpdnVvdGFEZEQ2QzVud2lwTlBKdUlDWF83SmtfR0NvVEJLRHNxckJ3cVlYa093SG1zaVpTY3hqSVZUZExVSW5tbUwxSWJnWlM5OXFCVDVjV2pSRlExN20ycU5maTNsMXBuQWpFeW9tZHBCMkRHajdSb2hsRGNNazN0VWlrenNEMm84a0JiaDRnM01GbW1GYmFOYW8tdjcxdDkwd1lkX3NoNWQ5TGlFSmIzTzZSMFlUN2NDRnp2c3BGd2FGS2FpWFVJd19FSTBlaGp0VmhtOV96bWdZbDVzVmZaX0cxczRhUnpSTnNiVm9sTUh4RXpnZ3VaNzdKYTZxaW5naTY2a0E1S2JIc1MzUThhY29fV1MwPz48L2c+PC9zdmc+",
+      "contentLight" : "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIGRhdGEtZGlhZ3JhbS10eXBlPSJDTEFTUyIgc3R5bGU9IndpZHRoOjQ5OHB4O2hlaWdodDo2NTNweDtiYWNrZ3JvdW5kOiNGRkZGRkY7IiB3aWR0aD0iNDk4cHgiIGhlaWdodD0iNjUzcHgiIHZpZXdCb3g9IjAgMCA0OTggNjUzIiB6b29tQW5kUGFuPSJtYWduaWZ5IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBjb250ZW50U3R5bGVUeXBlPSJ0ZXh0L2NzcyI+PD9wbGFudHVtbCAxLjIwMjYuOWJldGE0Pz48ZGVmcy8+PGcgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGxlbmd0aEFkanVzdD0ic3BhY2luZyI+PCEtLWNsdXN0ZXIgY29tLmJpZ2JhbmsuaWIuY29tcG9uZW50LmNvcmViYW5raW5nc3lzdGVtLS0+PGcgY2xhc3M9ImNsdXN0ZXIiIGRhdGEtcXVhbGlmaWVkLW5hbWU9ImNvbS5iaWdiYW5rLmliLmNvbXBvbmVudC5jb3JlYmFua2luZ3N5c3RlbSIgaWQ9ImVudDAwMDEiIGRhdGEtc291cmNlLWxpbmU9IjEyIj48cGF0aCBkPSJNOC41LDYgTDM4NC4zNjksNiBBMy43NSwzLjc1IDAgMCAxIDM4Ni44NjksOC41IEwzOTMuODY5LDI4LjI5NyBMNDgwLjUsMjguMjk3IEEyLjUsMi41IDAgMCAxIDQ4MywzMC43OTcgTDQ4Myw2MzUuNjkgQTIuNSwyLjUgMCAwIDEgNDgwLjUsNjM4LjE5IEw4LjUsNjM4LjE5IEEyLjUsMi41IDAgMCAxIDYsNjM1LjY5IEw2LDguNSBBMi41LDIuNSAwIDAgMSA4LjUsNiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxLjU7IiBmaWxsPSIjRkZGIi8+PGxpbmUgeDE9IjYiIHkxPSIyOC4yOTciIHgyPSIzOTMuODY5IiB5Mj0iMjguMjk3IiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjEuNTsiLz48dGV4dCB4PSIxMCIgeT0iMjAuOTk1IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIzNzQuODY5IiBmb250LXdlaWdodD0iNzAwIj5jb20uYmlnYmFuay5pYi5jb21wb25lbnQuY29yZWJhbmtpbmdzeXN0ZW08L3RleHQ+PC9nPjwhLS1jbGFzcyBDb3JlQmFua2luZ1N5c3RlbUFkYXB0ZXItLT48ZyBjbGFzcz0iZW50aXR5IiBkYXRhLXF1YWxpZmllZC1uYW1lPSJjb20uYmlnYmFuay5pYi5jb21wb25lbnQuY29yZWJhbmtpbmdzeXN0ZW0uQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVyIiBpZD0iZW50MDAwMiIgZGF0YS1zb3VyY2UtbGluZT0iMTQiPjxyZWN0IHg9Ijc2Ljc3IiB5PSI0MSIgd2lkdGg9IjMzNC40NTgiIGhlaWdodD0iNjQuMjk3IiBmaWxsPSIjRkZGIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjAuNTsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48ZWxsaXBzZSBjeD0iMTM1LjQ5IiBjeT0iNTciIHJ4PSIxMSIgcnk9IjExIiBmaWxsPSIjRkZGIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjE7Ii8+PHBhdGggZD0iTTEzMS40MTIsNTIuNzY2IEwxMzEuNDEyLDUwLjYwOSBMMTM4LjgwMyw1MC42MDkgTDEzOC44MDMsNTIuNzY2IEwxMzYuMzM0LDUyLjc2NiBMMTM2LjMzNCw2MC44NDQgTDEzOC44MDMsNjAuODQ0IEwxMzguODAzLDYzIEwxMzEuNDEyLDYzIEwxMzEuNDEyLDYwLjg0NCBMMTMzLjg4MSw2MC44NDQgTDEzMy44ODEsNTIuNzY2IEwxMzEuNDEyLDUyLjc2NiBaICIgZmlsbD0iIzExMSIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUFVCTElDX01FVEhPRCI+PGVsbGlwc2UgY3g9IjE2MC45OSIgY3k9IjU4LjUiIHJ4PSIzIiByeT0iMyIgZmlsbD0iIzg0QkU4NCIgc3R5bGU9InN0cm9rZTojMDM4MDQ4O3N0cm9rZS13aWR0aDoxOyIvPjwvZz48dGV4dCB4PSIxNjYuOTkiIHk9IjYxLjg0NyIgZmlsbD0iIzExMSIgZm9udC1zaXplPSIxNCIgdGV4dExlbmd0aD0iMTk3LjUxOCIgZm9udC1zdHlsZT0iaXRhbGljIj5Db3JlQmFua2luZ1N5c3RlbUFkYXB0ZXI8L3RleHQ+PGxpbmUgeDE9Ijc3Ljc3IiB5MT0iNzMiIHgyPSI0MTAuMjI4IiB5Mj0iNzMiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MC41OyIvPjxsaW5lIHgxPSI3Ny43NyIgeTE9IjgxIiB4Mj0iNDEwLjIyOCIgeTI9IjgxIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjAuNTsiLz48ZyBkYXRhLXZpc2liaWxpdHktbW9kaWZpZXI9IlBVQkxJQ19NRVRIT0QiPjxlbGxpcHNlIGN4PSI4Ny43NyIgY3k9Ijk0LjY0OCIgcng9IjMiIHJ5PSIzIiBmaWxsPSIjRkZGIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjE7Ii8+PC9nPjx0ZXh0IHg9Ijk2Ljc3IiB5PSI5Ny45OTUiIGZpbGw9IiMxMTEiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjMwOC40NTgiPkJhbmtBY2NvdW50W10gZ2V0QmFua0FjY291bnRzKEN1c3RvbWVyKTwvdGV4dD48L2c+PCEtLWNsYXNzIENvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGwtLT48ZyBjbGFzcz0iZW50aXR5IiBkYXRhLXF1YWxpZmllZC1uYW1lPSJjb20uYmlnYmFuay5pYi5jb21wb25lbnQuY29yZWJhbmtpbmdzeXN0ZW0uQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVySW1wbCIgaWQ9ImVudDAwMDMiIGRhdGEtc291cmNlLWxpbmU9IjE4Ij48cmVjdCB4PSIxMDguNDciIHk9IjE2Ni4zIiB3aWR0aD0iMjcxLjA2MSIgaGVpZ2h0PSI0OCIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7IiByeD0iMi41IiByeT0iMi41Ii8+PGVsbGlwc2UgY3g9IjEyMy40NyIgY3k9IjE4Mi4zIiByeD0iMTEiIHJ5PSIxMSIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxOyIvPjxwYXRoIGQ9Ik0xMjYuNDM5LDE4Ny45NDEgUTEyNS44NjEsMTg4LjIzOCAxMjUuMjIsMTg4LjM3OCBRMTI0LjU3OSwxODguNTM0IDEyMy44NzYsMTg4LjUzNCBRMTIxLjM3NiwxODguNTM0IDEyMC4wNDgsMTg2Ljg5NCBRMTE4LjczNiwxODUuMjM4IDExOC43MzYsMTgyLjExMyBRMTE4LjczNiwxNzguOTg4IDEyMC4wNDgsMTc3LjMzMSBRMTIxLjM3NiwxNzUuNjc1IDEyMy44NzYsMTc1LjY3NSBRMTI0LjU3OSwxNzUuNjc1IDEyNS4yMiwxNzUuODMxIFExMjUuODc2LDE3NS45ODggMTI2LjQzOSwxNzYuMjg0IEwxMjYuNDM5LDE3OS4wMDMgUTEyNS44MTQsMTc4LjQyNSAxMjUuMjIsMTc4LjE1OSBRMTI0LjYyNiwxNzcuODc4IDEyNC4wMDEsMTc3Ljg3OCBRMTIyLjY1OCwxNzcuODc4IDEyMS45NywxNzguOTU2IFExMjEuMjgzLDE4MC4wMTkgMTIxLjI4MywxODIuMTEzIFExMjEuMjgzLDE4NC4yMDYgMTIxLjk3LDE4NS4yODQgUTEyMi42NTgsMTg2LjM0NyAxMjQuMDAxLDE4Ni4zNDcgUTEyNC42MjYsMTg2LjM0NyAxMjUuMjIsMTg2LjA4MSBRMTI1LjgxNCwxODUuOCAxMjYuNDM5LDE4NS4yMjIgTDEyNi40MzksMTg3Ljk0MSBaICIgZmlsbD0iIzExMSIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUEFDS0FHRV9QUklWQVRFX01FVEhPRCI+PHBvbHlnb24gcG9pbnRzPSIxNDIuNDcsMTc5LjgsMTM4LjQ3LDE4NS44LDE0Ni40NywxODUuOCIgZmlsbD0iIzQxNzdBRiIgc3R5bGU9InN0cm9rZTojMTk2M0EwO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PHRleHQgeD0iMTQ4LjQ3IiB5PSIxODcuMTQ3IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIyMjguMDYxIj5Db3JlQmFua2luZ1N5c3RlbUFkYXB0ZXJJbXBsPC90ZXh0PjxsaW5lIHgxPSIxMDkuNDciIHkxPSIxOTguMyIgeDI9IjM3OC41MzEiIHkyPSIxOTguMyIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7Ii8+PGxpbmUgeDE9IjEwOS40NyIgeTE9IjIwNi4zIiB4Mj0iMzc4LjUzMSIgeTI9IjIwNi4zIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjAuNTsiLz48L2c+PCEtLWNsYXNzIENvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbi0tPjxnIGNsYXNzPSJlbnRpdHkiIGRhdGEtcXVhbGlmaWVkLW5hbWU9ImNvbS5iaWdiYW5rLmliLmNvbXBvbmVudC5jb3JlYmFua2luZ3N5c3RlbS5Db3JlQmFua2luZ1N5c3RlbUNvbm5lY3Rpb24iIGlkPSJlbnQwMDA0IiBkYXRhLXNvdXJjZS1saW5lPSIyMSI+PHJlY3QgeD0iNDQuMDMiIHk9IjI5MS4zIiB3aWR0aD0iMjYzLjk0NCIgaGVpZ2h0PSI2NC4yOTciIGZpbGw9IiNGRkYiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MC41OyIgcng9IjIuNSIgcnk9IjIuNSIvPjxlbGxpcHNlIGN4PSI1OS4wMyIgY3k9IjMwNy4zIiByeD0iMTEiIHJ5PSIxMSIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxOyIvPjxwYXRoIGQ9Ik02MS45OTksMzEyLjk0MSBRNjEuNDIxLDMxMy4yMzggNjAuNzgsMzEzLjM3OCBRNjAuMTM5LDMxMy41MzQgNTkuNDM2LDMxMy41MzQgUTU2LjkzNiwzMTMuNTM0IDU1LjYwOCwzMTEuODk0IFE1NC4yOTYsMzEwLjIzOCA1NC4yOTYsMzA3LjExMyBRNTQuMjk2LDMwMy45ODggNTUuNjA4LDMwMi4zMzEgUTU2LjkzNiwzMDAuNjc1IDU5LjQzNiwzMDAuNjc1IFE2MC4xMzksMzAwLjY3NSA2MC43OCwzMDAuODMxIFE2MS40MzYsMzAwLjk4OCA2MS45OTksMzAxLjI4NCBMNjEuOTk5LDMwNC4wMDMgUTYxLjM3NCwzMDMuNDI1IDYwLjc4LDMwMy4xNTkgUTYwLjE4NiwzMDIuODc4IDU5LjU2MSwzMDIuODc4IFE1OC4yMTgsMzAyLjg3OCA1Ny41MywzMDMuOTU2IFE1Ni44NDMsMzA1LjAxOSA1Ni44NDMsMzA3LjExMyBRNTYuODQzLDMwOS4yMDYgNTcuNTMsMzEwLjI4NCBRNTguMjE4LDMxMS4zNDcgNTkuNTYxLDMxMS4zNDcgUTYwLjE4NiwzMTEuMzQ3IDYwLjc4LDMxMS4wODEgUTYxLjM3NCwzMTAuOCA2MS45OTksMzEwLjIyMiBMNjEuOTk5LDMxMi45NDEgWiAiIGZpbGw9IiMxMTEiLz48ZyBkYXRhLXZpc2liaWxpdHktbW9kaWZpZXI9IlBBQ0tBR0VfUFJJVkFURV9NRVRIT0QiPjxwb2x5Z29uIHBvaW50cz0iNzguMDMsMzA0LjgsNzQuMDMsMzEwLjgsODIuMDMsMzEwLjgiIGZpbGw9IiM0MTc3QUYiIHN0eWxlPSJzdHJva2U6IzE5NjNBMDtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PC9nPjx0ZXh0IHg9Ijg0LjAzIiB5PSIzMTIuMTQ3IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIyMjAuOTQ0Ij5Db3JlQmFua2luZ1N5c3RlbUNvbm5lY3Rpb248L3RleHQ+PGxpbmUgeDE9IjQ1LjAzIiB5MT0iMzIzLjMiIHgyPSIzMDYuOTc0IiB5Mj0iMzIzLjMiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MC41OyIvPjxsaW5lIHgxPSI0NS4wMyIgeTE9IjMzMS4zIiB4Mj0iMzA2Ljk3NCIgeTI9IjMzMS4zIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjAuNTsiLz48ZyBkYXRhLXZpc2liaWxpdHktbW9kaWZpZXI9IlBBQ0tBR0VfUFJJVkFURV9NRVRIT0QiPjxwb2x5Z29uIHBvaW50cz0iNTUuMDMsMzQwLjk0OCw1MS4wMywzNDYuOTQ4LDU5LjAzLDM0Ni45NDgiIGZpbGw9IiNGRkYiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PC9nPjx0ZXh0IHg9IjY0LjAzIiB5PSIzNDguMjk1IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIxOTYuOTIzIj5SZXNwb25zZSBleGVjdXRlKFJlcXVlc3QpPC90ZXh0PjwvZz48IS0tY2xhc3MgUmVxdWVzdC0tPjxnIGNsYXNzPSJlbnRpdHkiIGRhdGEtcXVhbGlmaWVkLW5hbWU9ImNvbS5iaWdiYW5rLmliLmNvbXBvbmVudC5jb3JlYmFua2luZ3N5c3RlbS5SZXF1ZXN0IiBpZD0iZW50MDAwNSIgZGF0YS1zb3VyY2UtbGluZT0iMjUiPjxyZWN0IHg9IjIyNC43NSIgeT0iNDMyLjYiIHdpZHRoPSIxMDAuNDk3IiBoZWlnaHQ9IjY0LjI5NyIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7IiByeD0iMi41IiByeT0iMi41Ii8+PGVsbGlwc2UgY3g9IjIzOS43NSIgY3k9IjQ0OC42IiByeD0iMTEiIHJ5PSIxMSIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxOyIvPjxwYXRoIGQ9Ik0yMzUuNjcyLDQ0NC4zNjYgTDIzNS42NzIsNDQyLjIwOSBMMjQzLjA2Myw0NDIuMjA5IEwyNDMuMDYzLDQ0NC4zNjYgTDI0MC41OTQsNDQ0LjM2NiBMMjQwLjU5NCw0NTIuNDQ0IEwyNDMuMDYzLDQ1Mi40NDQgTDI0My4wNjMsNDU0LjYgTDIzNS42NzIsNDU0LjYgTDIzNS42NzIsNDUyLjQ0NCBMMjM4LjE0MSw0NTIuNDQ0IEwyMzguMTQxLDQ0NC4zNjYgTDIzNS42NzIsNDQ0LjM2NiBaICIgZmlsbD0iIzExMSIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUEFDS0FHRV9QUklWQVRFX01FVEhPRCI+PHBvbHlnb24gcG9pbnRzPSIyNTguNzUsNDQ2LjEsMjU0Ljc1LDQ1Mi4xLDI2Mi43NSw0NTIuMSIgZmlsbD0iIzQxNzdBRiIgc3R5bGU9InN0cm9rZTojMTk2M0EwO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PHRleHQgeD0iMjY0Ljc1IiB5PSI0NTMuNDQ3IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSI1Ny40OTciIGZvbnQtc3R5bGU9Iml0YWxpYyI+UmVxdWVzdDwvdGV4dD48bGluZSB4MT0iMjI1Ljc1IiB5MT0iNDY0LjYiIHgyPSIzMjQuMjQ3IiB5Mj0iNDY0LjYiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MC41OyIvPjxsaW5lIHgxPSIyMjUuNzUiIHkxPSI0NzIuNiIgeDI9IjMyNC4yNDciIHkyPSI0NzIuNiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7Ii8+PHRleHQgeD0iMjMwLjc1IiB5PSI0ODkuNTk1IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSI1Mi4wOTciPnRvWG1sKCk8L3RleHQ+PC9nPjwhLS1jbGFzcyBCYW5rQWNjb3VudHNSZXF1ZXN0LS0+PGcgY2xhc3M9ImVudGl0eSIgZGF0YS1xdWFsaWZpZWQtbmFtZT0iY29tLmJpZ2JhbmsuaWIuY29tcG9uZW50LmNvcmViYW5raW5nc3lzdGVtLkJhbmtBY2NvdW50c1JlcXVlc3QiIGlkPSJlbnQwMDA2IiBkYXRhLXNvdXJjZS1saW5lPSIyOSI+PHJlY3QgeD0iMjY3LjE0IiB5PSI1NTcuODkiIHdpZHRoPSIxOTkuNzI4IiBoZWlnaHQ9IjY0LjI5NyIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7IiByeD0iMi41IiByeT0iMi41Ii8+PGVsbGlwc2UgY3g9IjI4Mi4xNCIgY3k9IjU3My44OSIgcng9IjExIiByeT0iMTEiIGZpbGw9IiNGRkYiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MTsiLz48cGF0aCBkPSJNMjg1LjEwOSw1NzkuNTMxIFEyODQuNTMxLDU3OS44MjggMjgzLjg5LDU3OS45NjggUTI4My4yNDksNTgwLjEyNCAyODIuNTQ2LDU4MC4xMjQgUTI4MC4wNDYsNTgwLjEyNCAyNzguNzE4LDU3OC40ODQgUTI3Ny40MDYsNTc2LjgyOCAyNzcuNDA2LDU3My43MDMgUTI3Ny40MDYsNTcwLjU3OCAyNzguNzE4LDU2OC45MjEgUTI4MC4wNDYsNTY3LjI2NSAyODIuNTQ2LDU2Ny4yNjUgUTI4My4yNDksNTY3LjI2NSAyODMuODksNTY3LjQyMSBRMjg0LjU0Niw1NjcuNTc4IDI4NS4xMDksNTY3Ljg3NCBMMjg1LjEwOSw1NzAuNTkzIFEyODQuNDg0LDU3MC4wMTUgMjgzLjg5LDU2OS43NDkgUTI4My4yOTYsNTY5LjQ2OCAyODIuNjcxLDU2OS40NjggUTI4MS4zMjgsNTY5LjQ2OCAyODAuNjQsNTcwLjU0NiBRMjc5Ljk1Myw1NzEuNjA5IDI3OS45NTMsNTczLjcwMyBRMjc5Ljk1Myw1NzUuNzk2IDI4MC42NCw1NzYuODc0IFEyODEuMzI4LDU3Ny45MzcgMjgyLjY3MSw1NzcuOTM3IFEyODMuMjk2LDU3Ny45MzcgMjgzLjg5LDU3Ny42NzEgUTI4NC40ODQsNTc3LjM5IDI4NS4xMDksNTc2LjgxMiBMMjg1LjEwOSw1NzkuNTMxIFogIiBmaWxsPSIjMTExIi8+PGcgZGF0YS12aXNpYmlsaXR5LW1vZGlmaWVyPSJQQUNLQUdFX1BSSVZBVEVfTUVUSE9EIj48cG9seWdvbiBwb2ludHM9IjMwMS4xNCw1NzEuMzksMjk3LjE0LDU3Ny4zOSwzMDUuMTQsNTc3LjM5IiBmaWxsPSIjNDE3N0FGIiBzdHlsZT0ic3Ryb2tlOiMxOTYzQTA7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjwvZz48dGV4dCB4PSIzMDcuMTQiIHk9IjU3OC43MzciIGZpbGw9IiMxMTEiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjE1Ni43MjgiPkJhbmtBY2NvdW50c1JlcXVlc3Q8L3RleHQ+PGxpbmUgeDE9IjI2OC4xNCIgeTE9IjU4OS44OSIgeDI9IjQ2NS44NjgiIHkyPSI1ODkuODkiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MC41OyIvPjxnIGRhdGEtdmlzaWJpbGl0eS1tb2RpZmllcj0iUFJJVkFURV9GSUVMRCI+PHJlY3QgeD0iMjc1LjE0IiB5PSI2MDAuNTM4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiBmaWxsPSJub25lIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjE7Ii8+PC9nPjx0ZXh0IHg9IjI4Ny4xNCIgeT0iNjA2Ljg4NSIgZmlsbD0iIzExMSIgZm9udC1zaXplPSIxNCIgdGV4dExlbmd0aD0iMTM4LjM4Ij5DdXN0b21lciBjdXN0b21lcjwvdGV4dD48bGluZSB4MT0iMjY4LjE0IiB5MT0iNjE0LjE4NyIgeDI9IjQ2NS44NjgiIHkyPSI2MTQuMTg3IiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjAuNTsiLz48L2c+PCEtLWNsYXNzIEJhbmtBY2NvdW50c1Jlc3BvbnNlLS0+PGcgY2xhc3M9ImVudGl0eSIgZGF0YS1xdWFsaWZpZWQtbmFtZT0iY29tLmJpZ2JhbmsuaWIuY29tcG9uZW50LmNvcmViYW5raW5nc3lzdGVtLkJhbmtBY2NvdW50c1Jlc3BvbnNlIiBpZD0iZW50MDAwNyIgZGF0YS1zb3VyY2UtbGluZT0iMzMiPjxyZWN0IHg9IjIxLjk1IiB5PSI1NTcuODkiIHdpZHRoPSIyMTAuMDk4IiBoZWlnaHQ9IjY0LjI5NyIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7IiByeD0iMi41IiByeT0iMi41Ii8+PGVsbGlwc2UgY3g9IjM2Ljk1IiBjeT0iNTczLjg5IiByeD0iMTEiIHJ5PSIxMSIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxOyIvPjxwYXRoIGQ9Ik0zOS45MTksNTc5LjUzMSBRMzkuMzQxLDU3OS44MjggMzguNyw1NzkuOTY4IFEzOC4wNTksNTgwLjEyNCAzNy4zNTYsNTgwLjEyNCBRMzQuODU2LDU4MC4xMjQgMzMuNTI4LDU3OC40ODQgUTMyLjIxNiw1NzYuODI4IDMyLjIxNiw1NzMuNzAzIFEzMi4yMTYsNTcwLjU3OCAzMy41MjgsNTY4LjkyMSBRMzQuODU2LDU2Ny4yNjUgMzcuMzU2LDU2Ny4yNjUgUTM4LjA1OSw1NjcuMjY1IDM4LjcsNTY3LjQyMSBRMzkuMzU2LDU2Ny41NzggMzkuOTE5LDU2Ny44NzQgTDM5LjkxOSw1NzAuNTkzIFEzOS4yOTQsNTcwLjAxNSAzOC43LDU2OS43NDkgUTM4LjEwNiw1NjkuNDY4IDM3LjQ4MSw1NjkuNDY4IFEzNi4xMzgsNTY5LjQ2OCAzNS40NSw1NzAuNTQ2IFEzNC43NjMsNTcxLjYwOSAzNC43NjMsNTczLjcwMyBRMzQuNzYzLDU3NS43OTYgMzUuNDUsNTc2Ljg3NCBRMzYuMTM4LDU3Ny45MzcgMzcuNDgxLDU3Ny45MzcgUTM4LjEwNiw1NzcuOTM3IDM4LjcsNTc3LjY3MSBRMzkuMjk0LDU3Ny4zOSAzOS45MTksNTc2LjgxMiBMMzkuOTE5LDU3OS41MzEgWiAiIGZpbGw9IiMxMTEiLz48ZyBkYXRhLXZpc2liaWxpdHktbW9kaWZpZXI9IlBBQ0tBR0VfUFJJVkFURV9NRVRIT0QiPjxwb2x5Z29uIHBvaW50cz0iNTUuOTUsNTcxLjM5LDUxLjk1LDU3Ny4zOSw1OS45NSw1NzcuMzkiIGZpbGw9IiM0MTc3QUYiIHN0eWxlPSJzdHJva2U6IzE5NjNBMDtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PC9nPjx0ZXh0IHg9IjYxLjk1IiB5PSI1NzguNzM3IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIxNjcuMDk4Ij5CYW5rQWNjb3VudHNSZXNwb25zZTwvdGV4dD48bGluZSB4MT0iMjIuOTUiIHkxPSI1ODkuODkiIHgyPSIyMzEuMDQ4IiB5Mj0iNTg5Ljg5IiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjAuNTsiLz48ZyBkYXRhLXZpc2liaWxpdHktbW9kaWZpZXI9IlBSSVZBVEVfRklFTEQiPjxyZWN0IHg9IjI5Ljk1IiB5PSI2MDAuNTM4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiBmaWxsPSJub25lIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjE7Ii8+PC9nPjx0ZXh0IHg9IjQxLjk1IiB5PSI2MDYuODg1IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjE0IiB0ZXh0TGVuZ3RoPSIxNzAuMzc5Ij5CYW5rQWNjb3VudFtdIGFjY291bnRzPC90ZXh0PjxsaW5lIHgxPSIyMi45NSIgeTE9IjYxNC4xODciIHgyPSIyMzEuMDQ4IiB5Mj0iNjE0LjE4NyIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7Ii8+PC9nPjwhLS1jbGFzcyBSZXNwb25zZS0tPjxnIGNsYXNzPSJlbnRpdHkiIGRhdGEtcXVhbGlmaWVkLW5hbWU9ImNvbS5iaWdiYW5rLmliLmNvbXBvbmVudC5jb3JlYmFua2luZ3N5c3RlbS5SZXNwb25zZSIgaWQ9ImVudDAwMDgiIGRhdGEtc291cmNlLWxpbmU9IjM3Ij48cmVjdCB4PSI3Ni41NyIgeT0iNDMyLjYiIHdpZHRoPSIxMTAuODY3IiBoZWlnaHQ9IjY0LjI5NyIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7IiByeD0iMi41IiByeT0iMi41Ii8+PGVsbGlwc2UgY3g9IjkxLjU3IiBjeT0iNDQ4LjYiIHJ4PSIxMSIgcnk9IjExIiBmaWxsPSIjRkZGIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjE7Ii8+PHBhdGggZD0iTTg3LjQ5Miw0NDQuMzY2IEw4Ny40OTIsNDQyLjIwOSBMOTQuODgzLDQ0Mi4yMDkgTDk0Ljg4Myw0NDQuMzY2IEw5Mi40MTQsNDQ0LjM2NiBMOTIuNDE0LDQ1Mi40NDQgTDk0Ljg4Myw0NTIuNDQ0IEw5NC44ODMsNDU0LjYgTDg3LjQ5Miw0NTQuNiBMODcuNDkyLDQ1Mi40NDQgTDg5Ljk2MSw0NTIuNDQ0IEw4OS45NjEsNDQ0LjM2NiBMODcuNDkyLDQ0NC4zNjYgWiAiIGZpbGw9IiMxMTEiLz48ZyBkYXRhLXZpc2liaWxpdHktbW9kaWZpZXI9IlBBQ0tBR0VfUFJJVkFURV9NRVRIT0QiPjxwb2x5Z29uIHBvaW50cz0iMTEwLjU3LDQ0Ni4xLDEwNi41Nyw0NTIuMSwxMTQuNTcsNDUyLjEiIGZpbGw9IiM0MTc3QUYiIHN0eWxlPSJzdHJva2U6IzE5NjNBMDtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PC9nPjx0ZXh0IHg9IjExNi41NyIgeT0iNDUzLjQ0NyIgZmlsbD0iIzExMSIgZm9udC1zaXplPSIxNCIgdGV4dExlbmd0aD0iNjcuODY3IiBmb250LXN0eWxlPSJpdGFsaWMiPlJlc3BvbnNlPC90ZXh0PjxsaW5lIHgxPSI3Ny41NyIgeTE9IjQ2NC42IiB4Mj0iMTg2LjQzNyIgeTI9IjQ2NC42IiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjAuNTsiLz48bGluZSB4MT0iNzcuNTciIHkxPSI0NzIuNiIgeDI9IjE4Ni40MzciIHkyPSI0NzIuNiIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDowLjU7Ii8+PHRleHQgeD0iODIuNTciIHk9IjQ4OS41OTUiIGZpbGw9IiMxMTEiIGZvbnQtc2l6ZT0iMTQiIHRleHRMZW5ndGg9IjcwLjkzIj5mcm9tWG1sKCk8L3RleHQ+PC9nPjwhLS1yZXZlcnNlIGxpbmsgQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVyIHRvIENvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGwtLT48ZyBjbGFzcz0ibGluayIgZGF0YS1lbnRpdHktMT0iZW50MDAwMiIgZGF0YS1lbnRpdHktMj0iZW50MDAwMyIgaWQ9ImxuazEwIiBkYXRhLXNvdXJjZS1saW5lPSI0MSIgZGF0YS1saW5rLXR5cGU9ImV4dGVuc2lvbiI+PHBhdGggZD0iTTI0NCwxMjMuNjIgQzI0NCwxNDIuNjYgMjQ0LDE0OC41NCAyNDQsMTY1LjkxIiBzdHlsZT0ic3Ryb2tlOiMxMTE7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWRhc2hhcnJheTo3LDc7IiBmaWxsPSJub25lIiBpZD0iQ29yZUJhbmtpbmdTeXN0ZW1BZGFwdGVyLWJhY2t0by1Db3JlQmFua2luZ1N5c3RlbUFkYXB0ZXJJbXBsIiBjb2RlTGluZT0iNDEiLz48cG9seWdvbiBwb2ludHM9IjI0NCwxMDUuNjIsMjM4LDEyMy42MiwyNTAsMTIzLjYyLDI0NCwxMDUuNjIiIGZpbGw9Im5vbmUiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PC9nPjwhLS1saW5rIENvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGwgdG8gQ29yZUJhbmtpbmdTeXN0ZW1Db25uZWN0aW9uLS0+PGcgY2xhc3M9ImxpbmsiIGRhdGEtZW50aXR5LTE9ImVudDAwMDMiIGRhdGEtZW50aXR5LTI9ImVudDAwMDQiIGlkPSJsbmsxMSIgZGF0YS1zb3VyY2UtbGluZT0iNDMiIGRhdGEtbGluay10eXBlPSJkZXBlbmRlbmN5Ij48cGF0aCBkPSJNMTk5LjUsMjE0LjczIEMxODguODksMjIyLjYxIDE3OC45MywyMzIuNDcgMTczLDI0NC4zIEMxNjUuODgsMjU4LjUgMTY1LjE4NCwyNzEuMDkgMTY3LjMwNCwyODUuOTYiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MTtzdHJva2UtZGFzaGFycmF5OjcsNzsiIGZpbGw9Im5vbmUiIGlkPSJDb3JlQmFua2luZ1N5c3RlbUFkYXB0ZXJJbXBsLXRvLUNvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbiIgY29kZUxpbmU9IjQzIi8+PHBvbHlnb24gcG9pbnRzPSIxNjguMDEsMjkwLjkxLDE3MC43LDI4MS40MzYsMTY3LjMwNCwyODUuOTYsMTYyLjc4LDI4Mi41NjUsMTY4LjAxLDI5MC45MSIgZmlsbD0iIzExMSIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48dGV4dCB4PSIxNzQiIHk9IjI1Ny4zNjciIGZpbGw9IiMxMTEiIGZvbnQtc2l6ZT0iMTMiIHRleHRMZW5ndGg9IjE4My43OSI+aW5pY2lhbGl6YSBlIG1hbnTDqW0gZW0gcG9vbDwvdGV4dD48dGV4dCB4PSIxMzAuMzQ5IiB5PSIyODAuMzU3IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjEzIiB0ZXh0TGVuZ3RoPSIzMy4wNzgiPjEuLjIwPC90ZXh0PjwvZz48IS0tbGluayBDb3JlQmFua2luZ1N5c3RlbUFkYXB0ZXJJbXBsIHRvIEJhbmtBY2NvdW50c1JlcXVlc3QtLT48ZyBjbGFzcz0ibGluayIgZGF0YS1lbnRpdHktMT0iZW50MDAwMyIgZGF0YS1lbnRpdHktMj0iZW50MDAwNiIgaWQ9ImxuazEyIiBkYXRhLXNvdXJjZS1saW5lPSI0NCIgZGF0YS1saW5rLXR5cGU9ImRlcGVuZGVuY3kiPjxwYXRoIGQ9Ik0zMjguNDcsMjE0Ljc1IEMzNDEuNzEsMjIyLjEgMzUzLjczLDIzMS43MyAzNjIsMjQ0LjMgQzQyNi42MSwzNDIuNTggMzk2LjMzNCw0ODguMjg3IDM3OC4xNDQsNTUyLjk0NyIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1kYXNoYXJyYXk6Nyw3OyIgZmlsbD0ibm9uZSIgaWQ9IkNvcmVCYW5raW5nU3lzdGVtQWRhcHRlckltcGwtdG8tQmFua0FjY291bnRzUmVxdWVzdCIgY29kZUxpbmU9IjQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIzNzYuNzksNTU3Ljc2LDM4My4wNzgsNTUwLjE4LDM3OC4xNDQsNTUyLjk0NywzNzUuMzc3LDU0OC4wMTMsMzc2Ljc5LDU1Ny43NiIgZmlsbD0iIzExMSIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48dGV4dCB4PSI0MDEiIHk9IjM5OC42NjciIGZpbGw9IiMxMTEiIGZvbnQtc2l6ZT0iMTMiIHRleHRMZW5ndGg9IjI0LjA3Ij5jcmlhPC90ZXh0PjwvZz48IS0tbGluayBDb3JlQmFua2luZ1N5c3RlbUNvbm5lY3Rpb24gdG8gUmVxdWVzdC0tPjxnIGNsYXNzPSJsaW5rIiBkYXRhLWVudGl0eS0xPSJlbnQwMDA0IiBkYXRhLWVudGl0eS0yPSJlbnQwMDA1IiBpZD0ibG5rMTMiIGRhdGEtc291cmNlLWxpbmU9IjQ1IiBkYXRhLWxpbmstdHlwZT0iZGVwZW5kZW5jeSI+PHBhdGggZD0iTTE5OC40NiwzNTYuMDYgQzIxNC42NywzNzguODUgMjMzLjU0NCw0MDUuNDE0IDI0OS43MjQsNDI4LjE4NCIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1kYXNoYXJyYXk6Nyw3OyIgZmlsbD0ibm9uZSIgaWQ9IkNvcmVCYW5raW5nU3lzdGVtQ29ubmVjdGlvbi10by1SZXF1ZXN0IiBjb2RlTGluZT0iNDUiLz48cG9seWdvbiBwb2ludHM9IjI1Mi42Miw0MzIuMjYsMjUwLjY2Nyw0MjIuNjA3LDI0OS43MjQsNDI4LjE4NCwyNDQuMTQ2LDQyNy4yNDEsMjUyLjYyLDQzMi4yNiIgZmlsbD0iIzExMSIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48dGV4dCB4PSIyMzIiIHk9IjM5OC42NjciIGZpbGw9IiMxMTEiIGZvbnQtc2l6ZT0iMTMiIHRleHRMZW5ndGg9IjUyLjE0Ij5leGVjdXRhPC90ZXh0PjwvZz48IS0tbGluayBDb3JlQmFua2luZ1N5c3RlbUNvbm5lY3Rpb24gdG8gUmVzcG9uc2UtLT48ZyBjbGFzcz0ibGluayIgZGF0YS1lbnRpdHktMT0iZW50MDAwNCIgZGF0YS1lbnRpdHktMj0iZW50MDAwOCIgaWQ9ImxuazE0IiBkYXRhLXNvdXJjZS1saW5lPSI0NiIgZGF0YS1saW5rLXR5cGU9ImRlcGVuZGVuY3kiPjxwYXRoIGQ9Ik0xNjYuMDIsMzU2LjA2IEMxNTguODEsMzc4Ljg1IDE1MC42NDcsNDA0LjcyMyAxNDMuNDQ3LDQyNy40OTMiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MTtzdHJva2UtZGFzaGFycmF5OjcsNzsiIGZpbGw9Im5vbmUiIGlkPSJDb3JlQmFua2luZ1N5c3RlbUNvbm5lY3Rpb24tdG8tUmVzcG9uc2UiIGNvZGVMaW5lPSI0NiIvPjxwb2x5Z29uIHBvaW50cz0iMTQxLjk0LDQzMi4yNiwxNDguNDY3LDQyNC44ODUsMTQzLjQ0Nyw0MjcuNDkzLDE0MC44NCw0MjIuNDczLDE0MS45NCw0MzIuMjYiIGZpbGw9IiMxMTEiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PHRleHQgeD0iMTU3IiB5PSIzOTguNjY3IiBmaWxsPSIjMTExIiBmb250LXNpemU9IjEzIiB0ZXh0TGVuZ3RoPSIyNC4wNyI+Y3JpYTwvdGV4dD48L2c+PCEtLXJldmVyc2UgbGluayBSZXF1ZXN0IHRvIEJhbmtBY2NvdW50c1JlcXVlc3QtLT48ZyBjbGFzcz0ibGluayIgZGF0YS1lbnRpdHktMT0iZW50MDAwNSIgZGF0YS1lbnRpdHktMj0iZW50MDAwNiIgaWQ9ImxuazE1IiBkYXRhLXNvdXJjZS1saW5lPSI0OCIgZGF0YS1saW5rLXR5cGU9ImV4dGVuc2lvbiI+PHBhdGggZD0iTTMwOS4yMTksNTExLjYwMyBDMzIzLjA2OSw1MzAuMTUzIDMyOS43Niw1MzkuMTMgMzQzLjU5LDU1Ny42NyIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1kYXNoYXJyYXk6Nyw3OyIgZmlsbD0ibm9uZSIgaWQ9IlJlcXVlc3QtYmFja3RvLUJhbmtBY2NvdW50c1JlcXVlc3QiIGNvZGVMaW5lPSI0OCIvPjxwb2x5Z29uIHBvaW50cz0iMjk4LjQ1LDQ5Ny4xOCwzMDQuNDExLDUxNS4xOTMsMzE0LjAyNyw1MDguMDE0LDI5OC40NSw0OTcuMTgiIGZpbGw9Im5vbmUiIHN0eWxlPSJzdHJva2U6IzExMTtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PC9nPjwhLS1yZXZlcnNlIGxpbmsgUmVzcG9uc2UgdG8gQmFua0FjY291bnRzUmVzcG9uc2UtLT48ZyBjbGFzcz0ibGluayIgZGF0YS1lbnRpdHktMT0iZW50MDAwOCIgZGF0YS1lbnRpdHktMj0iZW50MDAwNyIgaWQ9ImxuazE2IiBkYXRhLXNvdXJjZS1saW5lPSI0OSIgZGF0YS1saW5rLXR5cGU9ImV4dGVuc2lvbiI+PHBhdGggZD0iTTEyOS45OTMsNTE1LjE2NSBDMTI5LjIzMyw1MzMuNzE1IDEyOS4wMiw1MzkuMTMgMTI4LjI3LDU1Ny42NyIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1kYXNoYXJyYXk6Nyw3OyIgZmlsbD0ibm9uZSIgaWQ9IlJlc3BvbnNlLWJhY2t0by1CYW5rQWNjb3VudHNSZXNwb25zZSIgY29kZUxpbmU9IjQ5Ii8+PHBvbHlnb24gcG9pbnRzPSIxMzAuNzMsNDk3LjE4LDEyMy45OTgsNTE0LjkxOSwxMzUuOTg4LDUxNS40MTEsMTMwLjczLDQ5Ny4xOCIgZmlsbD0ibm9uZSIgc3R5bGU9InN0cm9rZTojMTExO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48L2c+PD9wbGFudHVtbC1zcmMgWkxCVEppOG01QnhWS3ZwVzNTUE9uS2lhOUIzNG5DR2hsMzRuTmZIb00xaE1kamJzWUlabUZadzdCc1BOSVhYWG1DeDVybE54RVRfZkVoMWtjVUNtMEwtNm9DNUZNNU9ydmNBSDZJaHJCQU1TSjEta3ZnNFUwc0NUZGZZWkdqclVMVEtKUVJWM1VnN3NzOGxLczhJamF5NVRKNmhIV1NNMjYteDhXMlFESVU1eHlXbjFhNjlKY0tzdk5aMHZQVndweUIxc1ZjTW1zZkt3aXFsaEtGZDBtVlQ2UWVUY3BXTDJ3WmRaQlVTclM0T3BOZFltRGpqRFhPLTR5REV2em1fOHFES3NSM1NqaElFNXZaZjYzZy1Eb0Jjcjl6c1ZMUDc3M1hTNEFNY0RtYWRJaktJUjJMZV9lcU4wQm5JYm0tdTRGcWtxeFozM1ZpZThyb21TbFFjeXN2SXZGam9ueGRPdEJlWXVrNldIZXpPeTNXLUtILVI5eDRTNlNxRmdBRnhQaXNPYk1tckZLamVPaTI1cVVlbXp0N1ZFX2dHLUkyczV2QmR5dmUyV2s3UF9sbWh5dElrOHlkUHpjbHYwN3VJSGw1YlZRcl85enZCanhNWWhZaVNTRW1OSHBjZ21PZ21mTFlINVBHRGhZb0o5LVh5MD8+PC9nPjwvc3ZnPg==",
+      "contentType" : "image/svg+xml",
+      "description" : "Resumo da implementação do componente Adaptador do Sistema Bancário Central | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "elementId" : "23",
+      "key" : "Code",
+      "name" : "Código: Sistema de Internet Banking - Backend - Adaptador do Sistema Bancário Central",
+      "order" : 5,
+      "title" : "Código: Sistema de Internet Banking - Backend - Adaptador do Sistema Bancário Central"
+    }, {
+      "contentDark" : "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIGRhdGEtZGlhZ3JhbS10eXBlPSJTRVFVRU5DRSIgc3R5bGU9IndpZHRoOjEzODBweDtoZWlnaHQ6ODU4cHg7YmFja2dyb3VuZDojMTExMTExOyIgd2lkdGg9IjEzODBweCIgaGVpZ2h0PSI4NThweCIgdmlld0JveD0iMCAwIDEzODAgODU4IiB6b29tQW5kUGFuPSJtYWduaWZ5IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBjb250ZW50U3R5bGVUeXBlPSJ0ZXh0L2NzcyI+PD9wbGFudHVtbCAxLjIwMjYuOWJldGE0Pz48ZGVmcy8+PGcgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGxlbmd0aEFkanVzdD0ic3BhY2luZyI+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEzODAiIGhlaWdodD0iODU4IiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOm5vbmU7Ii8+PHJlY3QgeD0iMTYiIHk9IjExIiB3aWR0aD0iMTM0Ny4xNDUiIGhlaWdodD0iODMyLjkzOCIgZmlsbD0iIzExMSIgc3R5bGU9InN0cm9rZTojNkNCNEZGO3N0cm9rZS13aWR0aDoyOyIvPjx0ZXh0IHg9IjQ5NS43MDMiIHk9IjMzLjI3NyIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMzg3LjczOCIgZm9udC13ZWlnaHQ9IjcwMCI+U2lzdGVtYSBkZSBJbnRlcm5ldCBCYW5raW5nPC90ZXh0Pjx0ZXh0IHg9IjYwNS40MjgiIHk9IjUzLjc4OSIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMTY4LjI4OSIgZm9udC13ZWlnaHQ9IjcwMCI+W1NvZnR3YXJlIFN5c3RlbV08L3RleHQ+PHJlY3QgeD0iMzU1Ljc0MiIgeT0iNjIuNTYzIiB3aWR0aD0iNTk4LjYyOSIgaGVpZ2h0PSI3ODEuMzc1IiBmaWxsPSIjMTExIiBzdHlsZT0ic3Ryb2tlOiM2Q0I0RkY7c3Ryb2tlLXdpZHRoOjI7Ii8+PHRleHQgeD0iNTk3LjQ0NyIgeT0iODQuODQiIGZpbGw9IiM2Q0I0RkYiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjExNS4yMTkiIGZvbnQtd2VpZ2h0PSI3MDAiPkJhY2tlbmQ8L3RleHQ+PHRleHQgeD0iNTE0LjM4NSIgeT0iMTA1LjM1MiIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjgxLjM0NCIgZm9udC13ZWlnaHQ9IjcwMCI+W0NvbnRhaW5lcjogSmF2YSBlIFNwcmluZyBCb290XTwvdGV4dD48Zz48dGl0bGU+SW50ZXJmYWNlIFdlYjwvdGl0bGU+PHJlY3QgeD0iMTU1LjI4OSIgeT0iMjA1LjY4OCIgd2lkdGg9IjgiIGhlaWdodD0iNTM5LjY4OCIgZmlsbD0iIzAwMCIgZmlsbC1vcGFjaXR5PSIwIi8+PGxpbmUgeDE9IjE1OC43ODkiIHkxPSIyMDUuNjg4IiB4Mj0iMTU4Ljc4OSIgeTI9Ijc0NS4zNzUiIHN0eWxlPSJzdHJva2U6IzZDQjRGRjtzdHJva2Utd2lkdGg6MjsiLz48L2c+PGc+PHRpdGxlPkFQSSBkZSBMb2dpbjwvdGl0bGU+PHJlY3QgeD0iNDY3LjQ4OCIgeT0iMjA1LjY4OCIgd2lkdGg9IjgiIGhlaWdodD0iNTM5LjY4OCIgZmlsbD0iIzAwMCIgZmlsbC1vcGFjaXR5PSIwIi8+PGxpbmUgeDE9IjQ3MC45ODgiIHkxPSIyMDUuNjg4IiB4Mj0iNDcwLjk4OCIgeTI9Ijc0NS4zNzUiIHN0eWxlPSJzdHJva2U6IzZDQjRGRjtzdHJva2Utd2lkdGg6MjsiLz48L2c+PGc+PHRpdGxlPkNvbXBvbmVudGUgZGUgU2VndXJhbi5hPC90aXRsZT48cmVjdCB4PSI3NzYuMTI1IiB5PSIyMDUuNjg4IiB3aWR0aD0iOCIgaGVpZ2h0PSI1MzkuNjg4IiBmaWxsPSIjMDAwIiBmaWxsLW9wYWNpdHk9IjAiLz48bGluZSB4MT0iNzc5LjYyNSIgeTE9IjIwNS42ODgiIHgyPSI3NzkuNjI1IiB5Mj0iNzQ1LjM3NSIgc3R5bGU9InN0cm9rZTojNkNCNEZGO3N0cm9rZS13aWR0aDoyOyIvPjwvZz48Zz48dGl0bGU+QmFuY28gZGUgRGFkb3M8L3RpdGxlPjxyZWN0IHg9IjExNjEuMjU4IiB5PSIyMDUuNjg4IiB3aWR0aD0iOCIgaGVpZ2h0PSI1MzkuNjg4IiBmaWxsPSIjMDAwIiBmaWxsLW9wYWNpdHk9IjAiLz48bGluZSB4MT0iMTE2NC43NTgiIHkxPSIyMDUuNjg4IiB4Mj0iMTE2NC43NTgiIHkyPSI3NDUuMzc1IiBzdHlsZT0ic3Ryb2tlOiM2Q0I0RkY7c3Ryb2tlLXdpZHRoOjI7Ii8+PC9nPjxyZWN0IHg9IjIwIiB5PSIxNDQuMTI1IiB3aWR0aD0iMjc3LjU3OCIgaGVpZ2h0PSI2MC41NjMiIGZpbGw9IiMxQzFDMUMiIHN0eWxlPSJzdHJva2U6IzZDQjRGRjtzdHJva2Utd2lkdGg6MjsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48dGV4dCB4PSI3NC4zODUiIHk9IjE3My40MDIiIGZpbGw9IiM2Q0I0RkYiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjE2OC44MDkiPkludGVyZmFjZSBXZWI8L3RleHQ+PHRleHQgeD0iMjciIHk9IjE5My45MTQiIGZpbGw9IiM2Q0I0RkYiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9IjI2My41NzgiPltDb250YWluZXI6IEphdmFTY3JpcHQgZSBBbmd1bGFyXTwvdGV4dD48cmVjdCB4PSIzNTkuNzQyIiB5PSIxNDQuMTI1IiB3aWR0aD0iMjIyLjQ5MiIgaGVpZ2h0PSI2MC41NjMiIGZpbGw9IiMxQzFDMUMiIHN0eWxlPSJzdHJva2U6IzZDQjRGRjtzdHJva2Utd2lkdGg6MjsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48dGV4dCB4PSIzOTYuNzkxIiB5PSIxNzMuNDAyIiBmaWxsPSIjNkNCNEZGIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxNDguMzk1Ij5BUEkgZGUgTG9naW48L3RleHQ+PHRleHQgeD0iMzY2Ljc0MiIgeT0iMTkzLjkxNCIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjA4LjQ5MiI+W0NvbXBvbmVudDogU3ByaW5nIE1WQ108L3RleHQ+PHJlY3QgeD0iNjA4Ljg3OSIgeT0iMTQ0LjEyNSIgd2lkdGg9IjM0MS40OTIiIGhlaWdodD0iNjAuNTYzIiBmaWxsPSIjMUMxQzFDIiBzdHlsZT0ic3Ryb2tlOiM2Q0I0RkY7c3Ryb2tlLXdpZHRoOjI7IiByeD0iMi41IiByeT0iMi41Ii8+PHRleHQgeD0iNjE1Ljg3OSIgeT0iMTczLjQwMiIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMzI3LjQ5MiI+Q29tcG9uZW50ZSBkZSBTZWd1cmFuw6dhPC90ZXh0Pjx0ZXh0IHg9IjY3Mi45NTciIHk9IjE5My45MTQiIGZpbGw9IiM2Q0I0RkYiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9IjIxMy4zMzYiPltDb21wb25lbnQ6IFNwcmluZyBCZWFuXTwvdGV4dD48dGV4dCB4PSIxMDY0LjE5MyIgeT0iMTgxLjQwMiIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMTk1LjEyOSI+QmFuY28gZGUgRGFkb3M8L3RleHQ+PHRleHQgeD0iOTcwLjM3MSIgeT0iMjAxLjkxNCIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMzgyLjc3MyI+W0NvbnRhaW5lcjogU2NoZW1hIGRlIGJhbmNvIGRlIGRhZG9zIE15U1FMXTwvdGV4dD48cGF0aCBkPSJNMTE0Ni43NTgsMTIzLjEyNSBDMTE0Ni43NTgsMTEzLjEyNSAxMTY0Ljc1OCwxMTMuMTI1IDExNjQuNzU4LDExMy4xMjUgQzExNjQuNzU4LDExMy4xMjUgMTE4Mi43NTgsMTEzLjEyNSAxMTgyLjc1OCwxMjMuMTI1IEwxMTgyLjc1OCwxNDkuMTI1IEMxMTgyLjc1OCwxNTkuMTI1IDExNjQuNzU4LDE1OS4xMjUgMTE2NC43NTgsMTU5LjEyNSBDMTE2NC43NTgsMTU5LjEyNSAxMTQ2Ljc1OCwxNTkuMTI1IDExNDYuNzU4LDE0OS4xMjUgTDExNDYuNzU4LDEyMy4xMjUiIHN0eWxlPSJzdHJva2U6IzZDQjRGRjtzdHJva2Utd2lkdGg6MjsiIGZpbGw9IiMxQzFDMUMiLz48cGF0aCBkPSJNMTE0Ni43NTgsMTIzLjEyNSBDMTE0Ni43NTgsMTMzLjEyNSAxMTY0Ljc1OCwxMzMuMTI1IDExNjQuNzU4LDEzMy4xMjUgQzExNjQuNzU4LDEzMy4xMjUgMTE4Mi43NTgsMTMzLjEyNSAxMTgyLjc1OCwxMjMuMTI1IiBzdHlsZT0ic3Ryb2tlOiM2Q0I0RkY7c3Ryb2tlLXdpZHRoOjI7IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMjAiIHk9Ijc0NS4zNzUiIHdpZHRoPSIyNzcuNTc4IiBoZWlnaHQ9IjYwLjU2MyIgZmlsbD0iIzFDMUMxQyIgc3R5bGU9InN0cm9rZTojNkNCNEZGO3N0cm9rZS13aWR0aDoyOyIgcng9IjIuNSIgcnk9IjIuNSIvPjx0ZXh0IHg9Ijc0LjM4NSIgeT0iNzc0LjY1MiIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMTY4LjgwOSI+SW50ZXJmYWNlIFdlYjwvdGV4dD48dGV4dCB4PSIyNyIgeT0iNzk1LjE2NCIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjYzLjU3OCI+W0NvbnRhaW5lcjogSmF2YVNjcmlwdCBlIEFuZ3VsYXJdPC90ZXh0PjxyZWN0IHg9IjM1OS43NDIiIHk9Ijc0NS4zNzUiIHdpZHRoPSIyMjIuNDkyIiBoZWlnaHQ9IjYwLjU2MyIgZmlsbD0iIzFDMUMxQyIgc3R5bGU9InN0cm9rZTojNkNCNEZGO3N0cm9rZS13aWR0aDoyOyIgcng9IjIuNSIgcnk9IjIuNSIvPjx0ZXh0IHg9IjM5Ni43OTEiIHk9Ijc3NC42NTIiIGZpbGw9IiM2Q0I0RkYiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjE0OC4zOTUiPkFQSSBkZSBMb2dpbjwvdGV4dD48dGV4dCB4PSIzNjYuNzQyIiB5PSI3OTUuMTY0IiBmaWxsPSIjNkNCNEZGIiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSIyMDguNDkyIj5bQ29tcG9uZW50OiBTcHJpbmcgTVZDXTwvdGV4dD48cmVjdCB4PSI2MDguODc5IiB5PSI3NDUuMzc1IiB3aWR0aD0iMzQxLjQ5MiIgaGVpZ2h0PSI2MC41NjMiIGZpbGw9IiMxQzFDMUMiIHN0eWxlPSJzdHJva2U6IzZDQjRGRjtzdHJva2Utd2lkdGg6MjsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48dGV4dCB4PSI2MTUuODc5IiB5PSI3NzQuNjUyIiBmaWxsPSIjNkNCNEZGIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIzMjcuNDkyIj5Db21wb25lbnRlIGRlIFNlZ3VyYW7Dp2E8L3RleHQ+PHRleHQgeD0iNjcyLjk1NyIgeT0iNzk1LjE2NCIgZmlsbD0iIzZDQjRGRiIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjEzLjMzNiI+W0NvbXBvbmVudDogU3ByaW5nIEJlYW5dPC90ZXh0Pjx0ZXh0IHg9IjEwNjQuMTkzIiB5PSI3NjcuNjUyIiBmaWxsPSIjNkNCNEZGIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxOTUuMTI5Ij5CYW5jbyBkZSBEYWRvczwvdGV4dD48dGV4dCB4PSI5NzAuMzcxIiB5PSI3ODguMTY0IiBmaWxsPSIjNkNCNEZGIiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSIzODIuNzczIj5bQ29udGFpbmVyOiBTY2hlbWEgZGUgYmFuY28gZGUgZGFkb3MgTXlTUUxdPC90ZXh0PjxwYXRoIGQ9Ik0xMTQ2Ljc1OCw4MDEuOTM4IEMxMTQ2Ljc1OCw3OTEuOTM4IDExNjQuNzU4LDc5MS45MzggMTE2NC43NTgsNzkxLjkzOCBDMTE2NC43NTgsNzkxLjkzOCAxMTgyLjc1OCw3OTEuOTM4IDExODIuNzU4LDgwMS45MzggTDExODIuNzU4LDgyNy45MzggQzExODIuNzU4LDgzNy45MzggMTE2NC43NTgsODM3LjkzOCAxMTY0Ljc1OCw4MzcuOTM4IEMxMTY0Ljc1OCw4MzcuOTM4IDExNDYuNzU4LDgzNy45MzggMTE0Ni43NTgsODI3LjkzOCBMMTE0Ni43NTgsODAxLjkzOCIgc3R5bGU9InN0cm9rZTojNkNCNEZGO3N0cm9rZS13aWR0aDoyOyIgZmlsbD0iIzFDMUMxQyIvPjxwYXRoIGQ9Ik0xMTQ2Ljc1OCw4MDEuOTM4IEMxMTQ2Ljc1OCw4MTEuOTM4IDExNjQuNzU4LDgxMS45MzggMTE2NC43NTgsODExLjkzOCBDMTE2NC43NTgsODExLjkzOCAxMTgyLjc1OCw4MTEuOTM4IDExODIuNzU4LDgwMS45MzgiIHN0eWxlPSJzdHJva2U6IzZDQjRGRjtzdHJva2Utd2lkdGg6MjsiIGZpbGw9Im5vbmUiLz48cG9seWdvbiBwb2ludHM9IjQ1OC45ODgsMjkwLjE4OCw0NjguOTg4LDI5NC4xODgsNDU4Ljk4OCwyOTguMTg4LDQ2Mi45ODgsMjk0LjE4OCIgZmlsbD0iI0JCQiIgc3R5bGU9InN0cm9rZTojQkJCO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48bGluZSB4MT0iMTU4Ljc4OSIgeTE9IjI5NC4xODgiIHgyPSI0NjQuOTg4IiB5Mj0iMjk0LjE4OCIgc3R5bGU9InN0cm9rZTojQkJCO3N0cm9rZS13aWR0aDoyO3N0cm9rZS1kYXNoYXJyYXk6MTAsMTA7Ii8+PHRleHQgeD0iMTY1Ljc4OSIgeT0iMjM5Ljk2NSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjMuMzU1Ij4xOjwvdGV4dD48dGV4dCB4PSIxODkuMTQ1IiB5PSIyMzkuOTY1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSIxOTYuNzczIiB5PSIyMzkuOTY1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI2NS45NTMiPkVudmlhPC90ZXh0Pjx0ZXh0IHg9IjI2Mi43MjciIHk9IjIzOS45NjUiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjI3MC4zNTUiIHk9IjIzOS45NjUiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjI3LjIxMSI+YXM8L3RleHQ+PHRleHQgeD0iMjk3LjU2NiIgeT0iMjM5Ljk2NSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iMzA1LjE5NSIgeT0iMjM5Ljk2NSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMTM2Ljc4MSI+Y3JlZGVuY2lhaXM8L3RleHQ+PHRleHQgeD0iMTY1Ljc4OSIgeT0iMjY3LjkwMiIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNTQuNTE2Ij5wYXJhPC90ZXh0Pjx0ZXh0IHg9IjE2NS43ODkiIHk9IjI4OC40MTQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9Ijk4LjUzOSI+W0pTT04vSFRUUF08L3RleHQ+PHBvbHlnb24gcG9pbnRzPSI3NjcuNjI1LDM2MC4wNjMsNzc3LjYyNSwzNjQuMDYzLDc2Ny42MjUsMzY4LjA2Myw3NzEuNjI1LDM2NC4wNjMiIGZpbGw9IiNCQkIiIHN0eWxlPSJzdHJva2U6I0JCQjtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PGxpbmUgeDE9IjQ3MC45ODgiIHkxPSIzNjQuMDYzIiB4Mj0iNzczLjYyNSIgeTI9IjM2NC4wNjMiIHN0eWxlPSJzdHJva2U6I0JCQjtzdHJva2Utd2lkdGg6MjtzdHJva2UtZGFzaGFycmF5OjEwLDEwOyIvPjx0ZXh0IHg9IjQ3Ny45ODgiIHk9IjMyOC40NjUiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjIzLjM1NSI+Mjo8L3RleHQ+PHRleHQgeD0iNTAxLjM0NCIgeT0iMzI4LjQ2NSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iNTA4Ljk3MyIgeT0iMzI4LjQ2NSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNzQuNDAyIj5WYWxpZGE8L3RleHQ+PHRleHQgeD0iNTgzLjM3NSIgeT0iMzI4LjQ2NSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iNTkxLjAwNCIgeT0iMzI4LjQ2NSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjcuMjExIj5hczwvdGV4dD48dGV4dCB4PSI2MTguMjE1IiB5PSIzMjguNDY1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI2MjUuODQ0IiB5PSIzMjguNDY1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxMzYuNzgxIj5jcmVkZW5jaWFpczwvdGV4dD48dGV4dCB4PSI0NzcuOTg4IiB5PSIzNTYuNDAyIiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI4Ny41NTEiPnVzYW5kbzwvdGV4dD48cG9seWdvbiBwb2ludHM9IjExNTIuNzU4LDQ0OC41NjMsMTE2Mi43NTgsNDUyLjU2MywxMTUyLjc1OCw0NTYuNTYzLDExNTYuNzU4LDQ1Mi41NjMiIGZpbGw9IiNCQkIiIHN0eWxlPSJzdHJva2U6I0JCQjtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PGxpbmUgeDE9Ijc3OS42MjUiIHkxPSI0NTIuNTYzIiB4Mj0iMTE1OC43NTgiIHkyPSI0NTIuNTYzIiBzdHlsZT0ic3Ryb2tlOiNCQkI7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheToxMCwxMDsiLz48dGV4dCB4PSI3ODYuNjI1IiB5PSIzOTguMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjIzLjM1NSI+Mzo8L3RleHQ+PHRleHQgeD0iODA5Ljk4IiB5PSIzOTguMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjgxNy42MDkiIHk9IjM5OC4zNCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNzEuMzA5Ij5zZWxlY3Q8L3RleHQ+PHRleHQgeD0iODg4LjkxOCIgeT0iMzk4LjM0IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI4OTYuNTQ3IiB5PSIzOTguMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPio8L3RleHQ+PHRleHQgeD0iOTA4LjU0NyIgeT0iMzk4LjM0IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI5MTYuMTc2IiB5PSIzOTguMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjU2LjM3OSI+ZnJvbTwvdGV4dD48dGV4dCB4PSI5NzIuNTU1IiB5PSIzOTguMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9Ijk4MC4xODQiIHk9IjM5OC4zNCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNjQuODUyIj51c2VyczwvdGV4dD48dGV4dCB4PSI3ODYuNjI1IiB5PSI0MjYuMjc3IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI3NC4yMzgiPndoZXJlPC90ZXh0Pjx0ZXh0IHg9Ijg2MC44NjMiIHk9IjQyNi4yNzciIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9Ijg2OC40OTIiIHk9IjQyNi4yNzciIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjEyMC40MSI+dXNlcm5hbWU8L3RleHQ+PHRleHQgeD0iOTg4LjkwMiIgeT0iNDI2LjI3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iOTk2LjUzMSIgeT0iNDI2LjI3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+PTwvdGV4dD48dGV4dCB4PSIxMDE2LjY0MSIgeT0iNDI2LjI3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iMTAyNC4yNyIgeT0iNDI2LjI3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+PzwvdGV4dD48dGV4dCB4PSI3ODYuNjI1IiB5PSI0NDYuNzg5IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSI4MS4xNDEiPltQcm90b2NvbG88L3RleHQ+PHRleHQgeD0iODY3Ljc2NiIgeT0iNDQ2Ljc4OSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIxNiI+wqA8L3RleHQ+PHRleHQgeD0iODcyLjg1MiIgeT0iNDQ2Ljc4OSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iNjEuMTgiPk15U1FMXTwvdGV4dD48cG9seWdvbiBwb2ludHM9Ijc5MC42MjUsNTM3LjA2Myw3ODAuNjI1LDU0MS4wNjMsNzkwLjYyNSw1NDUuMDYzLDc4Ni42MjUsNTQxLjA2MyIgZmlsbD0iI0JCQiIgc3R5bGU9InN0cm9rZTojQkJCO3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48bGluZSB4MT0iNzg0LjYyNSIgeTE9IjU0MS4wNjMiIHgyPSIxMTYzLjc1OCIgeTI9IjU0MS4wNjMiIHN0eWxlPSJzdHJva2U6I0JCQjtzdHJva2Utd2lkdGg6MjtzdHJva2UtZGFzaGFycmF5OjEwLDEwOyIvPjx0ZXh0IHg9Ijc5Ni42MjUiIHk9IjQ4Ni44NCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjMuMzU1Ij40OjwvdGV4dD48dGV4dCB4PSI4MTkuOTgiIHk9IjQ4Ni44NCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iODI3LjYwOSIgeT0iNDg2Ljg0IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI5Ny43NyI+RGV2b2x2ZTwvdGV4dD48dGV4dCB4PSI5MjUuMzc5IiB5PSI0ODYuODQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjkzMy4wMDgiIHk9IjQ4Ni44NCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjcuMTg4Ij5vczwvdGV4dD48dGV4dCB4PSI5NjAuMTk1IiB5PSI0ODYuODQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9Ijk2Ny44MjQiIHk9IjQ4Ni44NCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNzIuMzYzIj5kYWRvczwvdGV4dD48dGV4dCB4PSIxMDQwLjE4OCIgeT0iNDg2Ljg0IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSIxMDQ3LjgxNiIgeT0iNDg2Ljg0IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIyOS45MTgiPmRvPC90ZXh0Pjx0ZXh0IHg9Ijc5Ni42MjUiIHk9IjUxNC43NzciIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9Ijg4Ljg1MiI+dXN1w6FyaW88L3RleHQ+PHRleHQgeD0iODg1LjQ3NyIgeT0iNTE0Ljc3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iODkzLjEwNSIgeT0iNTE0Ljc3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNTQuNTE2Ij5wYXJhPC90ZXh0Pjx0ZXh0IHg9Ijc5Ni42MjUiIHk9IjUzNS4yODkiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9IjgxLjE0MSI+W1Byb3RvY29sbzwvdGV4dD48dGV4dCB4PSI4NzcuNzY2IiB5PSI1MzUuMjg5IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjE2Ij7CoDwvdGV4dD48dGV4dCB4PSI4ODIuODUyIiB5PSI1MzUuMjg5IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSI2MS4xOCI+TXlTUUxdPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iNDgxLjk4OCw2MzQuODc1LDQ3MS45ODgsNjM4Ljg3NSw0ODEuOTg4LDY0Mi44NzUsNDc3Ljk4OCw2MzguODc1IiBmaWxsPSIjQkJCIiBzdHlsZT0ic3Ryb2tlOiNCQkI7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjxsaW5lIHgxPSI0NzUuOTg4IiB5MT0iNjM4Ljg3NSIgeDI9Ijc3OC42MjUiIHkyPSI2MzguODc1IiBzdHlsZT0ic3Ryb2tlOiNCQkI7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheToxMCwxMDsiLz48dGV4dCB4PSI0ODcuOTg4IiB5PSI1NzUuMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjIzLjM1NSI+NTo8L3RleHQ+PHRleHQgeD0iNTExLjM0NCIgeT0iNTc1LjM0IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI1MTguOTczIiB5PSI1NzUuMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjY5LjM4NyI+RW1pdGU8L3RleHQ+PHRleHQgeD0iNTg4LjM1OSIgeT0iNTc1LjM0IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI1OTUuOTg4IiB5PSI1NzUuMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjM4LjU5Ij51bTwvdGV4dD48dGV4dCB4PSI2MzQuNTc4IiB5PSI1NzUuMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjY0Mi4yMDciIHk9IjU3NS4zNCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNjcuOTY5Ij50b2tlbjwvdGV4dD48dGV4dCB4PSI3MTAuMTc2IiB5PSI1NzUuMzQiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjcxNy44MDUiIHk9IjU3NS4zNCIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMzAiPmRlPC90ZXh0Pjx0ZXh0IHg9IjQ4Ny45ODgiIHk9IjYwMy4yNzciIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjgxLjY2OCI+c2Vzc8OjbzwvdGV4dD48dGV4dCB4PSI1NjkuNjU2IiB5PSI2MDMuMjc3IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI1NzcuMjg1IiB5PSI2MDMuMjc3IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIyNy4yNyI+c2U8L3RleHQ+PHRleHQgeD0iNjA0LjU1NSIgeT0iNjAzLjI3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iNjEyLjE4NCIgeT0iNjAzLjI3NyIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCI+YTwvdGV4dD48dGV4dCB4PSI0ODcuOTg4IiB5PSI2MzEuMjE1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxNTUuODcxIj5hdXRlbnRpY2HDp8OjbzwvdGV4dD48dGV4dCB4PSI2NDMuODU5IiB5PSI2MzEuMjE1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI2NTEuNDg4IiB5PSI2MzEuMjE1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIzOS44NjciPmRlcjwvdGV4dD48dGV4dCB4PSI2OTEuMzU1IiB5PSI2MzEuMjE1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI2OTguOTg0IiB5PSI2MzEuMjE1IiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI2MS45MjIiPmNlcnRvPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iMTY5Ljc4OSw3MjMuMzc1LDE1OS43ODksNzI3LjM3NSwxNjkuNzg5LDczMS4zNzUsMTY1Ljc4OSw3MjcuMzc1IiBmaWxsPSIjQkJCIiBzdHlsZT0ic3Ryb2tlOiNCQkI7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjxsaW5lIHgxPSIxNjMuNzg5IiB5MT0iNzI3LjM3NSIgeDI9IjQ2OS45ODgiIHkyPSI3MjcuMzc1IiBzdHlsZT0ic3Ryb2tlOiNCQkI7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheToxMCwxMDsiLz48dGV4dCB4PSIxNzUuNzg5IiB5PSI2NzMuMTUyIiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIyMy4zNTUiPjY6PC90ZXh0Pjx0ZXh0IHg9IjE5OS4xNDUiIHk9IjY3My4xNTIiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjIwNi43NzMiIHk9IjY3My4xNTIiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9Ijk3Ljc3Ij5EZXZvbHZlPC90ZXh0Pjx0ZXh0IHg9IjMwNC41NDMiIHk9IjY3My4xNTIiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjMxMi4xNzIiIHk9IjY3My4xNTIiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjM4LjU5Ij51bTwvdGV4dD48dGV4dCB4PSIzNTAuNzYyIiB5PSI2NzMuMTUyIiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSIzNTguMzkxIiB5PSI2NzMuMTUyIiBmaWxsPSIjQkJCIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI2Ny45NjkiPnRva2VuPC90ZXh0Pjx0ZXh0IHg9IjQyNi4zNTkiIHk9IjY3My4xNTIiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjQzMy45ODgiIHk9IjY3My4xNTIiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjMwIj5kZTwvdGV4dD48dGV4dCB4PSIxNzUuNzg5IiB5PSI3MDEuMDkiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjgxLjY2OCI+c2Vzc8OjbzwvdGV4dD48dGV4dCB4PSIyNTcuNDU3IiB5PSI3MDEuMDkiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjI2NS4wODYiIHk9IjcwMS4wOSIgZmlsbD0iI0JCQiIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNTQuNTE2Ij5wYXJhPC90ZXh0Pjx0ZXh0IHg9IjE3NS43ODkiIHk9IjcyMS42MDIiIGZpbGw9IiNCQkIiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9Ijk4LjUzOSI+W0pTT04vSFRUUF08L3RleHQ+PD9wbGFudHVtbC1zcmMgdkxWVFNrOHM1QnhkQVRKcWhoQ2F1MHNQaEtsZXk5RW1DNGFzbUc0N3NieDhqaTFnUENhWm9uM2V4OGxpdEt1bHphNXVpSHVQMkIzeW5BSHhxSHlwQ0VQT0VrVnhsZEVhT3FMNGVPWTRNNjhiOUVBMmF5bnRlU0kzMDJENW4wR2Y2UEVDSnBzMjhhS2E0TWVTYWFvYzZBYW44d0tDR2I4OFhWdzA2dUdnczdxU0kxNXBob2dPYTJSd0ZmelNGb0xGQm1MTjJ4a1JORGgtNFJ1ZDktWTJhTzFtelFPZ1dYMFdTME5jdXhhbnN4QVZjNkR0T2dfd0w3RUNfQ1duMmlwWFQtVXhteGh3Q21qeEhKYlBzQ3pTdnhKVk56ZWpKUzk0a1FOYnRnVms4b1RIUDI5WjRfUmdWNnN0dzBJYzZ3U3BvdGlYd0dJaWM5S1A3TjBEdEtHa18xOHY2czN2czFDWm9XVkY4UV9uNG10WW1BUVV5YXJxTWlYamJHSFMwWkp2Zlhtb3drQmZiLWNWMGE0LVJnVVYxdkhaREZ0NG1SblJpNEFrUXhFdXp6Mjh4WHVnNFJQbF9ENVBsb1FDVHVEVWxKcmVOdF9tVW1RQmtyUWo1V0k1aTZqU19FLTRqTG9WR0JzM2ZYTkNOTzVRWDY2TjJldlA2Yk5SbmV0ZXNOY19LTS1ubmFOSlR1QVJPVUVvb1Bwd3ZVX09fWjdrc2dGX2tBOVFCbUx3SEp1RGpNQWhfeEZqZTFEcjdyZVhJM1IxVEpRUUl4NlRtV2hMVjJ3UnBzcUF1b0pOOWs2bHhVazRyejZfcFFzWXJxYVh0REYwQXBlck04d3BUbTdhcGtaNGxWQnZVUWhUeEgtU2twYkRZeTg2Rmdsb1hYeENPVUU3U2QtNFdNbEtzbVFSVUZNRXdiZ0xudnZMUUpneW5Ub1dtQm5nZlRncjJuQlIxVnhsYndIdUNrelc2S1N5ZVFDenVscEFZdjZFYlp5aF9NQTlsWGZYSVAwcnJrRF8wb19tZzdJNFlpTTN6MmxmcFdhekxyNk5YZldoVDlINHhNRU44OWl1Z282VlRvYUpEVjRHTXd3YWVLODRiVmFXUGJXazhVMWVhTUFGQjNaQ0FIbV9VbVZkV0ZMUnpPYzRIZ0JWVjB0ajBHd0doTDAyNjVJMUR1UWpvZ3Fra2lKckxuZ0xSbml3R0xTMnNqdndmRmJCV3hhOFNUc2ZmWERjWmxpT043aWFTUm5KZGtMeG5wUGlwblk4WGNZSEdJbW5kdHgxLXQ1TTJFUTcwTHQ2eVNXb0liaEd1NDdkMi11eWhCMjM4dzlKZnJpVVdBeDE2ZWJzUDczUDhQdDVTNHlGSHpUWnctdWdCR01Pd1A0YUo4ZVlKRERNV1RJMktZUFR5TVRCMW5SM3Ridk1BWTVlTDJRd3U0RUFETmJOR2J3dUlwNkRUN3NpZlJ6ZlZSV3ZVTnpfVnhrR0F0QzhhWkowVG5SN29vR0M0dEttZXp1NllwWjJ0MUVQcnlSVTN0a2o4NXU2LVRRNGVtZVpoYThfZUJ1SzBPMFpDYThaN211Y29KdDcwSzdkd0VUTHNNLWJLQ0E1Rmg5VWd3emNMQ25jbG82YktuRkxvNTJtOEs0bU94UWNGMDVhdWtiZElTTDY0UnNRcE1mSHhzVm1qc2tmMDBpWWVCMEpuVzVJMGhwZnhJQTJyZ3VGQmgzYkc4dDUyWm9sNzZPYWo2a2ZIQ2Y1ZDhoMFdRbHVSOWM4UlIxVk5Dbl8wRzAwPz48L2c+PC9zdmc+",
+      "contentLight" : "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIGRhdGEtZGlhZ3JhbS10eXBlPSJTRVFVRU5DRSIgc3R5bGU9IndpZHRoOjEzODBweDtoZWlnaHQ6ODU4cHg7YmFja2dyb3VuZDojRkZGRkZGOyIgd2lkdGg9IjEzODBweCIgaGVpZ2h0PSI4NThweCIgdmlld0JveD0iMCAwIDEzODAgODU4IiB6b29tQW5kUGFuPSJtYWduaWZ5IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBjb250ZW50U3R5bGVUeXBlPSJ0ZXh0L2NzcyI+PD9wbGFudHVtbCAxLjIwMjYuOWJldGE0Pz48ZGVmcy8+PGcgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGxlbmd0aEFkanVzdD0ic3BhY2luZyI+PHJlY3QgeD0iMTYiIHk9IjExIiB3aWR0aD0iMTM0Ny4xNDUiIGhlaWdodD0iODMyLjkzOCIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTE2OEJEO3N0cm9rZS13aWR0aDoyOyIvPjx0ZXh0IHg9IjQ5NS43MDMiIHk9IjMzLjI3NyIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMzg3LjczOCIgZm9udC13ZWlnaHQ9IjcwMCI+U2lzdGVtYSBkZSBJbnRlcm5ldCBCYW5raW5nPC90ZXh0Pjx0ZXh0IHg9IjYwNS40MjgiIHk9IjUzLjc4OSIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMTY4LjI4OSIgZm9udC13ZWlnaHQ9IjcwMCI+W1NvZnR3YXJlIFN5c3RlbV08L3RleHQ+PHJlY3QgeD0iMzU1Ljc0MiIgeT0iNjIuNTYzIiB3aWR0aD0iNTk4LjYyOSIgaGVpZ2h0PSI3ODEuMzc1IiBmaWxsPSIjRkZGIiBzdHlsZT0ic3Ryb2tlOiMxMTY4QkQ7c3Ryb2tlLXdpZHRoOjI7Ii8+PHRleHQgeD0iNTk3LjQ0NyIgeT0iODQuODQiIGZpbGw9IiMxMTY4QkQiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjExNS4yMTkiIGZvbnQtd2VpZ2h0PSI3MDAiPkJhY2tlbmQ8L3RleHQ+PHRleHQgeD0iNTE0LjM4NSIgeT0iMTA1LjM1MiIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjgxLjM0NCIgZm9udC13ZWlnaHQ9IjcwMCI+W0NvbnRhaW5lcjogSmF2YSBlIFNwcmluZyBCb290XTwvdGV4dD48Zz48dGl0bGU+SW50ZXJmYWNlIFdlYjwvdGl0bGU+PHJlY3QgeD0iMTU1LjI4OSIgeT0iMjA1LjY4OCIgd2lkdGg9IjgiIGhlaWdodD0iNTM5LjY4OCIgZmlsbD0iIzAwMCIgZmlsbC1vcGFjaXR5PSIwIi8+PGxpbmUgeDE9IjE1OC43ODkiIHkxPSIyMDUuNjg4IiB4Mj0iMTU4Ljc4OSIgeTI9Ijc0NS4zNzUiIHN0eWxlPSJzdHJva2U6IzExNjhCRDtzdHJva2Utd2lkdGg6MjsiLz48L2c+PGc+PHRpdGxlPkFQSSBkZSBMb2dpbjwvdGl0bGU+PHJlY3QgeD0iNDY3LjQ4OCIgeT0iMjA1LjY4OCIgd2lkdGg9IjgiIGhlaWdodD0iNTM5LjY4OCIgZmlsbD0iIzAwMCIgZmlsbC1vcGFjaXR5PSIwIi8+PGxpbmUgeDE9IjQ3MC45ODgiIHkxPSIyMDUuNjg4IiB4Mj0iNDcwLjk4OCIgeTI9Ijc0NS4zNzUiIHN0eWxlPSJzdHJva2U6IzExNjhCRDtzdHJva2Utd2lkdGg6MjsiLz48L2c+PGc+PHRpdGxlPkNvbXBvbmVudGUgZGUgU2VndXJhbi5hPC90aXRsZT48cmVjdCB4PSI3NzYuMTI1IiB5PSIyMDUuNjg4IiB3aWR0aD0iOCIgaGVpZ2h0PSI1MzkuNjg4IiBmaWxsPSIjMDAwIiBmaWxsLW9wYWNpdHk9IjAiLz48bGluZSB4MT0iNzc5LjYyNSIgeTE9IjIwNS42ODgiIHgyPSI3NzkuNjI1IiB5Mj0iNzQ1LjM3NSIgc3R5bGU9InN0cm9rZTojMTE2OEJEO3N0cm9rZS13aWR0aDoyOyIvPjwvZz48Zz48dGl0bGU+QmFuY28gZGUgRGFkb3M8L3RpdGxlPjxyZWN0IHg9IjExNjEuMjU4IiB5PSIyMDUuNjg4IiB3aWR0aD0iOCIgaGVpZ2h0PSI1MzkuNjg4IiBmaWxsPSIjMDAwIiBmaWxsLW9wYWNpdHk9IjAiLz48bGluZSB4MT0iMTE2NC43NTgiIHkxPSIyMDUuNjg4IiB4Mj0iMTE2NC43NTgiIHkyPSI3NDUuMzc1IiBzdHlsZT0ic3Ryb2tlOiMxMTY4QkQ7c3Ryb2tlLXdpZHRoOjI7Ii8+PC9nPjxyZWN0IHg9IjIwIiB5PSIxNDQuMTI1IiB3aWR0aD0iMjc3LjU3OCIgaGVpZ2h0PSI2MC41NjMiIGZpbGw9IiNGRkYiIHN0eWxlPSJzdHJva2U6IzExNjhCRDtzdHJva2Utd2lkdGg6MjsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48dGV4dCB4PSI3NC4zODUiIHk9IjE3My40MDIiIGZpbGw9IiMxMTY4QkQiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjE2OC44MDkiPkludGVyZmFjZSBXZWI8L3RleHQ+PHRleHQgeD0iMjciIHk9IjE5My45MTQiIGZpbGw9IiMxMTY4QkQiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9IjI2My41NzgiPltDb250YWluZXI6IEphdmFTY3JpcHQgZSBBbmd1bGFyXTwvdGV4dD48cmVjdCB4PSIzNTkuNzQyIiB5PSIxNDQuMTI1IiB3aWR0aD0iMjIyLjQ5MiIgaGVpZ2h0PSI2MC41NjMiIGZpbGw9IiNGRkYiIHN0eWxlPSJzdHJva2U6IzExNjhCRDtzdHJva2Utd2lkdGg6MjsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48dGV4dCB4PSIzOTYuNzkxIiB5PSIxNzMuNDAyIiBmaWxsPSIjMTE2OEJEIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxNDguMzk1Ij5BUEkgZGUgTG9naW48L3RleHQ+PHRleHQgeD0iMzY2Ljc0MiIgeT0iMTkzLjkxNCIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjA4LjQ5MiI+W0NvbXBvbmVudDogU3ByaW5nIE1WQ108L3RleHQ+PHJlY3QgeD0iNjA4Ljg3OSIgeT0iMTQ0LjEyNSIgd2lkdGg9IjM0MS40OTIiIGhlaWdodD0iNjAuNTYzIiBmaWxsPSIjRkZGIiBzdHlsZT0ic3Ryb2tlOiMxMTY4QkQ7c3Ryb2tlLXdpZHRoOjI7IiByeD0iMi41IiByeT0iMi41Ii8+PHRleHQgeD0iNjE1Ljg3OSIgeT0iMTczLjQwMiIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMzI3LjQ5MiI+Q29tcG9uZW50ZSBkZSBTZWd1cmFuw6dhPC90ZXh0Pjx0ZXh0IHg9IjY3Mi45NTciIHk9IjE5My45MTQiIGZpbGw9IiMxMTY4QkQiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9IjIxMy4zMzYiPltDb21wb25lbnQ6IFNwcmluZyBCZWFuXTwvdGV4dD48dGV4dCB4PSIxMDY0LjE5MyIgeT0iMTgxLjQwMiIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMTk1LjEyOSI+QmFuY28gZGUgRGFkb3M8L3RleHQ+PHRleHQgeD0iOTcwLjM3MSIgeT0iMjAxLjkxNCIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMzgyLjc3MyI+W0NvbnRhaW5lcjogU2NoZW1hIGRlIGJhbmNvIGRlIGRhZG9zIE15U1FMXTwvdGV4dD48cGF0aCBkPSJNMTE0Ni43NTgsMTIzLjEyNSBDMTE0Ni43NTgsMTEzLjEyNSAxMTY0Ljc1OCwxMTMuMTI1IDExNjQuNzU4LDExMy4xMjUgQzExNjQuNzU4LDExMy4xMjUgMTE4Mi43NTgsMTEzLjEyNSAxMTgyLjc1OCwxMjMuMTI1IEwxMTgyLjc1OCwxNDkuMTI1IEMxMTgyLjc1OCwxNTkuMTI1IDExNjQuNzU4LDE1OS4xMjUgMTE2NC43NTgsMTU5LjEyNSBDMTE2NC43NTgsMTU5LjEyNSAxMTQ2Ljc1OCwxNTkuMTI1IDExNDYuNzU4LDE0OS4xMjUgTDExNDYuNzU4LDEyMy4xMjUiIHN0eWxlPSJzdHJva2U6IzExNjhCRDtzdHJva2Utd2lkdGg6MjsiIGZpbGw9IiNGRkYiLz48cGF0aCBkPSJNMTE0Ni43NTgsMTIzLjEyNSBDMTE0Ni43NTgsMTMzLjEyNSAxMTY0Ljc1OCwxMzMuMTI1IDExNjQuNzU4LDEzMy4xMjUgQzExNjQuNzU4LDEzMy4xMjUgMTE4Mi43NTgsMTMzLjEyNSAxMTgyLjc1OCwxMjMuMTI1IiBzdHlsZT0ic3Ryb2tlOiMxMTY4QkQ7c3Ryb2tlLXdpZHRoOjI7IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMjAiIHk9Ijc0NS4zNzUiIHdpZHRoPSIyNzcuNTc4IiBoZWlnaHQ9IjYwLjU2MyIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTE2OEJEO3N0cm9rZS13aWR0aDoyOyIgcng9IjIuNSIgcnk9IjIuNSIvPjx0ZXh0IHg9Ijc0LjM4NSIgeT0iNzc0LjY1MiIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMTY4LjgwOSI+SW50ZXJmYWNlIFdlYjwvdGV4dD48dGV4dCB4PSIyNyIgeT0iNzk1LjE2NCIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjYzLjU3OCI+W0NvbnRhaW5lcjogSmF2YVNjcmlwdCBlIEFuZ3VsYXJdPC90ZXh0PjxyZWN0IHg9IjM1OS43NDIiIHk9Ijc0NS4zNzUiIHdpZHRoPSIyMjIuNDkyIiBoZWlnaHQ9IjYwLjU2MyIgZmlsbD0iI0ZGRiIgc3R5bGU9InN0cm9rZTojMTE2OEJEO3N0cm9rZS13aWR0aDoyOyIgcng9IjIuNSIgcnk9IjIuNSIvPjx0ZXh0IHg9IjM5Ni43OTEiIHk9Ijc3NC42NTIiIGZpbGw9IiMxMTY4QkQiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjE0OC4zOTUiPkFQSSBkZSBMb2dpbjwvdGV4dD48dGV4dCB4PSIzNjYuNzQyIiB5PSI3OTUuMTY0IiBmaWxsPSIjMTE2OEJEIiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSIyMDguNDkyIj5bQ29tcG9uZW50OiBTcHJpbmcgTVZDXTwvdGV4dD48cmVjdCB4PSI2MDguODc5IiB5PSI3NDUuMzc1IiB3aWR0aD0iMzQxLjQ5MiIgaGVpZ2h0PSI2MC41NjMiIGZpbGw9IiNGRkYiIHN0eWxlPSJzdHJva2U6IzExNjhCRDtzdHJva2Utd2lkdGg6MjsiIHJ4PSIyLjUiIHJ5PSIyLjUiLz48dGV4dCB4PSI2MTUuODc5IiB5PSI3NzQuNjUyIiBmaWxsPSIjMTE2OEJEIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIzMjcuNDkyIj5Db21wb25lbnRlIGRlIFNlZ3VyYW7Dp2E8L3RleHQ+PHRleHQgeD0iNjcyLjk1NyIgeT0iNzk1LjE2NCIgZmlsbD0iIzExNjhCRCIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iMjEzLjMzNiI+W0NvbXBvbmVudDogU3ByaW5nIEJlYW5dPC90ZXh0Pjx0ZXh0IHg9IjEwNjQuMTkzIiB5PSI3NjcuNjUyIiBmaWxsPSIjMTE2OEJEIiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxOTUuMTI5Ij5CYW5jbyBkZSBEYWRvczwvdGV4dD48dGV4dCB4PSI5NzAuMzcxIiB5PSI3ODguMTY0IiBmaWxsPSIjMTE2OEJEIiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSIzODIuNzczIj5bQ29udGFpbmVyOiBTY2hlbWEgZGUgYmFuY28gZGUgZGFkb3MgTXlTUUxdPC90ZXh0PjxwYXRoIGQ9Ik0xMTQ2Ljc1OCw4MDEuOTM4IEMxMTQ2Ljc1OCw3OTEuOTM4IDExNjQuNzU4LDc5MS45MzggMTE2NC43NTgsNzkxLjkzOCBDMTE2NC43NTgsNzkxLjkzOCAxMTgyLjc1OCw3OTEuOTM4IDExODIuNzU4LDgwMS45MzggTDExODIuNzU4LDgyNy45MzggQzExODIuNzU4LDgzNy45MzggMTE2NC43NTgsODM3LjkzOCAxMTY0Ljc1OCw4MzcuOTM4IEMxMTY0Ljc1OCw4MzcuOTM4IDExNDYuNzU4LDgzNy45MzggMTE0Ni43NTgsODI3LjkzOCBMMTE0Ni43NTgsODAxLjkzOCIgc3R5bGU9InN0cm9rZTojMTE2OEJEO3N0cm9rZS13aWR0aDoyOyIgZmlsbD0iI0ZGRiIvPjxwYXRoIGQ9Ik0xMTQ2Ljc1OCw4MDEuOTM4IEMxMTQ2Ljc1OCw4MTEuOTM4IDExNjQuNzU4LDgxMS45MzggMTE2NC43NTgsODExLjkzOCBDMTE2NC43NTgsODExLjkzOCAxMTgyLjc1OCw4MTEuOTM4IDExODIuNzU4LDgwMS45MzgiIHN0eWxlPSJzdHJva2U6IzExNjhCRDtzdHJva2Utd2lkdGg6MjsiIGZpbGw9Im5vbmUiLz48cG9seWdvbiBwb2ludHM9IjQ1OC45ODgsMjkwLjE4OCw0NjguOTg4LDI5NC4xODgsNDU4Ljk4OCwyOTguMTg4LDQ2Mi45ODgsMjk0LjE4OCIgZmlsbD0iIzU1NSIgc3R5bGU9InN0cm9rZTojNTU1O3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48bGluZSB4MT0iMTU4Ljc4OSIgeTE9IjI5NC4xODgiIHgyPSI0NjQuOTg4IiB5Mj0iMjk0LjE4OCIgc3R5bGU9InN0cm9rZTojNTU1O3N0cm9rZS13aWR0aDoyO3N0cm9rZS1kYXNoYXJyYXk6MTAsMTA7Ii8+PHRleHQgeD0iMTY1Ljc4OSIgeT0iMjM5Ljk2NSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjMuMzU1Ij4xOjwvdGV4dD48dGV4dCB4PSIxODkuMTQ1IiB5PSIyMzkuOTY1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSIxOTYuNzczIiB5PSIyMzkuOTY1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI2NS45NTMiPkVudmlhPC90ZXh0Pjx0ZXh0IHg9IjI2Mi43MjciIHk9IjIzOS45NjUiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjI3MC4zNTUiIHk9IjIzOS45NjUiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjI3LjIxMSI+YXM8L3RleHQ+PHRleHQgeD0iMjk3LjU2NiIgeT0iMjM5Ljk2NSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iMzA1LjE5NSIgeT0iMjM5Ljk2NSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMTM2Ljc4MSI+Y3JlZGVuY2lhaXM8L3RleHQ+PHRleHQgeD0iMTY1Ljc4OSIgeT0iMjY3LjkwMiIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNTQuNTE2Ij5wYXJhPC90ZXh0Pjx0ZXh0IHg9IjE2NS43ODkiIHk9IjI4OC40MTQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9Ijk4LjUzOSI+W0pTT04vSFRUUF08L3RleHQ+PHBvbHlnb24gcG9pbnRzPSI3NjcuNjI1LDM2MC4wNjMsNzc3LjYyNSwzNjQuMDYzLDc2Ny42MjUsMzY4LjA2Myw3NzEuNjI1LDM2NC4wNjMiIGZpbGw9IiM1NTUiIHN0eWxlPSJzdHJva2U6IzU1NTtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PGxpbmUgeDE9IjQ3MC45ODgiIHkxPSIzNjQuMDYzIiB4Mj0iNzczLjYyNSIgeTI9IjM2NC4wNjMiIHN0eWxlPSJzdHJva2U6IzU1NTtzdHJva2Utd2lkdGg6MjtzdHJva2UtZGFzaGFycmF5OjEwLDEwOyIvPjx0ZXh0IHg9IjQ3Ny45ODgiIHk9IjMyOC40NjUiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjIzLjM1NSI+Mjo8L3RleHQ+PHRleHQgeD0iNTAxLjM0NCIgeT0iMzI4LjQ2NSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iNTA4Ljk3MyIgeT0iMzI4LjQ2NSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNzQuNDAyIj5WYWxpZGE8L3RleHQ+PHRleHQgeD0iNTgzLjM3NSIgeT0iMzI4LjQ2NSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iNTkxLjAwNCIgeT0iMzI4LjQ2NSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjcuMjExIj5hczwvdGV4dD48dGV4dCB4PSI2MTguMjE1IiB5PSIzMjguNDY1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI2MjUuODQ0IiB5PSIzMjguNDY1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxMzYuNzgxIj5jcmVkZW5jaWFpczwvdGV4dD48dGV4dCB4PSI0NzcuOTg4IiB5PSIzNTYuNDAyIiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI4Ny41NTEiPnVzYW5kbzwvdGV4dD48cG9seWdvbiBwb2ludHM9IjExNTIuNzU4LDQ0OC41NjMsMTE2Mi43NTgsNDUyLjU2MywxMTUyLjc1OCw0NTYuNTYzLDExNTYuNzU4LDQ1Mi41NjMiIGZpbGw9IiM1NTUiIHN0eWxlPSJzdHJva2U6IzU1NTtzdHJva2Utd2lkdGg6MTtzdHJva2UtbGluZWpvaW46bWl0ZXI7c3Ryb2tlLW1pdGVybGltaXQ6MTA7Ii8+PGxpbmUgeDE9Ijc3OS42MjUiIHkxPSI0NTIuNTYzIiB4Mj0iMTE1OC43NTgiIHkyPSI0NTIuNTYzIiBzdHlsZT0ic3Ryb2tlOiM1NTU7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheToxMCwxMDsiLz48dGV4dCB4PSI3ODYuNjI1IiB5PSIzOTguMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjIzLjM1NSI+Mzo8L3RleHQ+PHRleHQgeD0iODA5Ljk4IiB5PSIzOTguMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjgxNy42MDkiIHk9IjM5OC4zNCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNzEuMzA5Ij5zZWxlY3Q8L3RleHQ+PHRleHQgeD0iODg4LjkxOCIgeT0iMzk4LjM0IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI4OTYuNTQ3IiB5PSIzOTguMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPio8L3RleHQ+PHRleHQgeD0iOTA4LjU0NyIgeT0iMzk4LjM0IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI5MTYuMTc2IiB5PSIzOTguMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjU2LjM3OSI+ZnJvbTwvdGV4dD48dGV4dCB4PSI5NzIuNTU1IiB5PSIzOTguMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9Ijk4MC4xODQiIHk9IjM5OC4zNCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNjQuODUyIj51c2VyczwvdGV4dD48dGV4dCB4PSI3ODYuNjI1IiB5PSI0MjYuMjc3IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI3NC4yMzgiPndoZXJlPC90ZXh0Pjx0ZXh0IHg9Ijg2MC44NjMiIHk9IjQyNi4yNzciIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9Ijg2OC40OTIiIHk9IjQyNi4yNzciIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjEyMC40MSI+dXNlcm5hbWU8L3RleHQ+PHRleHQgeD0iOTg4LjkwMiIgeT0iNDI2LjI3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iOTk2LjUzMSIgeT0iNDI2LjI3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+PTwvdGV4dD48dGV4dCB4PSIxMDE2LjY0MSIgeT0iNDI2LjI3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iMTAyNC4yNyIgeT0iNDI2LjI3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+PzwvdGV4dD48dGV4dCB4PSI3ODYuNjI1IiB5PSI0NDYuNzg5IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSI4MS4xNDEiPltQcm90b2NvbG88L3RleHQ+PHRleHQgeD0iODY3Ljc2NiIgeT0iNDQ2Ljc4OSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIxNiI+wqA8L3RleHQ+PHRleHQgeD0iODcyLjg1MiIgeT0iNDQ2Ljc4OSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIxNiIgdGV4dExlbmd0aD0iNjEuMTgiPk15U1FMXTwvdGV4dD48cG9seWdvbiBwb2ludHM9Ijc5MC42MjUsNTM3LjA2Myw3ODAuNjI1LDU0MS4wNjMsNzkwLjYyNSw1NDUuMDYzLDc4Ni42MjUsNTQxLjA2MyIgZmlsbD0iIzU1NSIgc3R5bGU9InN0cm9rZTojNTU1O3N0cm9rZS13aWR0aDoxO3N0cm9rZS1saW5lam9pbjptaXRlcjtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiLz48bGluZSB4MT0iNzg0LjYyNSIgeTE9IjU0MS4wNjMiIHgyPSIxMTYzLjc1OCIgeTI9IjU0MS4wNjMiIHN0eWxlPSJzdHJva2U6IzU1NTtzdHJva2Utd2lkdGg6MjtzdHJva2UtZGFzaGFycmF5OjEwLDEwOyIvPjx0ZXh0IHg9Ijc5Ni42MjUiIHk9IjQ4Ni44NCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjMuMzU1Ij40OjwvdGV4dD48dGV4dCB4PSI4MTkuOTgiIHk9IjQ4Ni44NCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iODI3LjYwOSIgeT0iNDg2Ljg0IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI5Ny43NyI+RGV2b2x2ZTwvdGV4dD48dGV4dCB4PSI5MjUuMzc5IiB5PSI0ODYuODQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjkzMy4wMDgiIHk9IjQ4Ni44NCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMjcuMTg4Ij5vczwvdGV4dD48dGV4dCB4PSI5NjAuMTk1IiB5PSI0ODYuODQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9Ijk2Ny44MjQiIHk9IjQ4Ni44NCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNzIuMzYzIj5kYWRvczwvdGV4dD48dGV4dCB4PSIxMDQwLjE4OCIgeT0iNDg2Ljg0IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSIxMDQ3LjgxNiIgeT0iNDg2Ljg0IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIyOS45MTgiPmRvPC90ZXh0Pjx0ZXh0IHg9Ijc5Ni42MjUiIHk9IjUxNC43NzciIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9Ijg4Ljg1MiI+dXN1w6FyaW88L3RleHQ+PHRleHQgeD0iODg1LjQ3NyIgeT0iNTE0Ljc3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iODkzLjEwNSIgeT0iNTE0Ljc3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNTQuNTE2Ij5wYXJhPC90ZXh0Pjx0ZXh0IHg9Ijc5Ni42MjUiIHk9IjUzNS4yODkiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9IjgxLjE0MSI+W1Byb3RvY29sbzwvdGV4dD48dGV4dCB4PSI4NzcuNzY2IiB5PSI1MzUuMjg5IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjE2Ij7CoDwvdGV4dD48dGV4dCB4PSI4ODIuODUyIiB5PSI1MzUuMjg5IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjE2IiB0ZXh0TGVuZ3RoPSI2MS4xOCI+TXlTUUxdPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iNDgxLjk4OCw2MzQuODc1LDQ3MS45ODgsNjM4Ljg3NSw0ODEuOTg4LDY0Mi44NzUsNDc3Ljk4OCw2MzguODc1IiBmaWxsPSIjNTU1IiBzdHlsZT0ic3Ryb2tlOiM1NTU7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjxsaW5lIHgxPSI0NzUuOTg4IiB5MT0iNjM4Ljg3NSIgeDI9Ijc3OC42MjUiIHkyPSI2MzguODc1IiBzdHlsZT0ic3Ryb2tlOiM1NTU7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheToxMCwxMDsiLz48dGV4dCB4PSI0ODcuOTg4IiB5PSI1NzUuMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjIzLjM1NSI+NTo8L3RleHQ+PHRleHQgeD0iNTExLjM0NCIgeT0iNTc1LjM0IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI1MTguOTczIiB5PSI1NzUuMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjY5LjM4NyI+RW1pdGU8L3RleHQ+PHRleHQgeD0iNTg4LjM1OSIgeT0iNTc1LjM0IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI1OTUuOTg4IiB5PSI1NzUuMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjM4LjU5Ij51bTwvdGV4dD48dGV4dCB4PSI2MzQuNTc4IiB5PSI1NzUuMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjY0Mi4yMDciIHk9IjU3NS4zNCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNjcuOTY5Ij50b2tlbjwvdGV4dD48dGV4dCB4PSI3MTAuMTc2IiB5PSI1NzUuMzQiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjcxNy44MDUiIHk9IjU3NS4zNCIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iMzAiPmRlPC90ZXh0Pjx0ZXh0IHg9IjQ4Ny45ODgiIHk9IjYwMy4yNzciIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjgxLjY2OCI+c2Vzc8OjbzwvdGV4dD48dGV4dCB4PSI1NjkuNjU2IiB5PSI2MDMuMjc3IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI1NzcuMjg1IiB5PSI2MDMuMjc3IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIyNy4yNyI+c2U8L3RleHQ+PHRleHQgeD0iNjA0LjU1NSIgeT0iNjAzLjI3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+wqA8L3RleHQ+PHRleHQgeD0iNjEyLjE4NCIgeT0iNjAzLjI3NyIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCI+YTwvdGV4dD48dGV4dCB4PSI0ODcuOTg4IiB5PSI2MzEuMjE1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIxNTUuODcxIj5hdXRlbnRpY2HDp8OjbzwvdGV4dD48dGV4dCB4PSI2NDMuODU5IiB5PSI2MzEuMjE1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI2NTEuNDg4IiB5PSI2MzEuMjE1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIzOS44NjciPmRlcjwvdGV4dD48dGV4dCB4PSI2OTEuMzU1IiB5PSI2MzEuMjE1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSI2OTguOTg0IiB5PSI2MzEuMjE1IiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI2MS45MjIiPmNlcnRvPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iMTY5Ljc4OSw3MjMuMzc1LDE1OS43ODksNzI3LjM3NSwxNjkuNzg5LDczMS4zNzUsMTY1Ljc4OSw3MjcuMzc1IiBmaWxsPSIjNTU1IiBzdHlsZT0ic3Ryb2tlOiM1NTU7c3Ryb2tlLXdpZHRoOjE7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO3N0cm9rZS1taXRlcmxpbWl0OjEwOyIvPjxsaW5lIHgxPSIxNjMuNzg5IiB5MT0iNzI3LjM3NSIgeDI9IjQ2OS45ODgiIHkyPSI3MjcuMzc1IiBzdHlsZT0ic3Ryb2tlOiM1NTU7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheToxMCwxMDsiLz48dGV4dCB4PSIxNzUuNzg5IiB5PSI2NzMuMTUyIiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSIyMy4zNTUiPjY6PC90ZXh0Pjx0ZXh0IHg9IjE5OS4xNDUiIHk9IjY3My4xNTIiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjIwNi43NzMiIHk9IjY3My4xNTIiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9Ijk3Ljc3Ij5EZXZvbHZlPC90ZXh0Pjx0ZXh0IHg9IjMwNC41NDMiIHk9IjY3My4xNTIiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjMxMi4xNzIiIHk9IjY3My4xNTIiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjM4LjU5Ij51bTwvdGV4dD48dGV4dCB4PSIzNTAuNzYyIiB5PSI2NzMuMTUyIiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0Ij7CoDwvdGV4dD48dGV4dCB4PSIzNTguMzkxIiB5PSI2NzMuMTUyIiBmaWxsPSIjNTU1IiBmb250LXNpemU9IjI0IiB0ZXh0TGVuZ3RoPSI2Ny45NjkiPnRva2VuPC90ZXh0Pjx0ZXh0IHg9IjQyNi4zNTkiIHk9IjY3My4xNTIiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjQzMy45ODgiIHk9IjY3My4xNTIiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjMwIj5kZTwvdGV4dD48dGV4dCB4PSIxNzUuNzg5IiB5PSI3MDEuMDkiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiIHRleHRMZW5ndGg9IjgxLjY2OCI+c2Vzc8OjbzwvdGV4dD48dGV4dCB4PSIyNTcuNDU3IiB5PSI3MDEuMDkiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMjQiPsKgPC90ZXh0Pjx0ZXh0IHg9IjI2NS4wODYiIHk9IjcwMS4wOSIgZmlsbD0iIzU1NSIgZm9udC1zaXplPSIyNCIgdGV4dExlbmd0aD0iNTQuNTE2Ij5wYXJhPC90ZXh0Pjx0ZXh0IHg9IjE3NS43ODkiIHk9IjcyMS42MDIiIGZpbGw9IiM1NTUiIGZvbnQtc2l6ZT0iMTYiIHRleHRMZW5ndGg9Ijk4LjUzOSI+W0pTT04vSFRUUF08L3RleHQ+PD9wbGFudHVtbC1zcmMgdkxWRFNrOTY0QnhwNTF0ZGJiZmlxMWhOSGk2YS1CNnprNm9sUkhiYUk3OE9JR0VRVTNJWjZlc0M4UktsaWhVajdGUDFVQjdxbzYxV1pSN2l4NktKTEs2OVBnUngteHhrZGZPSWdZNlhDTDU0SW1MMjJiaHU4TFBhNjE3R0w0djBndkdNR1hQR0kzSExMRWZuSjBrNVFnQjdkRE9BMDRmQTNOX1gzSzIzLTNUMzlMQ0hEMk1Ob2VPVjF6ZHJJX1JsZUhId1JqX0RCY0ZfWTktVDdKWldEQTkybHNkQUE0TzhHZ0R2VXNPaU5oZnR0N0V4UVQyeVF0Yk1VVUhQNVV3OVlfclNPSy1PZTdEeGtScHRwV2lNVGlVR2lBNnFpNW81cEJ5SEQ0YmlpMXgzTmp2bHgwd1J1N1Boenp4b05ZZXNHSWxYVFN3Nm1hMnRtU1RsZ2t1TkUyNDl2OFk5dUtGOEt0QjdlWkhvTVExMzZ0T2hmUk1JZTRrNGZqeEtPeXZ5Q2xxb19MaTJ2a0R5LWRkODE4N2Y5dTdjZm1NaGI3ZWtKX2xOeFVKWWtmNEd6b21TeEdyUXFkZXR4MXpyWGZ0SjNzN1Z1Y2RGUVJNWWcxQnRoOEZfZFIyRTdyQWlUeklxR09HbHVQOW91WkNmMkMtWlFpU3dhdHN0N0JRRkJkZHh1M1pxZWhGUnprNG56dXVFX29Ka3BzZEY3VnQ3NUpMd1FUR2gyTGJpNTVsLU5VbjR0UUh0VkhjWlAxRG9uNFNwQVRQSk1BOVFCWE5CZlNWMkxCQmhDVTZseFFrNEx6Nl9CSXNaRHFjWDhaMzA2b09ySDhzQjVuN2Nwa2djX1ZoLVR2LXg2S3M3dUc1LU4tTGppclpXbU9fYlZlQ0JMd1h0QjN1OVpoZ3d2cEhrLWF4WnMxRU50OHlnRjZXc2Nac3RlZVhSNFQtXzlETVRzR0doVUY4RWpaUTh5eGtlOVlQUVVRX3Njb0M3VWFHSzFNVGlybC0xTmwybHNYUEtnb19JaHNPYzl5dlNwTm1NNHc1WEF1aXc4M3U1YnRoQjhIekVBSGtFb0lyblZDTFkzSEpnT2ZYb2VYT0dJMzlGU0szZDc2T0tqWC15ZXRGNC1ndGNINE9acXNfTUduazA4c0dkTFdXNjZsWjRpNVF2dlFSQk43LWJLVnN5Ukg5cThkN2loS1FRRkpKT3luMmR0TU8tT01RdWp6NXJHM0Y3SnlncFVFdk9YLXExMHBLRzdKZkM1SDdKQnNHcHBXT2J1Y0wwNXQ0MmtlWUk1cEh3Q0ZkMmt1MWV1ZjY0Y2pJUGFPVVdNeldab0hDUE40bjhSeHV5Q0NsWFRFblNkRUliVzNpM2NlTjlLT0h2bllnSWNiQ2d2MmwtT2tzNW5SMW5iakxnVzhGQVhXRG5vdVdYeG9sQ1lfMFBPT2NmWnZOcTdwaVZwZFJVTnJzVHAtS2dsMEg5N2sxRjVpVnA5Mm1Sa2VJcHUxNkJEMjRZYThOTm5qdUNVd0tXZFdWdnJpUE41S3Z6M0pfMUdDYThtTDZMbTJaNDV2RmlOZjI4bVp4eWtZcHhrUDlRLVpYN0xjbHJyT29nblU4dGZCSGhHdWxVSWR2QjBOVlN6ckdXYUttd19Rb09WNUg0aHNRcE5ESVI2VnBoTWdmV0dxR0NKeThxMFl0SGNwYWs0WHBqdmlLNVpub2lpTEladndNTjZPTlpNY2NQaXVicDROWFg1LXlqNGg0RXpoRkRfMHkwPz48L2c+PC9zdmc+",
+      "contentType" : "image/svg+xml",
+      "description" : "Resume como funciona o login na aplicação de página única | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "elementId" : "16",
+      "key" : "Dynamic-Sequence",
+      "name" : "Dynamic View: Sistema de Internet Banking - Backend",
+      "order" : 7,
+      "title" : "Dynamic View: Sistema de Internet Banking - Backend"
+    } ],
+    "systemContextViews" : [ {
+      "animations" : [ {
+        "elements" : [ "7" ],
+        "order" : 1
+      }, {
+        "elements" : [ "1" ],
+        "order" : 2,
+        "relationships" : [ "8" ]
+      }, {
+        "elements" : [ "5" ],
+        "order" : 3,
+        "relationships" : [ "9" ]
+      }, {
+        "elements" : [ "2" ],
+        "order" : 4,
+        "relationships" : [ "10", "11" ]
+      } ],
+      "description" : "Diagrama de contexto de um sistema fictício de Internet Banking | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "dimensions" : {
+        "height" : 1415,
+        "width" : 1710
+      },
+      "elements" : [ {
+        "id" : "1",
+        "x" : 124,
+        "y" : 60
+      }, {
+        "id" : "2",
+        "x" : 1159,
+        "y" : 620
+      }, {
+        "id" : "5",
+        "x" : 1159,
+        "y" : 975
+      }, {
+        "id" : "7",
+        "x" : 99,
+        "y" : 797
+      } ],
+      "enterpriseBoundaryVisible" : true,
+      "key" : "SystemContext",
+      "name" : "System Context View: Sistema de Internet Banking",
+      "order" : 2,
+      "properties" : {
+        "structurizr.groups" : "false"
+      },
+      "relationships" : [ {
+        "id" : "10"
+      }, {
+        "id" : "11"
+      }, {
+        "id" : "8"
+      }, {
+        "id" : "9"
+      } ],
+      "softwareSystemId" : "7"
+    } ],
+    "systemLandscapeViews" : [ {
+      "animations" : [ {
+        "elements" : [ "1", "2", "5", "7" ],
+        "order" : 1,
+        "relationships" : [ "10", "11", "8", "9" ]
+      }, {
+        "elements" : [ "3", "4", "6" ],
+        "order" : 2,
+        "relationships" : [ "46", "47", "48", "49", "50" ]
+      } ],
+      "description" : "Visão parcial do panorama de sistemas de um banco fictício | Baseado em Simon Brown, c4model.com | Licença: CC BY 4.0",
+      "dimensions" : {
+        "height" : 2098,
+        "width" : 3260
+      },
+      "elements" : [ {
+        "id" : "1",
+        "x" : 1404,
+        "y" : 59
+      }, {
+        "id" : "2",
+        "x" : 2660,
+        "y" : 826
+      }, {
+        "id" : "3",
+        "x" : 150,
+        "y" : 776
+      }, {
+        "id" : "4",
+        "x" : 150,
+        "y" : 1444
+      }, {
+        "id" : "5",
+        "x" : 1806,
+        "y" : 1494
+      }, {
+        "id" : "6",
+        "x" : 953,
+        "y" : 826
+      }, {
+        "id" : "7",
+        "x" : 1806,
+        "y" : 826
+      } ],
+      "enterpriseBoundaryVisible" : true,
+      "key" : "SystemLandscape",
+      "name" : "System Landscape View",
+      "order" : 1,
+      "relationships" : [ {
+        "id" : "10"
+      }, {
+        "id" : "11"
+      }, {
+        "id" : "46"
+      }, {
+        "id" : "47"
+      }, {
+        "id" : "48"
+      }, {
+        "id" : "49"
+      }, {
+        "id" : "50"
+      }, {
+        "id" : "8"
+      }, {
+        "id" : "9"
+      } ]
+    } ]
+  }
+}

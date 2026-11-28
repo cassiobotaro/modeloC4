@@ -1,0 +1,67 @@
+{
+    "name": "Internet Banking",
+    "description": "Formas e espessuras do exemplo de Internet Banking do c4model.com, com as tags traduzidas. As cores ficam no workspace.dsl, separadas por modo claro e escuro.",
+    "elements": [
+        {
+            "tag": "Element",
+            "shape": "RoundedBox",
+            "strokeWidth": 7
+        },
+        {
+            "tag": "Person",
+            "shape": "Person",
+            "fontSize": 22
+        },
+        {
+            "tag": "Component",
+            "shape": "Component"
+        },
+        {
+            "tag": "Diretório",
+            "shape": "Folder"
+        },
+        {
+            "tag": "Aplicação no Servidor",
+            "shape": "Shell"
+        },
+        {
+            "tag": "Aplicação de Página Única",
+            "shape": "WebBrowser"
+        },
+        {
+            "tag": "Schema de Banco Relacional",
+            "shape": "Cylinder"
+        },
+        {
+            "tag": "Bucket do Amazon S3",
+            "shape": "Bucket"
+        },
+        {
+            "tag": "Group",
+            "strokeWidth": 5
+        },
+        {
+            "tag": "Boundary",
+            "strokeWidth": 5
+        },
+        {
+            "tag": "Deployment Node",
+            "strokeWidth": 3
+        },
+        {
+            "tag": "Infrastructure Node",
+            "shape": "Ellipse"
+        }
+    ],
+    "relationships": [
+        {
+            "tag": "Relationship",
+            "thickness": 4,
+            "width": 300
+        },
+        {
+            "tag": "Via Rede Privada",
+            "style": "Solid"
+        }
+    ]
+}
