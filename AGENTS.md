@@ -13,7 +13,7 @@ As pastas `cms/`, `imersaofc/`, `internetbanking/` e `maonamassa/` seguem o mesm
 | `<View>.png`, `<View>-key.png` | Diagrama e legenda exportados, um par por view | O export, rodado localmente |
 | `diagramas.md` | Views exportadas em Mermaid | O export, rodado localmente |
 | `docs/` (só em `cms/`) | Documentação importada pelo `!docs` | Você |
-| `theme.json`, ícones `.png` | Tema e ícones locais referenciados pelo DSL | Você |
+| `theme.json` (só em `internetbanking/`) | Tema local referenciado pelo DSL | Você |
 
 A pasta `experimento/` não é um exemplo: ela guarda as fotos dos desenhos feitos à mão no experimento da apresentação e não tem DSL.
 
